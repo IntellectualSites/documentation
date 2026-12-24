@@ -80,3 +80,4 @@ Bypass destroy and build needs "plots.admin.interact.other" to function.
 
 * plots.teleport.delay.bypass
 * plots.admin.build.heightlimit
+* plots.backup.bypass
