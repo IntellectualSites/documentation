@@ -48,6 +48,7 @@ Permission packs are pre-selected, bundled permissions helping server managers t
 - plots.set.home
 - plots.alias.set
 - plots.alias.remove
+- plots.set.desc
 - plots.set.description
 - plots.description
 - plots.alias
