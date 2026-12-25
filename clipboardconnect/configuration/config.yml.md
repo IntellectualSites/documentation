@@ -9,9 +9,9 @@ This is the main settings file for ClipboardConnect.
 ## Default
 
 ```yaml
-# The server name to announce to other servers
+# The Server Message to announce to other servers
 servername: 'Server-A'
-# How long Redis will keep a clipboard in memory
+# The duration how long the redis will keep a clipboard inside of the memory 
 # Examples:
 # 6h = 6 Hours
 # 1d = 24h

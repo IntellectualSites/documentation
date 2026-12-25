@@ -11,11 +11,9 @@ This command is to reset your brush settings
 
 **Usage:** `/d`
 
-**Aliases:** none
+**Aliases:** `[default]`
 
-**Permissions:**
-
-Primary:
+**Permissions:** `voxelsniper.sniper`
 
 {% hint style="info" %}
 When you are new to VoxelSniper, be in the habit of using this after every job, especially if you are doing heavy terraforming where one click can cause a big mess to clean up.
@@ -31,11 +29,9 @@ This command will give you a printout of all of VoxelSniper's current settings, 
 
 **Usage:** `/vs`
 
-**Aliases:** `[voxelsniper,favs,fastasyncvoxelsniper]`
+**Aliases:** `[voxel_sniper, voxelsniper, favs, fastasyncvoxelsniper]`
 
-**Permissions:**
-
-Primary:
+**Permissions:** `voxelsniper.sniper`
 
 {% hint style="info" %}
 Replace and ink information is only displayed on applicable brushes. If you're not seeing them, make sure you are using the proper brush! `/vs brushes`: This command returns all of VoxelSniper's brush options.
@@ -53,7 +49,7 @@ Brush long-name List. This command will give you the long-name versions of the b
 
 **Aliases:** `[voxelsniper brusheslong, fastasyncvoxelsniper brusheslong]`
 
-**Permissions:**
+**Permissions:** `voxelsniper.sniper`
 
 ---
 
@@ -67,9 +63,7 @@ Brush short-name List. This command will give you the short-name versions of the
 
 **Aliases:** `[voxelsniper brushes, fastasyncvoxelsniper brushes]`
 
-**Permissions:**
-
-Primary:
+**Permissions:** `voxelsniper.sniper`
 
 ---
 
@@ -81,11 +75,9 @@ Performer List. This command returns all of VoxelSniper's Performer options in s
 
 **Usage:** `/vs perf`
 
-**Aliases:** `[voxelsniper perf, fastasyncvoxelsniper perf]`
+**Aliases:** `[vs performer]`
 
-**Permissions:**
-
-Primary:
+**Permissions:** `voxelsniper.sniper`
 
 ---
 
@@ -97,11 +89,19 @@ Performer long-name List. This command will give you the long-name versions of t
 
 **Usage:** `/vs perflong`
 
-**Aliases:** `[voxelsniper perflong, fastasyncvoxelsniper perflong]`
+**Aliases:** `[vs performerlong]`
 
-**Permissions:**
+**Permissions:** `voxelsniper.sniper`
 
-Primary:
+### Other `/vs` commands
+
+* `/vs range [range]`: Limits the distance at which you can snipe. Leave out the range to remove the limit.
+* `/vs enable`, `/vs disable`, `/vs toggle`: Turns sniping on or off for you.
+* `/vs info`: Shows the plugin version and links.
+* `/vs reload`: Reloads the configuration. Requires `voxelsniper.admin`.
+* `/vs debugpaste`: Uploads debug information. Requires `voxelsniper.admin`.
+
+---
 
 ## Brush
 
@@ -109,94 +109,118 @@ Primary:
 
 ### **/b [instructions]**
 
-The brush command is the gateway to the VoxelSniper box of world-editing wonders. This command can be as simple  as changing the active brush type, its size, or to issue a string of instructions (such as the Erosion Brush's settings). Many brushes behave wildly differently depending on the settings you've loaded into your Sniper's Brush, so make sure you know what variables you are working with before pulling the trigger!
+The brush command is the gateway to the VoxelSniper box of world-editing wonders. This command can be as simple  as changing the active brush type, its size, or changing the settings of a brush (such as those of the Erosion Brush). Many brushes behave wildly differently depending on the settings you've loaded into your Sniper's Brush, so make sure you know what variables you are working with before pulling the trigger!
 
 ![img.png](images/Commands/brush.png)
 
-**Usage:** `/b [instructions]`
+**Usage:** `/b [size]` or `/b <brush> [instructions]`
 
-**Aliases:** None
+**Aliases:** `[brush]`
 
-**Permissions:**
-
-Primary:
+**Permissions:** `voxelsniper.sniper`
 
 {% hint style="info" %}
-Each brush has its own in-game manual! To access this, we just ask VoxelSniper for "info" on that particular brush
+Each brush also has its own permission, e.g. `voxelsniper.brush.ball`. Without the permission `voxelsniper.ignorelimitations`, the brush size is limited to `litesniper-max-brush-size` in the `config.yml` (default: 7), and the blocks listed in `litesniper-restricted-materials` cannot be used.
+{% endhint %}
+
+{% hint style="info" %}
+Most brushes have their own in-game manual! To access this, we just ask VoxelSniper for "info" on that particular brush
 {% endhint %}
 
 {% hint style="success" %}
 `/b b info` - will give you information on the Ball Brush.
 {% endhint %}
 
-{% hint style="info" %}
-The name of your favorite brushes may have changed from VS4 to VS5, make sure to read the section on Performers below.
-{% endhint %}
-
 ---
 
 ## Performer
 
-You use **/v m** to set the performer for a brush. The m is a placeholder for your blocks or patterns you want to use on a brush.
-Example below:
+A performer defines how a brush places blocks. First select a brush, then its performer with `/p <performer>`. The default performer is `m` (material).
+
+**Usage:** `/p <performer>`
+
+**Aliases:** `[performer, perf]`
+
+**Permissions:** `voxelsniper.sniper`
+
+The blocks for the performer are set with these commands. If you leave out the block, the block you are looking at is used:
+
+* `/v [pattern]`: The block or pattern to place. Aliases: `[voxel, vi]`
+* `/vr [block]`: The block to replace. Aliases: `[voxel_replace, vir]`
+* `/vl <blocks>`: Adds blocks to the voxel list. Put a `-` in front of a block to remove it. `/vl clear` clears the list. Aliases: `[voxel_list]`
 
 ![img.png](images/Commands/performerExample.png)
 
-**Aliases:**
+The first letter stands for what is placed, the second one for what is replaced:
 
-**Permissions:**
+* `m` (material): When replacing, only the block type has to match, e.g. all `oak_stairs`.
+* `i` (ink) and `c` (combo): When replacing, the whole block state has to match, e.g. `oak_stairs[facing=north]`.
+* `x` and `n` in front of a letter: Only replaces blocks that are not (`x`, exclude) or that are (`n`, include) in the voxel list.
+* `p` at the end: The "no physics" variant of a performer.
 
-{% hint style="warning" %}
-This part of documentation might be outdated or won't work like explained right now!
-{% endhint %}
+Examples:
+
+* To place a ball of dirt, use `/b b`, `/p m` and `/v dirt`.
+* To replace a ball of stone with a ball of dirt, use `/b b`, `/p mm`, `/v dirt` and `/vr stone`.
+* To turn stairs that face north without changing other stairs, use `/b b`, `/p ii`, `/v oak_stairs[facing=east]` and `/vr oak_stairs[facing=north]`.
+* To replace everything except stone, use `/b b`, `/p xm`, `/v dirt` and `/vl stone`.
+
+You can list all performers with `/vs perf`.
 
 {% hint style="info" %}
-A "plain" ball brush is **/b b m** (the m stands for material)
+Some brushes, such as the erosion brush, do not use performers as it would not augment their functionality.
 {% endhint %}
 
-{% hint style="success" %}
-An "ink" ball brush is **/b b i** (the i stands for ink)
-{% endhint %}
+---
 
-{% hint style="info" %}
-Some brushes, such as the erosion brush or the monster brush, do not use Performers as it would not augment their functionality.
-{% endhint %}
+## The Erosion Brush
 
-* To replace a ball of stone with a ball of dirt, use `/b b mm`
-    * The first m means that you are only placing a material, just like in the disc examples. Just like before, you'd need to `/v dirt` for this. The second m means that you are only replacing a material - likewise you'd need to `/vr stone` for this.
-* To replace a ball of stone with a ball of redwood log, use `/b b cm`
-    * The c means that you are placing both a material (`/v log`) and a data (`/vi 1`), the m means that you are replacing just a material (`/vr stone`)
-* To rotate a collection of cobblestone stairs and wooden stairs (all with data 2) to face a different direction (data 3) without disturbing that data 10 cloth right next to it, use `/b b ii`
-    * The first i indicates that you are placing data (`/vi 3`) and the second i indicates that you are replacing only a specific ink (`/vir 2`)
-* To snipe in a still water block, use `/b s mp`
-    * The m means that you are placing a material (`/v 9`) and the p means that no-physics will be engaged for erosions. It may help to think of this parameter as half of the overall "brush strength".
-* `rf[#]` - The number of recursions the brush will perform for filling.
+The erosion brush removes blocks with many exposed faces and fills up blocks with many covered faces.
+
+**Usage:** `/b e [preset]`
+
+**Aliases:** `[erode]`
+
+**Permissions:** `voxelsniper.brush.erode`
+
+Each parameter is set with its own command. The parameters are case-sensitive:
+
+* `/b e e [n]`: Erosion faces. Blocks with at least this many exposed faces are removed.
+* `/b e E [n]`: Erosion recursions. How often the erosion is repeated.
+* `/b e f [n]`: Fill faces. Empty blocks with at least this many covered faces are filled.
+* `/b e F [n]`: Fill recursions. How often the filling is repeated.
+
+The presets set all four parameters at once:
+
+| Preset        | Erosion faces (`e`) | Erosion recursions (`E`) | Fill faces (`f`) | Fill recursions (`F`) |
+|---------------|---------------------|--------------------------|------------------|-----------------------|
+| `default`     | 0                   | 1                        | 0                | 1                     |
+| `melt`        | 2                   | 1                        | 5                | 1                     |
+| `fill`        | 5                   | 1                        | 2                | 1                     |
+| `smooth`      | 3                   | 1                        | 3                | 1                     |
+| `lift`        | 6                   | 0                        | 1                | 1                     |
+| `float_clean` | 6                   | 1                        | 6                | 1                     |
+
+The arrow uses the parameters as they are set. The gunpowder swaps the erosion and fill parameters.
 
 {% hint style="info" %}
 Always start small with recursions, and work your way up if needed! Re-sniping in a different location with a weaker brush can yield a better result than using a stronger brush in fewer locations!
 {% endhint %}
 
-* `b[#]` - Brush Size. (example: b23)
+The brush size is set separately with `/b [size]`, e.g. `/b 10`.
 
 {% hint style="info" %}
-The ideal sizes for erosion brushes tended to run between 8-20. Larger brushes are far more clumsy and often yield unwanted results.  
+The ideal sizes for erosion brushes tended to run between 8-20. Larger brushes are far more clumsy and often yield unwanted results.
 {% endhint %}
 
----
+### Example: The "melt" preset
 
-## Anatomy of an Instruction Set
-Let's take a look at how these variables get the desired effect from  the Erosion Brush's "melt" preset. The preset's instructions look like this:
+`/b e melt` does the same as these commands:
 
-`/b e e2 f5 re1 rf1 b10`
-
-**Aliases:** none
-
-**Permissions:**
-
-* **e2** - Our brush will be eroding blocks with 2 or more exposed faces. This means that only blocks that are well-embedded within the landscape will be eroded, giving us that "wither" to the landscape we want.
-* **f5** - New blocks will only be created if what has been eroded has created a block space with 5 covered faces. This is just to keep things a bit smoother as we melt our landscape away.
-* **re1** - This is our brush strength parameter for erosion. The melt brush repeats its erode function in the assigned area once.
-* **rf1** - This is our brush strength parameter for filling. The melt brush repeats its fill function in the assigned area once.
+* `/b e e 2` - Our brush will be eroding blocks with 2 or more exposed faces. This means that only blocks that are well-embedded within the landscape will be kept, giving us that "wither" to the landscape we want.
+* `/b e f 5` - New blocks will only be created if what has been eroded has created a block space with 5 or more covered faces. This is just to keep things a bit smoother as we melt our landscape away.
+* `/b e E 1` - This is our brush strength parameter for erosion. The melt brush repeats its erode function in the assigned area once.
+* `/b e F 1` - This is our brush strength parameter for filling. The melt brush repeats its fill function in the assigned area once.
 
 {% hint style="info" %}
 Note how powerful the melt brush is with just *one* recursion!
@@ -210,9 +234,9 @@ On each click, the four erosion parameters are randomized. This brush is also ea
 
 Usage: `/b re`
 
-**Aliases:**
+**Aliases:** `[random_erode, randomerode]`
 
-**Permissions:**
+**Permissions:** `voxelsniper.brush.randomerode`
 
 {% hint style="info" %}
 The **arrow tool** variant of the brush favors erosion while the **gunpowder tool** version favors fill.
@@ -234,17 +258,17 @@ The overlay brush paints over existing landscape.
 
 ![img.png](images/Commands/bOverlay.png)
 
-Usage: `/b over d[#]`
+Usage: `/b over d [n]`, where `n` is the depth in blocks
 
-The Overlay Brush will "spray-paint" the top  most blocks in its area to the blocktype set by your "/v" command. This  can be used to easily clean up any exposed materials once you are done  with the erosion brush, or to create new fill material to link two pieces of landscape together.
+The Overlay Brush will "spray-paint" the top  most blocks in its area to the blocktype set by your "/v" command (see [Performer](#performer)). This can be used to easily clean up any exposed materials once you are done  with the erosion brush, or to create new fill material to link two pieces of landscape together.
 
 Usage: `/b over info`
 
 ![img.png](images/Commands/overlayInfo.png)
 
-**Aliases:** 
+**Aliases:** `[overlay]`
 
-**Permissions:**
+**Permissions:** `voxelsniper.brush.overlay`
 
 {% hint style="info" %}
 By default, this brush will only paint over "natural" materials (stone, dirt, gravel, grass, trees, ores, etc)
@@ -257,7 +281,7 @@ When using this brush, the arrow tool will "spray down" onto the topmost blocks 
 You can return to "natural" mode with **/b over some**.
 
 {% hint style="success" %}
-**/b over d5 + /v 12 + /b 20 + /b over all** will be a substantial "desert maker" brush that will demolish any structures in its wake using the arrow tool.
+**/b over d 5 + /v sand + /b 20 + /b over all** will be a substantial "desert maker" brush that will demolish any structures in its wake using the arrow tool.
 {% endhint %}
 
 ---
@@ -268,11 +292,19 @@ This brush combines the functions of the Splatter and Overlay Brushes.
 
 ![img.png](images/Commands/splatterOverlay.png)
 
-Usage:  `/b sover s[#] g[#] r[#]`
+Usage: `/b sover`
 
-**Aliases:**
+* `/b sover s [n]`: Seed percentage from 1 to 9999, where 100 is 1%. The default is 1000.
+* `/b sover g [n]`: Growth percentage from 1 to 9999, where 100 is 1%. The default is 1000.
+* `/b sover r [n]`: Recursions from 1 to 10. The default is 3.
+* `/b sover d [n]`: Depth in blocks. The default is 3.
+* `/b sover yoff [n]`: Offset on the y-axis.
+* `/b sover randh`: Toggles a random height.
+* `/b sover all|some`: Overlays all blocks, or only natural ones.
 
-**Permissions:**
+**Aliases:** `[splatter_overlay, splatteroverlay]`
+
+**Permissions:** `voxelsniper.brush.splatteroverlay`
 
 {% hint style="info" %}
 What you see through `/b sover info`:
@@ -285,15 +317,17 @@ The `/v` Voxel Select value is used to paint in, as an overlay brush would, usin
 ---
 
 ## Underlay Brush
-The Underlay is essentially the opposite of the Overlay Brush and will paint the ceilings of caves and buildings by your **/v** command. The (d) variable determines the depth of the brush. This will be how high you want the brush to penetrate
+The Underlay is essentially the opposite of the Overlay Brush and will paint the ceilings of caves and buildings by your **/v** command. The `d` parameter determines the depth of the brush. This will be how high you want the brush to penetrate.
 
 ![img.png](images/Commands/underlayInfo.png)
 
-Usage:  `/b under d[#]`
+Usage: `/b under d [n]`
 
-**Aliases:** 
+`/b under all` affects all blocks, `/b under some` only natural ones.
 
-**Permissions:**
+**Aliases:** `[underlay]`
+
+**Permissions:** `voxelsniper.brush.underlay`
 
 ---
 
@@ -321,11 +355,9 @@ Blend brushes use standard brush size and several available shapes:
 * `/b bb`: Blend Ball
 * `/b bvd`: Blend Voxel Disc
 * `/b bv`: Blend Voxel
-* `/b bb water`: Blend Ball, toggles water exclusion
+* `/b <brush> water`: Toggles water exclusion, e.g. `/b bb water`
 
-**Aliases:**
-
-**Permissions:**
+**Permissions:** `voxelsniper.brush.blenddisc`, `voxelsniper.brush.blendball`, `voxelsniper.brush.blendvoxeldisc`, `voxelsniper.brush.blendvoxel`
 
 ---
 
@@ -340,6 +372,6 @@ Usage: `/b drain`
 * `/b drain d`: Toggles the shape of the brush to be a disc.
 * `/b drain true|false`: Uses either the true sphere algorithm or the normal one.
 
-**Aliases:**
+**Aliases:** `[dr]`
 
-**Permissions:**
+**Permissions:** `voxelsniper.brush.drain`

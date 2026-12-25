@@ -10,4 +10,4 @@ Clipboard Connect is a dynamic plugin for Minecraft, enabling the synchronizatio
 
 * [Download ClipboardConnect](https://modrinth.com/plugin/ClipboardConnect)
 * [Discord](https://discord.gg/intellectualsites)
-* [Issues & Features](https://github.com/IntellectualSites/ClipboardConnect/issues)
+* [Issues & Feature](https://github.com/IntellectualSites/ClipboardConnect/issues)

@@ -1,13 +1,12 @@
-# Setup
-
+# Comprehensive Setup Guide for Clipboard Connect with Redis on Docker
 ## Introduction
 This guide provides detailed steps for setting up the Clipboard Connect plugin for Minecraft with Redis. Choose from several setup options, with a preference for the automated setup process using Docker Compose.
 
 ## Contents
 - [Prerequisites](#prerequisites)
 - [Redis Setup Options](#redis-setup-options)
-    - [Option A: Automated Docker Compose Setup (Preferred)](#option-a-automated-docker-compose-setup-preferred)
-    - [Option B: Manual Docker Compose Setup](#option-b-manual-docker-compose-setup)
+    - [Option B: Automated Docker Compose Setup (Preferred)](#option-b-automated-docker-compose-setup-preferred)
+    - [Option A: Manual Docker Compose Setup](#option-a-manual-docker-compose-setup)
     - [Option C: Redis as a System Package](#option-c-redis-as-a-system-package)
 - [Configuring Clipboard Connect](#configuring-clipboard-connect)
 - [Verifying the Setup](#verifying-the-setup)
@@ -21,16 +20,16 @@ This guide provides detailed steps for setting up the Clipboard Connect plugin f
 
 ## Redis Setup Options
 
-### Option A: Automated Docker Compose Setup (Preferred)
+### Option B: Automated Docker Compose Setup (Preferred)
 This option uses the Clipboard Connect setup command to automatically generate the `docker-compose.yml` file and configure Redis, simplifying the setup process.
 
-#### A.1 Running Setup Command
+#### B.1 Running Setup Command
 In-game, use the `/clipboardconnect setup` command. Follow the on-screen instructions to automatically generate the Docker Compose file and start Redis.
 
-### Option B: Manual Docker Compose Setup
+### Option A: Manual Docker Compose Setup
 For those who prefer manual configuration, create and configure a Redis instance using Docker Compose.
 
-#### B.1 Creating a Redis Docker Container
+#### A.1 Creating a Redis Docker Container
 Create a `docker-compose.yml` file with the following content:
 
 ```yaml
@@ -48,7 +47,7 @@ volumes:
   redis-data:
 ```
 
-#### B.2 Starting Redis
+#### A.2 Starting Redis
 Run `docker-compose up -d` in the directory with your `docker-compose.yml` file.
 
 ### Option C: Redis as a System Package

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Permission packs are pre-selected, bundled permissions helping server managers to assign a package instead of many individual nodes.
+Permission packs are pre-selected, bundled permissions helping server managers to assign a package rather 30+ unique nodes.
 
 - `clipboardconnect.pack.basic`
 - `clipboardconnect.pack.admin`
