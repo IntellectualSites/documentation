@@ -48,6 +48,19 @@ worlds:
 
 _`<world>` indicates the name of that plotworld._
 
+## Hide flags from the plot info
+
+Flags with long values, such as `use`, can clutter the output of `/plot info`. To hide them there, add their names to `hidden-plot-info-flags` in the `plugins/PlotSquared/config/settings.yml`:
+
+```yaml
+general:
+  hidden-plot-info-flags:
+    - use
+    - break
+```
+
+This applies to all plots and to flags set by plot owners as well as default flags. It is a visual change only: The flags still apply and remain visible with `/plot info flags`. By default, no flags are hidden.
+
 ## Flag types
 
 ### BlockTypeList

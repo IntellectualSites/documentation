@@ -430,6 +430,9 @@ updatechecker:
 general:
   # Display scientific numbers (4.2E8)
   scientific: false
+  # Flags to hide from the flags shown in `/plot info`, e.g. 'use'
+  # This is a visual change only, the flags still apply and remain visible in `/plot info flags`
+  hidden-plot-info-flags: []
   # Replace wall when merging
   merge-replace-wall: true
   # Always show explosion Particles, even if explosion flag is set to false

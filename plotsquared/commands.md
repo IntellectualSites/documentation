@@ -76,6 +76,8 @@ The first plot location argument is optional. Alternatively, it refers to the pl
 
 With `-f` you get the administrative override to bypass the `hide-info` flag.
 
+You can [hide certain flags](plot-flags.md#hide-flags-from-the-plot-info) from the output of `/plot info`. `/plot info flags` always shows all of them.
+
 **Usage:**
 
 _Primary:_
