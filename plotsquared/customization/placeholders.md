@@ -75,10 +75,33 @@ _Available placeholders in 6.0.0 onwards:_
 | `%plotsquared_currentplot_size%`                  | Displays the size of a merged plot                                                                                    |
 | `%plotsquared_currentplot_creationdate%`          | Display the creation date of the plot                                                                                 |
 | `%plotsquared_total_grants%`                      | Display the total amount of plot grants                                                                               |
+| `%plotsquared_list_all%`                          | List of all plots on the server, sorted by creation date                                                              |
+| `%plotsquared_list_forsale%`                      | List of all plots that are for sale, sorted by creation date                                                          |
+| `%plotsquared_list_expired%`                      | List of all expired plots, sorted by creation date                                                                    |
+| `%plotsquared_list_top%`                          | List of all plots, sorted by rating                                                                                   |
+| `%plotsquared_list_shared%`                       | List of plots the player is added or trusted on, but does not own                                                     |
+| `%plotsquared_list_mine%`                         | List of plots the player owns                                                                                         |
+| `%plotsquared_list_(world or 'this')%`            | List of all plots in a specific world, sorted by creation date                                                        |
+| `%plotsquared_list_(player)%`                     | List of plots owned by the specified player                                                                           |
 | `%server_plot_count%`                             | Amount of all plots on the entire server                                                                              |
 | `%server_plot_count_(world or 'this')%`           | Amount of all plots on the entire server in the specified world                                                       |
 | `%server_base_plot_count%`                        | Amount of all plots on the entire server, counting merged plots as one                                                |
 | `%server_base_plot_count_(world or 'this')%`      | Amount of all plots on the entire server in the specified world, counting merged plots as one                         |
+
+### Plot list placeholders
+
+The `%plotsquared_list_...%` placeholders return a comma-separated list of plots, similar to `/plot list`:
+
+* Each plot is shown by its alias, or by its area and ID if it has no alias, for example `MyPlot, plotworld;1;2`.
+* A list contains at most 12 plots. Merged plots are listed as one.
+* `%plotsquared_list_shared%` only includes plots the player is added to (not trusted on) while an owner of the plot is online.
+* If no plots match, the `info.none` message from the language file is shown (`None` by default).
+
+`%plotsquared_list_(world or 'this')%` and `%plotsquared_list_(player)%` are only available with PlaceholderAPI. They are empty if the name is neither a plot world nor a player PlotSquared can look up immediately. If a world and a player share the same name, the world is used.
+
+{% hint style="warning" %}
+Looking up these lists frequently, for example on a scoreboard that updates every second, can affect server performance. The impact depends on the number of plots that are looked up, so be careful with large lists such as `%plotsquared_list_all%` and `%plotsquared_list_top%`. The limit of 12 plots does not reduce it, because all matching plots are collected and sorted first.
+{% endhint %}
 
 ## External placeholders
 
