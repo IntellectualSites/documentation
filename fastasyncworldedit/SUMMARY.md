@@ -13,6 +13,7 @@
 
 * [Brushes](advanced-features/brushes.md)
 * [Masks](advanced-features/masks.md)
+* [Excluding a region from edits](advanced-commands/selection.md)
 * [Patterns](advanced-features/patterns.md)
 * [Transforms](advanced-features/transforms.md)
 

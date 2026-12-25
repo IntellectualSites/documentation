@@ -95,7 +95,8 @@ initial block
 
 ## \#region
 
-**Desc**: inside the provided selection
+**Desc**: inside the provided selection  
+Use `!#region` with `//gmask` to [exclude a region from edits](../advanced-commands/selection.md).
 
 ## ~ &lt;mask&gt; \[min=1\] \[max=8\]
 

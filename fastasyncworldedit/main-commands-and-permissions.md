@@ -1015,7 +1015,8 @@ Flags:
 #### //gmask [mask]
 
 *Perm*: `worldedit.global-mask`  
-*Desc*: The global destination mask applies to all edits you do and masks based on the destination blocks (i.e. the blocks in the world).
+*Desc*: The global destination mask applies to all edits you do and masks based on the destination blocks (i.e. the blocks in the world).  
+Run it without a mask to remove the current one. See [Excluding a region from edits](advanced-commands/selection.md) for an example.
 
 #### //tips
 
@@ -1478,7 +1479,8 @@ e.g. >[stone,dirt],#light[0][5],$jungle
 
 ### #region
 
-*Desc*: inside the provided selection
+*Desc*: inside the provided selection  
+Use `!#region` with `//gmask` to [exclude a region from edits](advanced-commands/selection.md).
 
 ### ~ \<mask> [min=1] [max=8]
 
