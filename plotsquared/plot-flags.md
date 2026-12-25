@@ -190,6 +190,7 @@ Flags such as mob caps, interaction flags, etc, make use of entity categories. P
 | concrete-harden         | Set to `false` to disable concrete powder forming to concrete with water.                                                  | True          |
 | coral-dry               | Set to `true` to allow corals to dry within the plot.                                                                      | False         |
 | crop-grow               | Set to `false` to disable crop growing on the plot.                                                                        | True          |
+| copper-golem-transform  | Set to `true` to allow Copper Golems to turn into statues and statues to be reanimated in the plot (Minecraft 1.21.9+).    | False         |
 | copper-oxide            | Set to `true` to allow copper to oxide within the plot.                                                                    | False         |
 | deny-exit               | Set to `true` to disallow players from exiting the plot.                                                                   | False         |
 | deny-portal-travel      | Prevents players from travelling across dimensions by using portals.                                                       | False         |
