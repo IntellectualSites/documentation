@@ -1,5 +1,9 @@
 # Summary
 
+## Introduction
+
+* [Getting Started](./Getting-Started.md)
+
 ## Default Commands
 
 * [VoxelSniper Commands](./Commands.md)
@@ -7,6 +11,7 @@
 ## Customization
 
 * [Configuration](./Configuration.md)
+* [Permissions](./Permissions.md)
 
 ## Brushes
 

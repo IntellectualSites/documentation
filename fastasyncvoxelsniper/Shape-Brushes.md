@@ -181,7 +181,9 @@ These brushes create random splatters within a shape. First, blocks are randomly
 | Splatter Ball       | `/b sb`  | `splatterball`, `splatter_ball`          | `voxelsniper.brush.splatterball`      | A ball                    |
 | Splatter Disc       | `/b sd`  | `splatterdisc`, `splatter_disc`          | `voxelsniper.brush.splatterdisc`      | A flat, horizontal disc   |
 | Splatter Voxel      | `/b sv`  | `splattervoxel`, `splatter_voxel`        | `voxelsniper.brush.splattervoxel`     | A cube                    |
-| Splatter Voxel Disc | `/b svd` | `splattervoxeldisc`, `splatter_voxel_disc` | `voxelsniper.brush.splattervoxeldisc` | A flat, horizontal square |
+| Splatter Voxel Disc | `/b svd` | `splattervoxeldisc`, `splatter_voxel_disc` | `voxelsniper.brush.splattervoxeldisc` and `voxelsniper.brush.splattervoxel` | A flat, horizontal square |
+
+The splatter voxel disc brush needs both permissions: `voxelsniper.brush.splattervoxel` to select the brush and `voxelsniper.brush.splattervoxeldisc` to use it.
 
 They all have the same parameters, e.g. `/b sb s 500`:
 

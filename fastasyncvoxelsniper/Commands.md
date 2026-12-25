@@ -95,7 +95,7 @@ Performer long-name List. This command will give you the long-name versions of t
 
 ### Other `/vs` commands
 
-* `/vs range [range]`: Limits the distance at which you can snipe. Leave out the range to remove the limit.
+* `/vs range [range]`: Limits the distance in blocks at which you can snipe. Leave out the range to go back to the default, which is the view distance of the server.
 * `/vs enable`, `/vs disable`, `/vs toggle`: Turns sniping on or off for you.
 * `/vs info`: Shows the plugin version and links.
 * `/vs reload`: Reloads the configuration. Requires `voxelsniper.admin`.
@@ -113,7 +113,11 @@ The brush command is the gateway to the VoxelSniper box of world-editing wonders
 
 ![img.png](images/Commands/brush.png)
 
-**Usage:** `/b [size]` or `/b <brush> [instructions]`
+**Usage:**
+
+* `/b <size>`: Sets the brush size, from 0 to 500.
+* `/b <brush> [instructions]`: Selects a brush or changes its settings. See [here](./Permissions.md#brushes) for a list of all brushes.
+* `/b`: Switches back to the previous brush.
 
 **Aliases:** `[brush]`
 
@@ -137,7 +141,7 @@ Most brushes have their own in-game manual! To access this, we just ask VoxelSni
 
 A performer defines how a brush places blocks. First select a brush, then its performer with `/p <performer>`. The default performer is `m` (material).
 
-**Usage:** `/p <performer>`
+**Usage:** `/p <performer>`, or `/p` to show the current settings
 
 **Aliases:** `[performer, perf]`
 
@@ -145,9 +149,11 @@ A performer defines how a brush places blocks. First select a brush, then its pe
 
 The blocks for the performer are set with these commands. If you leave out the block, the block you are looking at is used:
 
-* `/v [pattern]`: The block or pattern to place. Aliases: `[voxel, vi]`
-* `/vr [block]`: The block to replace. Aliases: `[voxel_replace, vir]`
-* `/vl <blocks>`: Adds blocks to the voxel list. Put a `-` in front of a block to remove it. `/vl clear` clears the list. Aliases: `[voxel_list]`
+* `/v [pattern]`: The block or [FAWE pattern](https://intellectualsites.gitbook.io/fastasyncworldedit/advanced-features/patterns) to place. Only single blocks, random patterns (`50%stone,50%dirt`), random states (`*oak_log`), block categories (`##wool`), type or state changes (`^oak_stairs`) and the clipboard (`#clipboard`) are supported. Aliases: `[voxel, vi, voxelink, voxel_ink]`
+* `/vr [block]`: The block to replace. Aliases: `[voxelreplace, voxel_replace, vir, voxelinkreplace, voxel_ink_replace]`
+* `/vl <blocks>`: Adds blocks to the voxel list. Put a `-` in front of a block to remove it. `/vl clear` clears the list. Aliases: `[voxellist, voxel_list]`
+
+You can also set `/v` and `/vr` by [crouching and clicking a block](./Getting-Started.md#select-blocks-by-clicking).
 
 ![img.png](images/Commands/performerExample.png)
 
@@ -165,7 +171,36 @@ Examples:
 * To turn stairs that face north without changing other stairs, use `/b b`, `/p ii`, `/v oak_stairs[facing=east]` and `/vr oak_stairs[facing=north]`.
 * To replace everything except stone, use `/b b`, `/p xm`, `/v dirt` and `/vl stone`.
 
-You can list all performers with `/vs perf`.
+### All Performers
+
+| Performer | Aliases                   | Without physics                | Replaces                                             |
+|-----------|---------------------------|--------------------------------|------------------------------------------------------|
+| `m`       | `mat`, `material`         | `mp`, `mat-nophys`             | All blocks, except those that already have the type of the `/v` block |
+| `i`       | `ink`                     | `ip`, `ink-nophys`             | All blocks                                           |
+| `c`       | `combo`                   | `cp`, `combo-nophys`           | All blocks                                           |
+| `mm`      | `mat-mat`                 | `mmp`, `mat-mat-nophys`        | Blocks with the same type as `/vr`                   |
+| `im`      | `ink-mat`                 | `imp`, `ink-mat-nophys`        | Blocks with the same type as `/vr`                   |
+| `cm`      | `combo-mat`               | `cmp`, `combo-mat-nophys`      | Blocks with the same type as `/vr`                   |
+| `mi`      | `mat-ink`                 | `mip`, `mat-ink-nophys`        | Blocks with the same block state as `/vr`            |
+| `ii`      | `ink-ink`                 | `iip`, `ink-ink-nophys`        | Blocks with the same block state as `/vr`            |
+| `ci`      | `combo-ink`               | `cip`, `combo-ink-nophys`      | Blocks with the same block state as `/vr`            |
+| `mc`      | `mat-combo`               | `mcp`, `mat-combo-nophys`      | Blocks with the same block state as `/vr`            |
+| `ic`      | `ink-combo`               | `icp`, `ink-combo-nophys`      | Blocks with the same block state as `/vr`            |
+| `cc`      | `combo-combo`             | `ccp`, `combo-combo-nophys`    | Blocks with the same block state as `/vr`            |
+| `xm`      | `exclude-mat`             | -                              | Blocks that are not in the voxel list                |
+| `xi`      | `exclude-ink`             | -                              | Blocks that are not in the voxel list                |
+| `xc`      | `exclude-combo`           | -                              | Blocks that are not in the voxel list                |
+| `nm`      | `include-mat`             | -                              | Blocks that are in the voxel list                    |
+| `ni`      | `include-ink`             | -                              | Blocks that are in the voxel list                    |
+| `nc`      | `include-combo`           | -                              | Blocks that are in the voxel list                    |
+
+You can also list all performers in game with `/vs perf`.
+
+{% hint style="info" %}
+All performers place the whole block state of the `/v` block, so performers with the same description in this table currently do the same. The "no physics" variants currently do not differ from the normal ones either.
+
+The voxel list always compares the whole block state. For example, `oak_stairs` in the list does not match stairs that face another direction than the default one.
+{% endhint %}
 
 {% hint style="info" %}
 Some brushes, such as the erosion brush, do not use performers as it would not augment their functionality.
@@ -316,11 +351,11 @@ Usage: `/b over info`
 **Permissions:** `voxelsniper.brush.overlay`
 
 {% hint style="info" %}
-By default, this brush will only paint over "natural" materials (stone, dirt, gravel, grass, trees, ores, etc)
+By default, this brush will only paint over "natural" materials (stone, dirt, gravel, grass, sand, sandstone, clay, etc). Trees are not included, and ores only for the gunpowder.
 {% endhint %}
 
 The area covered by the Overlay Brush is defined by the brush size variable.
-When using this brush, the arrow tool will "spray down" onto the topmost blocks of the spray zone.
+When using this brush, the arrow tool will "spray down" onto the topmost blocks of the spray zone and replace them. The gunpowder places the blocks on top of the surface instead. The default depth is 3.
 
 **/b over all** will set the brush to paint over all material types.
 You can return to "natural" mode with **/b over some**.
@@ -357,7 +392,7 @@ What you see through `/b sover info`:
 
 ![img.png](images/Commands/splatterOverlayInfo.png)
 
-The `/v` Voxel Select value is used to paint in, as an overlay brush would, using the seed (s), growth (g) and recursion (r) of the splatter.
+The `/v` Voxel Select value is used to paint in, as an overlay brush would, using the seed (s), growth (g) and recursion (r) of the splatter. The arrow replaces the surface, the gunpowder places the blocks on top of it.
 
 ---
 
@@ -368,7 +403,11 @@ The Underlay is essentially the opposite of the Overlay Brush and will paint the
 
 Usage: `/b under d [n]`
 
-`/b under all` affects all blocks, `/b under some` only natural ones.
+`/b under all` affects all blocks, `/b under some` only natural ones (default). The default depth is 3.
+
+{% hint style="warning" %}
+Use the arrow for this brush. The gunpowder currently does nothing.
+{% endhint %}
 
 **Aliases:** `[underlay]`
 
@@ -401,6 +440,8 @@ Blend brushes use standard brush size and several available shapes:
 * `/b bvd`: Blend Voxel Disc
 * `/b bv`: Blend Voxel
 * `/b <brush> water`: Toggles water exclusion, e.g. `/b bb water`
+
+**Aliases:** `[blenddisc, blend_disc]`, `[blendball, blend_ball]`, `[blendvoxeldisc, blend_voxel_disc]`, `[blendvoxel, blend_voxel]`
 
 **Permissions:** `voxelsniper.brush.blenddisc`, `voxelsniper.brush.blendball`, `voxelsniper.brush.blendvoxeldisc`, `voxelsniper.brush.blendvoxel`
 

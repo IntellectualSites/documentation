@@ -4,7 +4,7 @@
 Apart from the fill down brush, these brushes do not use performers. If only one action is described, the arrow and the gunpowder do the same.
 {% endhint %}
 
-See also the [erosion](./Commands.md#the-erosion-brush), [overlay](./Commands.md#the-overlay--topsoil-brush) and [blend](./Commands.md#blend-brushes) brushes.
+See also the [erosion](./Commands.md#the-erosion-brush), [overlay](./Commands.md#the-overlay-topsoil-brush) and [blend](./Commands.md#blend-brushes) brushes.
 
 ## Biome Brush
 

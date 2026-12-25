@@ -1,6 +1,13 @@
 # Environment brushes
 ## The Tree Brush
 **/b t [treetype]**: The tree brush plants a tree onto the block  clicked. The block must be able to support Minecraft's in-game tree-growth mechanics, so it must not be covered. You can specify which  tree type you wish. The available tree types can be listed with **/b t list**.
+
+The arrow plants the tree on top of the clicked block, the gunpowder at the position of the clicked block.
+
+**Aliases:** `[tree, treesnipe, tree_snipe]`
+
+**Permissions:** `voxelsniper.brush.treesnipe`
+
 ### VoxelTrees Brush
 
 **/b gt [parameter] [value]**
@@ -12,15 +19,15 @@ Each parameter is set with its own command, e.g. `/b gt tt 2`. Use **/b gt info*
 * **wt** - wood type *[block]*
     * The log you want on your tree, e.g. `oak_log` (default) or `spruce_log`.
 * **tt** - tree thickness *[whole number]*
-    * This field will determine the thickness of the entire tree, note that the base doesn't generate in a typical "disc" form, rather a more squared off disc. For example, inputting "2" will create a 2x2 trunk, "1" will create a 1x1 trunk, "3" will  create a 3x3 trunk, etc. Just keep playing with the values to find a  thickness you like.
+    * This field will determine the thickness of the entire tree. It is the radius of the trunk around its center block, so "0" will create a 1x1 trunk, "1" (default) a 3x3 trunk, and "2" a 5x5 trunk without corners. Just keep playing with the values to find a thickness you like.
 * **rf** - root float *[true or false]*
     * Will determine if roots "float" above the surface
 * **sh** - starting height *[whole number]*
     * Determines the starting height of the tree. Using 5 will float the tree 5 metres above the ground.
 * **rl** - root length *[whole number]*
     * How long the roots will get.
-* **ts** - trunk slope chance *[0-100]*
-    * This will alter the percentage of how often, and the degree a tree will slope out its trunk. Using a low number will make extremely straight trees while "100" will produce very willowy trees and split  apart and slope dramatically.
+* **ts** - trunk slope chance *[1-100]*
+    * This will alter the percentage of how often, and the degree a tree will slope out its trunk. Using a low number will make extremely straight trees while "100" will produce very willowy trees and split  apart and slope dramatically. Do not use "0", as it currently causes an error.
 * **bl** - branch length *[whole number]*
     * Determines the length of the branches that are generated
 * **minr** - minimum amount of roots *[whole number]*
@@ -34,16 +41,34 @@ Each parameter is set with its own command, e.g. `/b gt tt 2`. Use **/b gt info*
     * Will determine the size of the leaf balls that will be generated.
 * **/b gt default** - restore default parameters
 
+A minimum cannot be higher than its maximum, so increase the maximum first. The default values can be changed in the [`config.yml`](./Configuration.md#brush-properties).
+
 A complex brush with MANY settings that allow you to create a variety of tree species, from realistic to fantastical. Experimentation is a must.
+
+**Aliases:** `[generatetree, generate_tree]`
+
+**Permissions:** `voxelsniper.brush.generatetree`
 
 ## Clean Snow Brush
 
 * **/b cls**: The Clean Snow brush removes floating snow tiles. The brush is set to non-true circles by default.
-* **/b cls true|false**: Sets whether the brush uses true or false circles. 
+* **/b cls true|false**: Sets whether the brush uses true or false circles.
+
+{% hint style="danger" %}
+Do not use this brush. It currently mixes up the coordinates, so it removes blocks somewhere else in the world instead of the floating snow.
+{% endhint %}
+
+**Aliases:** `[cleansnow, clean_snow]`
+
+**Permissions:** `voxelsniper.brush.cleansnow`
 
 ## Clone Stamp Brush
 
 Let's clone a street lamp styled structure. 
+
+**Aliases:** `[clonestamp, clone_stamp]`
+
+**Permissions:** `voxelsniper.brush.clonestamp`
 
 ### Setting up an appropriate Clone Zone
 
@@ -80,8 +105,14 @@ Often, this is as simple as inverting the centroid value from the Clone Zone's. 
 * **/b cs a**: No-Air Clone Stamp the Clone Zone in, but does not stamp in the air blocks from the clone zone. This will build your stamp into the surrounding landscape.
 * **/b cs f**: Fill Stamp replaces ONLY the empty blocks in the stamp zone. All existing blocks in the stamp zone will remain untouched.
 
+These modes can also be set with their full names: `/b cs default`, `/b cs no_air` and `/b cs fill`.
+
+{% hint style="warning" %}
+The Fill Stamp currently does not work. It places all blocks at the clicked block instead of their own position. Also, the chat message always shows "Fill", no matter which mode you select.
+{% endhint %}
+
 {% hint style="info" %}
-This function is ideal for using the clone stamp brush with clumps for terraforming.
+The Fill Stamp is meant for using the clone stamp brush with clumps for terraforming.
 {% endhint %}
 
 ## CopyPasta Brush
@@ -89,10 +120,14 @@ This function is ideal for using the clone stamp brush with clumps for terraform
 
 This is a 2-point cuboid copy and paste brush for snipers, **with rotation!**
 
-For safety reasons, Snipers are limited to copying a region smaller than 10k blocks, which will accommodate a 21x21x21 region. The limit can be changed with `block-limit` in the `config.yml`. Snipers may also toggle the pasting of air with **/b cp air** if they so desire. You can set the rotation with **/b cp [n]**, where n is 0, 90, 180 or 270 degrees clockwise. The axis of rotation should be the column of your first point selection, but that is still being tested. Functionality of this brush is as follows:
+For safety reasons, Snipers are limited to copying a region smaller than 10,000 blocks, which will accommodate a 21x21x21 region. The limit can be changed with `block-limit` in the `config.yml`. Snipers may also toggle the pasting of air with **/b cp air** if they so desire. You can set the rotation with **/b cp [n]**, where n is 0, 90, 180 or 270 degrees clockwise. The axis of rotation should be the column of your first point selection, but that is still being tested. Functionality of this brush is as follows:
 
 1. Select two corners with the arrow (remember which you clicked first).
 2. Copy the region with the powder.
 3. Paste as many times as you would like with the powder, the blocks will be pasted as if this new point was the first block you had clicked with the arrow.
 4. You may switch rotation at any point without losing your block array, but you cannot change the axis of rotation.
 5. You may reset the brush at any time in the process by clicking the arrow a third time.
+
+**Aliases:** `[copypasta, copy_pasta]`
+
+**Permissions:** `voxelsniper.brush.copypasta`

@@ -8,8 +8,24 @@ Stencil works similarly to schematics, you select an area, save it and later loa
     * *full: Paste all blocks, including air.*
     * *replace: Paste everything except air, and replace existing blocks.*
 
+The stencils are saved as `plugins/FastAsyncVoxelSniper/stencils/[name].vstencil`. If you select three points while an existing stencil is loaded, it is overwritten.
+
+{% hint style="warning" %}
+The `replace` method currently places blocks in the wrong position, unless the paste point of the stencil is at its lowest x and z coordinates. This also affects the StencilList brush if the stencil is not rotated.
+{% endhint %}
+
+**Aliases:** `[stencil]`
+
+**Permissions:** `voxelsniper.brush.stencil`
+
 ## StencilList Brush
 
 StencilList brush takes existing stencils and pastes them in a random order. This can be useful, for example, for pasting a set of trees. To create a StencilList, navigate to **plugins/FastAsyncVoxelSniper/stencilLists/** and create a .txt file, the name of this file is the same as your stencilList name. The contents of the file is each stencil name on its own line, without the `.vstencil` ending.
 
-To load a stencilList, you type **/b sl [fill|full|replace] [name]**. Now when you right-click with your arrow, it pastes randomly one of the stencils defined in the file.
+To load a stencilList, you type **/b sl [fill|full|replace] [name]**. Now when you right-click with your arrow, it pastes randomly one of the stencils defined in the file. The gunpowder does the same, but also rotates the stencil randomly by 0, 90, 180 or 270 degrees.
+
+* **/b sl info**: Shows in-game help.
+
+**Aliases:** `[stencillist, stencil_list]`
+
+**Permissions:** `voxelsniper.brush.stencillist`
