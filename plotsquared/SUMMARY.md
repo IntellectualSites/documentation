@@ -20,6 +20,12 @@
 * [Vanilla tags](./vanilla-tags.md)
 * [WorldEdit & FastAsyncWorldEdit features](./worldedit-features.md)
 
+## Addons
+
+* [HoloPlots](./addons/holoplots.md)
+* [Plot2Dynmap](./addons/plot2dynmap.md)
+* [PlotHider](./addons/plothider.md)
+
 ## API
 
 * [API documentation](./api/api-documentation.md)
