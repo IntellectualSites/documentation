@@ -103,6 +103,7 @@ worlds:
         add: 0
         trust: 0
         biome: 0
+        clear: 0
       # Whether the setting should be active
       use: false
     world:
@@ -144,10 +145,11 @@ If the economy feature is activated, players have to pay for some commands. This
 |---------|-----------------------------------------------------|----------------------------------------|---------|
 | `claim` | `/plot claim`, `/plot auto`                         | Plots the player owns                  | 100     |
 | `merge` | `/plot merge`, `/plot auto` with multiple plots     | Plots that are merged together         | 100     |
-| `sell`  | `/plot delete`, **received** for each deleted plot   | Plots the player owns                  | 100     |
+| `sell`  | `/plot delete`, **received** for each deleted plot  | Plots the player owns                  | 100     |
 | `add`   | `/plot add`, charged for each added player          | Plots merged together, 1 if not merged | 0       |
 | `trust` | `/plot trust`, charged for each trusted player      | Plots merged together, 1 if not merged | 0       |
 | `biome` | `/plot biome`                                       | Plots merged together, 1 if not merged | 0       |
+| `clear` | `/plot clear`                                       | Plots merged together, 1 if not merged | 0       |
 
 A price of `0` makes the command free. You can use the `plots` variable for dynamic prices. In this example, changing the biome costs 50 for each plot of a merged plot:
 

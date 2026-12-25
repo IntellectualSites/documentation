@@ -1024,6 +1024,8 @@ _Secondary:_
 
 Clear the plot you stand on. It doesn't reset any plot settings or flag (except the biome setting).
 
+If the economy feature is activated in the `worlds.yml` for this world, clearing the plot can cost money (see [Command Prices](configuration/worlds.md#command-prices)).
+
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
 **Usage:**
