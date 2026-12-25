@@ -128,6 +128,6 @@ worlds:
     natural_mob_spawning: false
     # Whether spawners are spawning mobs
     mob_spawner_spawning: false
-    # Global plot flags, see: https://intellectualsites.github.io/plotsquared-documentation/plot-flags
+    # Global plot flags, see: https://intellectualsites.gitbook.io/plotsquared/plot-flags
     flags: {}
 ```

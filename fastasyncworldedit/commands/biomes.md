@@ -1,24 +1,26 @@
-# Biomelist
+# Biome Commands
+
+## Biomelist
 
 Read more about biomes [here](https://minecraft.wiki/w/Biome).
 
 Get a list of all available biomes in Bukkit.
 
-## Usage
+### Usage
 
 `//biomelist [-p <page>]`
 
-## Permission
+### Permission
 
 `worldedit.biome.list`
 
-## Visual Example
+### Visual Example
 
 <figure>
 <img src="https://i.imgur.com/mvdiNnQ.png" alt="biomelist.png" />
 </figure>
 
-# Biomeinfo
+## Biomeinfo
 
 Displays the current biome.
 
@@ -28,25 +30,25 @@ Displays the current biome.
 -   If the `-p` flag is specified, the command will instead display the
     biome of the chunk you are currently in (picture 2).
 
--   If the `-t` flag is specified, is the biome of the target block in
+-   If the `-t` flag is specified, the biome of the target block in
     your
     [crosshair](https://minecraft.wiki/w/File:HUD_example.png)
     (picture 3) will be displayed.
 
-Biomes are independent of the Y-Axis in version \*prior\* to 1.16. From
+Biomes are independent of the Y-Axis in versions *prior* to 1.16. From
 1.16 and onwards biomes are now defined in 4x4x4 sections. More (rather
 technical) information regarding the new format can be found
-[here](https://wiki.vg/Protocol#Chunk_Data)
+[here](https://minecraft.wiki/w/Java_Edition_protocol/Chunk_format)
 
-## Usage
+### Usage
 
 `//biomeinfo [-p] [-t]`
 
-## Permission
+### Permission
 
 `worldedit.biome.info`
 
-## Visual Examples
+### Visual Examples
 
 1.  ![biomeinfo.png](https://i.imgur.com/PxB1JOG.png)
 
@@ -54,30 +56,30 @@ technical) information regarding the new format can be found
 
 3.  ![biomeinfo-t.png](https://i.imgur.com/R5G8XP9.png)
 
-# Setbiome
+## Setbiome
 
 Set the biome of the region selection.
 
--   By default, the commands changes the biome(s) in your selection
+-   By default, the command changes the biome(s) in your selection
     (picture 1).
 
 -   Use `-p` to ignore the selection and change the biome at your
     current position (picture 2).
 
-Biomes are independent of the Y-Axis in version \*prior\* to 1.16. From
+Biomes are independent of the Y-Axis in versions *prior* to 1.16. From
 1.16 and onwards biomes are now defined in 4x4x4 sections. More (rather
 technical) information regarding the new format can be found
-[here](https://wiki.vg/Protocol#Chunk_Data)
+[here](https://minecraft.wiki/w/Java_Edition_protocol/Chunk_format)
 
-## Usage
+### Usage
 
 `//setbiome <biome> [-p]`
 
-## Permission
+### Permission
 
 `worldedit.biome.set`
 
-## Visual Examples
+### Visual Examples
 
 1.  ![setbiome.png](https://i.imgur.com/ut2Im7O.png)
 

@@ -16,7 +16,7 @@ Direct links to versions:
 * [v5.10.0](#v5100)
 * [v5.10.1](#v5101)
 * [v5.10.2](#v5102)
-* [v5.10.3]Internal changes, no public version released.
+* v5.10.3: Internal changes, no public version released.
 * [v5.10.4](#v5104)
 * [v5.10.5](#v5105)
 * [v5.11.0](#v5110)

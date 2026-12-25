@@ -6,7 +6,7 @@
 * Major upgrade diff: [intellectualsites.github.io/plotsquared-api-diff](https://intellectualsites.github.io/plotsquared-diff/)
 
 {% hint style="tip" %}
-Gradle is the recommended when working with the PlotSquared API. Ensure the [toolchain](https://docs.gradle.org/current/userguide/toolchains.html) points to Java 17 or higher.
+Gradle is the recommended build tool when working with the PlotSquared API. Ensure the [toolchain](https://docs.gradle.org/current/userguide/toolchains.html) points to Java 17 or higher.
 {% endhint %}
 
 {% hint style="info" %}
@@ -15,7 +15,7 @@ If you are looking for snapshots, add the repository of S01 OSS Sonatype (`https
 
 ### Gradle - PlotSquared Core
 
-If you need to access the Bukkit module of PlotSquared, copy the example below.
+If you need to access the Bukkit module of PlotSquared, use the example below instead.
 
 ```kotlin
 repositories {
@@ -143,7 +143,7 @@ See: [PlotAreaManager.java](https://github.com/IntellectualSites/PlotSquared/blo
 
 ### Clusters
 
-Clusters can be created within existing plot areas, or they can be created in a previously non-plot world, which will in turn create it's own plot area.
+Clusters can be created within existing plot areas, or they can be created in a previously non-plot world, which will in turn create its own plot area.
 
 See: [PlotCluster.java](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/plot/PlotCluster.java)
 See: [PlotSquared.java](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/PlotSquared.java)

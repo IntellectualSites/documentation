@@ -13,7 +13,7 @@ This can be used to display the installed FAWE version.
 
 ## Threads
 
-This command print all thread stacks. As the output is very long, it is best used via the console.
+This command prints all thread stacks. As the output is very long, it is best used via the console.
 
 **Usage:**
 `/fawe threads`
@@ -45,7 +45,7 @@ This reloads the plugin with the latest configuration.
 
 ## Timezone
 
-Change the time zone for the internal time definition of FAWE. This command assists player to measure the time correctly 
+Change the time zone for the internal time definition of FAWE. This command helps players to measure the time correctly 
 to recover the snapshots. The time is used in particular for snapshots, as these are saved and assigned with a time specification.
 
 **Usage:**
@@ -60,7 +60,7 @@ to recover the snapshots. The time is used in particular for snapshots, as these
 ## Debugpaste
 
 Generate and upload basic server information, the last server-log and snapshots from the FAWE configuration to 
-https://athion.net/ISPaster/paste for a faster technical support. This information is important for identifying customer 
+https://athion.net/ISPaster/paste for faster technical support. This information is important for identifying customer 
 mistakes or technical problems and replicating bugs.
 
 {% hint style="tip" %}

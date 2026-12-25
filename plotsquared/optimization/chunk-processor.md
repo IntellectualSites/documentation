@@ -3,8 +3,8 @@
 ## Introduction
 
 {% hint style="danger" %}
-This is a new feature, not a magical solution to all your problems.
-It is however very efficient, and will hardly leave a footprint when there are no chunks to process.
+This is not a magical solution to all your problems.
+It is, however, very efficient, and will hardly leave a footprint when there are no chunks to process.
 {% endhint %}
 
 The chunk processor will process chunks before they are saved / loaded from disk. It is lightweight at the moment with the **following capabilities**:
@@ -13,6 +13,7 @@ The chunk processor will process chunks before they are saved / loaded from disk
 * Clear blockstates if a dangerous amount is detected
 
 ## Purpose
+
 The **purpose** of the processor is to:
 
 * Decrease server lag
@@ -44,7 +45,7 @@ chunk-processor:
   # Auto trim will not save chunks which aren't claimed
   auto-trim: false
   # Max tile entities per chunk
-  max-tiles: 3
+  max-tiles: 4096
   # Max entities per chunk
   max-entities: 512
   # Disable block physics
@@ -59,6 +60,4 @@ When the chunk processor is activated, players will not be able to use tile enti
 If using Paper, you may also enable `tile-entity-check` under the paper components. This will prevent players from placing new tile entities when the tile entity limit has been reached in that particular chunk.
 {% endhint %}
 
-For more information about tile entities see:
-https://papermc.io/javadocs/paper/1.18/org/bukkit/block/package-tree.html +
-(Or do a google search.)
+For more information about tile entities see the [PaperMC Javadocs](https://jd.papermc.io/paper/1.21/org/bukkit/block/TileState.html).

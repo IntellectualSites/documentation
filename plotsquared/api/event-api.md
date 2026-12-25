@@ -21,8 +21,8 @@ public class MyPlotPlugin extends JavaPlugin {
     public void onEnable() {
         MyPlotPlugin.THIS = this;
         if (Bukkit.getPluginManager().getPlugin("PlotSquared") != null) {
-        // Do something
-       }
+            // Do something
+        }
     }
 }
 ```

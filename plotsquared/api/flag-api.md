@@ -6,7 +6,8 @@ A plot flag is any property that can be assigned to a plot, that will alter its 
 
 To create a new flag, simply extend PlotFlag, or one of the default types:
 
-### Flag Types:
+### Flag Types
+
 * [BlockTypeListFlag](https://intellectualsites.github.io/plotsquared-javadocs/core/com/plotsquared/core/plot/flag/types/BlockTypeListFlag.html) (Holds WorldEdit BlockTypes)
 * [BlockTypeWrapper](https://intellectualsites.github.io/plotsquared-javadocs/core/com/plotsquared/core/plot/flag/types/BlockTypeWrapper.html)
 * [BooleanFlag](https://intellectualsites.github.io/plotsquared-javadocs/core/com/plotsquared/core/plot/flag/types/BooleanFlag.html)
@@ -34,7 +35,7 @@ In this example, we're querying the state of the PvpFlag, which is a `BooleanFla
 ## Creating a flag
 
 Each flag contains one immutable value. The type of this value is supplied as a generic
-parameter to the PlotFlag class, like such:
+parameter to the PlotFlag class, like so:
 
 ```java
 import com.plotsquared.core.plot.flag.FlagParseException;
@@ -86,7 +87,7 @@ public YourFlag parse(@NotNull final String input) throws FlagParseException {
 }
 ```
 
-The caption is created in the same way as for the constructor. There are some pre-made error captions in the message_en.json file, prefixed with `lags.flag_error_`. The FlagParseException takes in further parameters that will replace the placeholder values in the caption (`+<{value}>+`), if needed.
+The caption is created in the same way as for the constructor. There are some pre-made error captions in the `messages_en.json` file, prefixed with `flags.flag_error_`. The FlagParseException takes in further parameters that will replace the placeholder values in the caption (`<value>`), if needed.
 
 {% hint style="warning" %}
 This method should *NEVER* return null. If the value cannot be parsed, throw an exception.
@@ -104,7 +105,7 @@ All flags must be registered in the `GlobalFlagContainer`, or else they will not
 Each flag will be applied to every plot, so it is necessary to pick appropriate default flag values.
 
 To register a flag, use:
-`com.plotsquared.plot.flags.GlobalFlagContainer.getInstance().addFlag(flagInstance)`
+`com.plotsquared.core.plot.flag.GlobalFlagContainer.getInstance().addFlag(flagInstance)`
 
 `GlobalFlagContainer` instance will be initialized after the plugin is enabled, calling `GlobalFlagContainer.getInstance()` before enable will always return null.
 

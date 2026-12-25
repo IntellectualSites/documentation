@@ -8,19 +8,23 @@ For command related permissions, see [here](../main-commands-and-permissions.md)
 
 - `fawe.admin` (allow bypassing through `/wea` command)
 - `fawe.bypass` (automatically bypass WorldEdit restrictions and limits)
+- `fawe.bypass.regions` (bypass the region restrictions)
 - `worldedit.anyblock` (bypass `disallowed-blocks` in the `worldedit-config.yml`)
+- `worldedit.anyblock.nbt` (use blocks with custom NBT data)
+- `worldedit.limit.unrestricted` and `worldedit.timeout.unrestricted` (go beyond the maximum of `//limit` and `//timeout`)
+- `worldedit.override.bedrock` (break bedrock with the super pickaxe)
 - `worldedit.inventory.unrestricted` (bypass inventory restrictions if those are enabled)
 
 ## User permissions
 
 - `fawe.limit.<limitgroup>` (Grants the user the specific group of limits. With the limitgroup `unlimited` all limits are infinite.)
-- [`fawe.permpack.basic`](https://github.com/IntellectualSites/FastAsyncWorldEdit/blob/main/worldedit-bukkit/src/main/resources/plugin.yml#L31) (A bunch of WorldEdit perms which are okay to use on a creative server)
+- [`fawe.permpack.basic`](https://github.com/IntellectualSites/FastAsyncWorldEdit/blob/main/worldedit-bukkit/src/main/resources/plugin.yml#L31) (A bunch of WorldEdit permissions which are okay to use on a creative server)
 - `worldedit.navigation.jumpto.tool` (Access to the "jumpto" tool)
 - `worldedit.navigation.thru.tool` (Access to the "thru" tool)
 
 ## Region permissions
 
-FAWE by default is restricted to regions, this is useful for servers wanting to give ordinary players access to WorldEdit. To enable region restrictions, set config setting `region-restrictions` true, and give players the appropriate region permission.  If you want an admin to be able to WorldEdit anywhere using `//wea` command, give them the `fawe.admin` permission.
+FAWE by default is restricted to regions, this is useful for servers wanting to give ordinary players access to WorldEdit. To enable region restrictions, set config setting `region-restrictions` true, and give players the appropriate region permission.  If you want an admin to be able to WorldEdit anywhere using the `//wea` command, give them the `fawe.admin` permission.
 
 ### WorldGuard
 

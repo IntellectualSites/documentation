@@ -40,7 +40,7 @@ This allows you to update various parts of the plot. The components that exist a
 * `floor`: Blocks in the plot floor
 * `air`: Blocks in the area above the plot floor
 * `all`: All blocks in a plot
-* `wall`: Blocks inside of plot wall
+* `wall`: Blocks inside the plot wall
 * `border`: Blocks in the plot border
 * `outline`: Blocks in the area surrounding the plot
 * `middle`: The block(s) in the middle of the plot
@@ -51,6 +51,5 @@ This is a powerful system as it allows you to use the power of [BlockBuckets](..
 
 ## Disallowed blocks
 
-Version v5.11.0 introduced a new safety measure to prevent unsafe blocks from being used in plot components. This was a feature in early version 4 releases, but was removed in favour of the WorldEdit block blacklist. The settings file (settings.yml) now contains a list of blacklisted blocks ([these](../configuration/settings.md) by default). To override the
-blacklist, give yourself the permission node `plots.admin.unsafe`.
+Version v5.11.0 introduced a new safety measure to prevent unsafe blocks from being used in plot components. This was a feature in early version 4 releases, but was removed in favour of the WorldEdit block blacklist. The settings file (settings.yml) now contains a list of blacklisted blocks ([these](../configuration/settings.md) by default). To override the blacklist, give yourself the permission node `plots.admin.unsafe`.
 

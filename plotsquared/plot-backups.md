@@ -50,9 +50,9 @@ If you skip the backup, the previous state of the plot cannot be restored unless
   * Permission: `plots.backup.save` (and `plots.admin.backup.other` if you're not the plot owner)
 
 * /plot backup list
-    * List available plot backups +
+  * List available plot backups
   * Permission: `plots.backup.list` (and `plots.admin.backup.other` if you're not the plot owner)
 
 * /plot backup load
-    * Restore a plot from the specified backup. +
+  * Restore a plot from the specified backup.
   * Permission: `plots.backup.load` (and `plots.admin.backup.other` if you're not the plot owner)

@@ -2,12 +2,12 @@
 
 ## Step 1: Choosing a directory
 
-The following is the line which corresponds to the schematic export directory. An absolute path is required for the `save_path` node.
-For example: `C:/xampp/htdocs/schematics/` or `C:/wamp/www/schematics` or `C:/minecraft/plugins/PlotSquared/schematics` .
+The following is the line in the `settings.yml` which corresponds to the schematic export directory. Use an absolute path for a folder outside of the PlotSquared folder. Relative paths start in `plugins/PlotSquared`.
+For example: `C:/xampp/htdocs/schematics/` or `C:/wamp/www/schematics` or `C:/minecraft/plugins/PlotSquared/schematics`.
 
 ```yaml
-schematics:
-  save_path: /var/www/schematics
+paths:
+  schematics: "/var/www/schematics"
 ```
 
 ## Step 2: Exporting a schematic

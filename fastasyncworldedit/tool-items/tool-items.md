@@ -2,7 +2,7 @@
 
 ## Navigation Tool Item
 
-One way of teleporting you with FAWE is through the use of a "navigation-item". By default, this is the
+One way of teleporting with FAWE is through the use of a "navigation-item". By default, this is the
 vanilla `compass`. The item is changeable in the `worldedit-config.yml`:
 
 ```yaml
@@ -11,9 +11,9 @@ navigation-wand:
   max-distance: 100
 ```
 
-With left-click you executing the [Jumpto](../commands/navigation/navigation.md#jumpto) command, and with right-click your executing the [Thru](../commands/navigation/navigation.md#thru) command.
+With a left-click you execute the [Jumpto](../commands/navigation/navigation.md#jumpto) command, and with a right-click you execute the [Thru](../commands/navigation/navigation.md#thru) command.
 
-The FAWE tool items (inclusive the navigation tool) can be obtained e.g. via the normal creative inventory or with the `//wand -n` command (see [Wand](../commands/selection/selection.md#wand)).
+The FAWE tool items (including the navigation tool) can be obtained e.g. via the normal creative inventory or with the `//wand -n` command (see [Wand](../commands/selection/selection.md#wand)).
 
 **Permissions:**
 - `worldedit.navigation.jumpto.tool`
@@ -40,7 +40,7 @@ The FAWE tool items can be obtained e.g. via the normal creative inventory or wi
 
 ## Far Wand
 
-Positions are defined same as the Wand Tool item but with infinite range and a possible other item.
+Positions are defined the same way as with the Wand Tool Item but with infinite range and with any other tool.
 
 Take a tool in main hand. Left-clicking a block with this farwand-item defines the primary position (aka "pos1") and right click defines the secondary
 position(s) (aka "pos2").

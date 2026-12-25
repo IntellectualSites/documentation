@@ -14,6 +14,10 @@ platform: "Bukkit"
 # Show additional information in console. It helps us at IntellectualSites to find out more about an issue.
 # Leave it off if you don't need it, it can spam your console.
 debug: true
+# The activity of high-frequency event listener can be deactivated here to improve the server performance.
+# Affected settings: 'redstone' settings here below. Affected flags: 'disable-physics', 'redstone'.
+# Only deactivate this setting if you do not need any of the mentioned settings or flags.
+high-frequency-listener: true
 
 # Redstone related settings
 redstone:
@@ -173,6 +177,11 @@ done:
 paths:
   schematics: "schematics"
   templates: "templates"
+  # If schematics used for generation should be searched for in the path.schematics location
+  #  - This setting exists and is `false` by default for backwards compatibility.
+  #  - If false then generation schematics must be located in `schematics`
+  #  - Schematics must still always be under GEN_ROAD_SCHEMATIC/<world> etc.
+  use-schematics-path-for-gen-schematics: false
 
 # Schematic interface related settings
 web:
@@ -223,6 +232,8 @@ teleport:
   per-world-visit: false
   # Search merged plots for having multiple owners when using the visit command
   visit-merged-owners: true
+  # Allows to teleport based on block size instead to spawn on the highest block at the home command
+  sized-based: true
 
 # Chunk processor related settings
 # See https://intellectualsites.gitbook.io/plotsquared/optimization/chunk-processor for more information.
@@ -308,6 +319,8 @@ paper-components:
   paper-listeners: true
   # Prevent entities from leaving plots
   entity-pathing: true
+  # Prevent entities from leaving plots, even by pushing or pulling
+  entity-movement: false
   # Cancel entity spawns when the chunk is loaded if the PlotArea's mob spawning is off
   cancel-chunk-spawn: true
   # Use paper's PlayerLaunchProjectileEvent to cancel projectiles
@@ -699,4 +712,9 @@ general:
     - "tube_coral_block"
     - "tube_coral_fan"
     - "tube_coral_wall_fan"
+
+# Settings related to flags
+flags:
+  # If "instabreak" should consider the used tool.
+  instabreak-consider-tool: false
 ```

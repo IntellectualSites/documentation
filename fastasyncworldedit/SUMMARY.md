@@ -9,6 +9,19 @@
 * [Command Overview](main-commands-and-permissions.md)
 * [Tool Item](tool-items/tool-items.md)
 
+## Commands in Detail
+
+* [Command Syntax and List](commands/commands.md)
+* [Basic Commands](commands/basic-commands/basic-commands.md)
+* [Selection Commands](commands/selection/selection.md)
+* [Administrative Commands](commands/administrative/administrative.md)
+* [Navigation Commands](commands/navigation/navigation.md)
+* [Analysis Commands](commands/analysis/analysis.md)
+* [Geometry Commands](commands/geometry.md)
+* [Biome Commands](commands/biomes.md)
+* [Nature Commands](commands/nature.md)
+* [Schematic Commands](commands/schematics/schematic.md)
+
 ## Command Utilities
 
 * [Brushes](advanced-features/brushes.md)
