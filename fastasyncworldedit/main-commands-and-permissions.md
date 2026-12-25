@@ -269,12 +269,30 @@ The -m flag will only fall within the vertical selection.
 *Perm*: `worldedit.region.faces`  
 *Desc*: Build the walls, ceiling, and floor of a selection
 
-#### //hollow [\<thickness>[ \<pattern>]]
+#### //hollow [thickness=0] [pattern=air] [-m \<mask>]
 
 *Perm*: `worldedit.region.hollow`  
 *Desc*: Hollows out the object contained in this selection.  
 Optionally fills the hollowed out part with the given block.  
-Thickness is measured in manhattan distance.
+Thickness is measured in manhattan distance. `0` and `1` both leave a shell that is one block thick.  
+The `-m` flag sets which blocks belong to the object. By default, these are all solid blocks.
+
+The shell is only kept where the object touches air (or other non-solid blocks) **inside your selection**. Where the object touches the edge of the selection, its outer blocks are removed too. If the object fills the whole selection, everything is removed, regardless of the thickness.
+
+To keep the whole shell, expand the selection by one block in all directions first:
+
+```
+//outset 1
+//hollow
+```
+
+If the object stands on the ground, don't include the ground in the selection, as it would be treated as part of the object. Expand the selection to the sides and upwards only. The bottom of the object is then left open:
+
+```
+//outset -h 1
+//expand 1 up
+//hollow
+```
 
 #### //center \<pattern>
 
