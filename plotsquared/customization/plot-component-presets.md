@@ -9,6 +9,7 @@ PlotSquared v5.12.0 introduced a new component preset system. The new system all
 The components available - and the values you can use - are the same as those in the `/plot set <component>` command.
 
 Available components:
+
 * floor
 * wall
 * all
@@ -18,15 +19,15 @@ Available components:
 * outline
 * border
 
-More information can be found here: [Plot Components](plot-component-presets.md)
+More information can be found here: [Plot Components](plot-components.md)
 
 ## Configuration
 
-The system is toggled in the `settings.yml` file under `enabled-components`. It is enabled by default.
+The system is toggled in the `settings.yml` file with `component-presets` under `enabled-components`. It is enabled by default.
 
-Presets are configured in the file `plugins/PlotSquared/settings/components.yml`:
+Presets are configured in the file `plugins/PlotSquared/config/components.yml`:
 
-Messages are styled using [MiniMessage](https://docs.adventure.kyori.net/minimessage.html). To preview the outcome, you can use a tool like [MiniMessageViewer](https://webui.adventure.kyori.net).
+Messages are styled using [MiniMessage](https://docs.advntr.dev/minimessage/format.html). To preview the outcome, you can use a tool like [MiniMessageViewer](https://webui.advntr.dev).
 
 ```yaml
 presets:
@@ -44,7 +45,7 @@ This is a powerful system as it allows you to use the power of [BlockBuckets](..
 
 ## Cost
 
-If a non-zero cost is defined  and both [Vault](https://www.spigotmc.org/resources/34315) and an economy plugin is present, the GUI will charge using the in-game currency.
+If a non-zero cost is defined and both [Vault](https://www.spigotmc.org/resources/34315) and an economy plugin are present, the GUI will charge using the in-game currency.
 
 ## Icons
 
@@ -60,4 +61,4 @@ The command for opening the GUI is `/plot components` and has the permission nod
 
 Using this command will bring up the GUI menu, but only if the player is in a plot that they own.
 
-![image](https://i.imgur.com/brFlzw6.png[component_small.png)
+![image](https://i.imgur.com/brFlzw6.png)

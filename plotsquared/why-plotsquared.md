@@ -35,11 +35,11 @@
 * Reliable [FastAsyncVoxelSniper](https://github.com/IntellectualSites/fastasyncvoxelsniper) restrictions also apply when using FAWE
 * Chunk and WorldEdit processor to prevent lag, crashes and data corruption
 * Many permissions
-* Lots of redundancies. e.g. Backup your database with `/plot database`, or if you lose both, you can still recover based on plot sign information
+* Lots of redundancies. e.g. back up your database with `/plot database`, or if you lose both, you can still recover based on plot sign information
 
 ## Looks
 
-* Add amazing roads schematics and plot schematics to existing worlds
+* Add amazing road schematics and plot schematics to existing worlds
 * All messages are customizable with [MiniMessage](https://docs.advntr.dev/minimessage/format.html) support
 * Titles (entry notifications)
 * Per plot time / weather / music and more via [plot flags](plot-flags.md)
@@ -50,12 +50,13 @@
 * Extensive flag system (~100+ flags)
 * Plot clusters in normal worlds
 * Augmented generation (e.g. Vanilla, Islands, TerrainControl)
-* PlotSquared Web interface with plot info
+* PlotSquared web interface with plot info
 * Plot components with percent composition control
-* plot-chat, plot-rate, mark a plot as _done_
+* [Plot chat](plot-chat.md), plot rating, mark a plot as _done_
 * And much more...
 
 ## Official plugins and plugin support
+
 * Plot-Regions on Dynmap with [Plot2Dynmap](https://modrinth.com/plugin/plot2dynmap)
 * Plot-Holograms as alternative to the plot-signs with [HoloPlots](https://modrinth.com/plugin/holoplots)
 * Hide a specific plot with [PlotHider](https://modrinth.com/plugin/plothider)

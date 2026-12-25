@@ -6,29 +6,27 @@ FAWE has brush tools that allow you to build and draw from far away. When you en
 
 ## Equipping a brush
 
-* Bind to any click:
-`/br <brush>`
-* Equip it to right click:
-`/br primary <brush>`
-* Equip in to left click:
-`/br secondary <brush>`
+* Bind to any click: `/br <brush>`
+* Equip it to right click: `/br primary <brush>`
+* Equip it to left click: `/br secondary <brush>`
 
 ### Changing brush settings
 
-* [`/mat <pattern>`](../patterns/patterns.md) - Patterns decide what is placed
-* [`/mask <mask>`](../masks/masks.md#_masks) - A destination mask decides if a block should be changed
-* [`/smask <mask>`](../masks/masks.md#_smask_masks_) - A source mask changes if a block can be placed
-* [`/targetmask <mask>`](../masks/masks.md) - What blocks are targeted by the brush. The default mask is `!air`
-* [`/transform <transform>`](../transforms/transforms.md) - A transform changes where the blocks are placed
+* [`/mat <pattern>`](patterns.md) - Patterns decide what is placed
+* [`/mask <mask>`](masks.md) - A destination mask decides if a block should be changed
+* [`/smask <mask>`](masks.md) - A source mask decides if a block can be placed
+* [`/targetmask <mask>`](masks.md) - What blocks are targeted by the brush. The default mask is `!air`
+* [`/transform <transform>`](transforms.md) - A transform changes where the blocks are placed
 * `/range <range>` - The distance you can use the brush at
 * `/size <size>` - The size of the brush (e.g. radius 10 sphere)
-* `/none` - Unbind tool  +
+* `/none` - Unbind tool
+
 Use the `-h` flag to change the settings for your offhand brush.
 
 ### Change brush targeting
 
 You can change the target mode to assist building in different areas (air, walls, ground etc.)
-Changing the `//brush range` can also be useful.  +
+Changing the `//brush range` can also be useful.  
 `/br target <0-3>`
 
 * 0 = Target block
@@ -49,21 +47,9 @@ Use the mouse wheel to change brush behavior
 
 ### Resetting a brush
 
-Crouch (`shift`) and click to reset a brush. +
-This will for example, clear the clipboard of the copypaste brush, and reset the points in the spline brush.
+Crouch (`shift`) and click to reset a brush.  
+This will, for example, clear the clipboard of the copypaste brush, and reset the points in the spline brush.
 
-### Visualize the brush (Currently not implemented)
+### Brushes
 
-With FAWE you can visualize how the brush will change blocks:
-`/br vis <0-2>`
-
-* 0 = No visualization
-* 1 = Single point
-* 2 = All block changes are visualized
-
-![Video](https://www.youtube.com/watch?v=xX-MTSLoNXw)
-![image](https://i.imgur.com/J2g6Qfn.jpeg)
-
-### Brushes:
-
-[For a list of brushes, visit the command page.](../main-commands-and-permissions.md#_brush_commands)
+[For a list of brushes, visit the command page.](../main-commands-and-permissions.md#brush-commands)

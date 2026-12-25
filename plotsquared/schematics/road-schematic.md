@@ -2,14 +2,14 @@
 
 ## Introduction
 
-PlotSquared allows to customize **the road between the plots** with predefined schematics.
+PlotSquared allows you to customize **the road between the plots** with predefined schematics.
 
 {% hint style="tip" %}
 The road-schematics only affect the road of the plotworld. Not the plot itself. For instructions on how to set up plot-schematics, see the articles [Plot Schematic on Generation](../schematics/schematic-generation.md) and [Plot Schematic on Claim](../schematics/schematic-on-claim.md).
 {% endhint %}
 
 {% hint style="info" %}
-Road schematics can be added after world generation. You are able to change the road schematic whenever you want. However, this will only affect [newly generation regions](#4-world-regeneration) and does not change previously generated regions.
+Road schematics can be added after world generation. You are able to change the road schematic whenever you want. However, this will only affect [newly generated regions](#4-world-regeneration) and does not change previously generated regions.
 {% endhint %}
 
 ## Setup
@@ -18,7 +18,7 @@ Road schematics can be added after world generation. You are able to change the 
 
 First, you want to build a road surrounding your plot. The road includes the walls, the plot border and the full intersection. Therefore, you have to build over the intersections as well, we recommend going 3 or 4 blocks ahead.
 
-PlotSquared does only take two sides of the road into consideration when doing the road creation, because, you likely already figured, roads are squares too around the square plots. Mathematical wise you only need to know 1 side's dimension to construct a square, however, PlotSquared takes up to two sides into consideration allowing you up to two different patterns.
+PlotSquared only takes two sides of the road into consideration when doing the road creation, because, you likely already figured, roads are squares too around the square plots. Mathematically, you only need to know 1 side's dimension to construct a square, however, PlotSquared takes up to two sides into consideration allowing you up to two different patterns.
 
 {% hint style="info" %}
 Currently, you need a symmetrical border construction for the schematic. Otherwise, you get construction mistakes.

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Permission packs are pre-selected, bundled permissions helping server managers to assign a package rather 30+ unique nodes.
+Permission packs are pre-selected, bundled permissions helping server managers to assign a package rather than 30+ unique nodes.
 
 - `plots.permpack.basic`
 - `plots.permpack.basicflags`

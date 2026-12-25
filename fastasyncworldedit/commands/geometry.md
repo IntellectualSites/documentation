@@ -1,4 +1,6 @@
-# Fill
+# Geometry Commands
+
+## Fill
 
 This command generates a half circle with the defined `radius`.
 
@@ -12,21 +14,21 @@ This command generates a half circle with the defined `radius`.
 
 -   The maximum value for the `depth` is the radius (picture 3).
 
--   The default `direction` is "down", but you can use always use the
+-   The default `direction` is "down", but you can always use the
     other direction options provided by FAWE (picture 4).
 
-The middle of the selection in the images below are marked by a yellow
+The middle of the selection in the images below is marked by a yellow
 block.
 
-## Usage
+### Usage
 
 `//fill <pattern> <radius> [depth] [direction]`
 
-## Permission
+### Permission
 
 `worldedit.fill`
 
-## Visual Examples
+### Visual Examples
 
 1.  ![fill\_example.png](https://i.imgur.com/6WItisE.png)
 
@@ -36,7 +38,7 @@ block.
 
 4.  ![fill\_direction.png](https://i.imgur.com/vvEzTvC.png)
 
-# Removenear
+## Removenear
 
 This command removes all blocks with the defined `block` type in a
 cuboid region around you (picture 1).
@@ -47,17 +49,17 @@ cuboid region around you (picture 1).
 -   By default `size` is 50, so the command will be executed with a
     region in a 99 x 99 block cube.
 
-The middle of the selection in the images below are marked by a yellow
+The middle of the selection in the images below is marked by a yellow
 block.
 
-## Usage
+### Usage
 
 `//removenear <block> [size]`
 
-## Permission
+### Permission
 
 `worldedit.removenear`
 
-## Visual Example
+### Visual Example
 
 1.  ![removenear.png](https://i.imgur.com/riMmbhq.png)

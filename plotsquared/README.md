@@ -23,6 +23,6 @@ Learn more about the [advantages of PlotSquared](why-plotsquared.md).
 ## Other Links
 
 * [Discord](https://discord.gg/intellectualsites)
-* [Issues & Feature](https://github.com/IntellectualSites/PlotSquared/issues)
+* [Issues & Features](https://github.com/IntellectualSites/PlotSquared/issues)
 * [Translations](https://intellectualsites.crowdin.com/plotsquared)
 * [Download Translations](https://github.com/IntellectualSites/Translations/tree/main/PlotSquared)

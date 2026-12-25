@@ -16,7 +16,7 @@ PlotSquared version 6.0.0 and higher require Java 17 to run.
 
 This section explains how to configure PlotSquared database access.
 
-PlotSquared allows the database types "MYSQL" and "SQLite". If you don't know the difference of both systems you find a short compare [in this article](https://dzone.com/articles/sqlite-vs-mysql).
+PlotSquared allows the database types "MYSQL" and "SQLite". If you don't know the difference of both systems you can find a short comparison [in this article](https://dzone.com/articles/sqlite-vs-mysql).
 
 {% hint style="tip" %}
 You can convert to MySQL/SQLite at any time using the `/plot database` command.
@@ -38,7 +38,7 @@ If you don't have a MySQL database, storage will be automatically set to "SQLite
 
 ## Plot Setup
 
-You can now create the plotworld or setup [single plots](../customization/single-plot-area.md) in an existing world.
+You can now create the plotworld or set up [single plots](../customization/single-plot-area.md) in an existing world.
 
 ### Setup for a default world
 
@@ -63,8 +63,7 @@ So it looks like this:
 level-name=plotworld
 ```
 
-3. Edit the bukkit.yml:
- ** Open the file called `bukkit.yml` (it's also stored in your server's root folder). Now we need to tell the server which generator based on the world should be generated, *otherwise your world generation will be messed up*.
+3. Edit the `bukkit.yml`: Open the file called `bukkit.yml` (it's also stored in your server's root folder). Now we need to tell the server which generator based on the world should be generated, *otherwise your world generation will be messed up*.
 
 The value we are going to edit does not exist in the file yet, so we need to add this at the bottom of the file:
 
@@ -78,7 +77,7 @@ worlds:
 
 ## Creation via Plot Setup
 
-You can create a plotworld using the setup wizard. Use `/plot setup` to start the wizard.  +
+You can create a plotworld using the setup wizard. Use `/plot setup` to start the wizard.  
 Every step requires the command, e.g. `/plot setup PlotSquared` and replace "PlotSquared" with your desired value.
 When you are done, PlotSquared will teleport you to the generated plotworld.
 
@@ -87,7 +86,7 @@ When you are done, PlotSquared will teleport you to the generated plotworld.
 If you use the plugin [Multiverse](https://dev.bukkit.org/projects/multiverse-core) you can create a world using the command `/mv create <worldname> normal -g PlotSquared`.
 
 {% hint style="info" %}
-Now you can edit the `/plugins/Multiverse-Core/worlds.yml` to change the default world options such as "pvp", "respawnWorld", "spawning" and etc.
+Now you can edit the `/plugins/Multiverse-Core/worlds.yml` to change the default world options such as "pvp", "respawnWorld", "spawning", etc.
 {% endhint %}
 
 ## Manually Switching The Generator Set in the Bukkit.yml (optional)
@@ -102,7 +101,7 @@ worlds:
     generator: PlotSquared
 ```
 
-Replace `plotworld` with the name of your plotworld. ([Help-Page of bukkit](https://bukkit.gamepedia.com/Bukkit.yml#.2AOPTIONAL.2A_worlds))
+Replace `plotworld` with the name of your plotworld. ([Help-Page of bukkit](https://bukkit.fandom.com/wiki/Bukkit.yml))
 
 ## Adding Plotworld Road Schematic (optional)
 
@@ -114,12 +113,12 @@ Customize the road between the plots with predefined schematics.
 
 ### Plot Schematic on Generation
 
-Allow to generate a plotworld with a custom schematic in all plots.
+Generate a plotworld with a custom schematic in all plots.
 
 **Instruction:** [Plot Schematic on Generation](../schematics/schematic-generation.md)
 
 ### Plot Schematic on Claim
 
-The player get a custom plot schematic with a claim. If you wish, the player can define a plot-schematic with the claim-command.
+The player gets a custom plot schematic with a claim. If you wish, the player can define a plot-schematic with the claim-command.
 
 **Instruction:** [Plot Schematic on Claim](../schematics/schematic-on-claim.md)

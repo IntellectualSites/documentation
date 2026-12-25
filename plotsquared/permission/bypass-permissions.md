@@ -29,12 +29,18 @@ Bypass destroy and build needs "plots.admin.interact.other" to function.
 * plots.admin.vehicle.break.road
 * plots.admin.vehicle.break.unowned
 * plots.admin.vehicle.break.other
+* plots.admin.vehicle.place.road
+* plots.admin.vehicle.place.unowned
+* plots.admin.vehicle.place.other
 * plots.admin.projectile.road
 * plots.admin.projectile.unowned
 * plots.admin.projectile.other
 * plots.admin.pve.road
 * plots.admin.pve.unowned
 * plots.admin.pve.other
+* plots.admin.pvp.road
+* plots.admin.pvp.unowned
+* plots.admin.pvp.other
 * plots.admin.entry.denied
 * plots.admin.chat.bypass
 
@@ -50,6 +56,7 @@ Bypass destroy and build needs "plots.admin.interact.other" to function.
 * plots.admin.command.done
 * plots.admin.command.kick
 * plots.admin.command.merge
+* plots.admin.command.merge.other.offline
 * plots.admin.command.reload
 * plots.admin.command.load
 * plots.admin.command.download
@@ -81,3 +88,6 @@ Bypass destroy and build needs "plots.admin.interact.other" to function.
 * plots.teleport.delay.bypass
 * plots.admin.build.heightlimit
 * plots.backup.bypass
+* plots.admin.component.other
+* plots.admin.border.bypass
+* plots.admin.econ.bypass

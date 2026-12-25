@@ -2,16 +2,16 @@
 
 ## Introduction
 
-All commands start with `/plot` if not configured else wise.
+All commands start with `/plot` unless configured otherwise.
 
-As alternative or short-command you can use the following aliases:
+As an alternative or shortcut, you can use the following aliases:
 `plots, p, plotsquared, p2, ps, 2, plotme`
 
 ## Command Overview
 
-PlotSquared has a lot of commands for different purposes. At here you find the complete command list with her syntax and permissions.
+PlotSquared has a lot of commands for different purposes. Here you find the complete command list with syntax and permissions.
 
-command-categories:
+Command categories:
 
 * [Basics](#basics)
 * [Info](#info)
@@ -23,7 +23,7 @@ command-categories:
 * [Rating](#rating)
 * [Administration](#administration)
 * [Debug](#debug)
-* [Other_permissions](#other-permissions)
+* [Other permissions](#other-permissions)
 
 {% hint style="info" %}
 If a command or permission contains the `Secondary` description, it means that a command supports several sub-commands or has several purposes. Furthermore, permissions with `.admin` contain administrative overrides.
@@ -181,6 +181,21 @@ _Secondary:_
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/Caps.java)
 
+### NEAR
+
+Display the players that are on the plot you are standing on.
+
+**Usage:**
+`/plot near`
+
+**Aliases:**
+`[ n ]`
+
+**Permissions:**
+`plots.near` - Access to the command `/plot near`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/Near.java)
+
 ---
 
 ## Teleport
@@ -222,11 +237,11 @@ _Secondary:_
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/HomeCommand.java)
 
-### Visit
+### VISIT
 
 Use this command to go to the plot of a specific player.
 
-If no **plot number** is specified, you will be taken to the player's first (= oldest) plot. With the plot nummer you can cycle forwards and backwards by entering numerical values. The first plot therefore also corresponds to plot number "1". With the keyword "last" (or "n") you get to the latest (= newest) plot of the player. This corresponds to the plot number "-1".
+If no **plot number** is specified, you will be taken to the player's first (= oldest) plot. With the plot number, you can cycle forwards and backwards by entering numerical values. The first plot therefore also corresponds to plot number "1". With the keyword "last" (or "n"), you get to the latest (= newest) plot of the player. This corresponds to the plot number "-1".
 
 normal:
 
@@ -265,7 +280,7 @@ _Secondary:_
 
 ### MIDDLE
 
-Teleport you to the center of the plot.
+Teleport to the center of the plot.
 
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
@@ -297,7 +312,7 @@ The first plot location argument is optional. Alternatively, it refers to the pl
 `[ msg ]`
 
 **Permissions:**
-`plots.comment` - Access to the command `/plots comment`
+`plots.comment` - Access to the command `/plot comment`
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/Comment.java)
 
@@ -318,7 +333,7 @@ _Secondary:_
 * `/plot [[world;]X;Z] inbox <message-type: owner | public | report> [delete <index> | clear | page]`
 
 **Permissions:**
-`plots.inbox` - Access to the command `/plots inbox`
+`plots.inbox` - Access to the command `/plot inbox`
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/Inbox.java)
 
@@ -332,7 +347,7 @@ Buy the plot.
 
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
-For this command the economy feature is to activate in the `worlds.yml` for this world. Additionally, you can change the prices for "merge", "sell" and "claim" at this config part too.
+For this command, the economy feature has to be activated in the `worlds.yml` for this world. You can also change the prices for "merge", "sell" and "claim" there.
 
 **Usage:**
 `/plot [[world;]X;Z] buy`
@@ -348,7 +363,7 @@ Claim the current plot.
 
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
-If you're not activated the economy feature in the `worlds.yml` for this world. If you activated the "specify_on_claim" option in the `worlds.yml` you can define a plot-schematic.
+If the economy feature is activated in the `worlds.yml` for this world, claiming can cost money. If you activated the "specify_on_claim" option in the `worlds.yml` you can define a plot-schematic.
 
 **Usage:**
 
@@ -379,7 +394,7 @@ _Secondary:_
 
 ### AUTO
 
-Claim the nearest plot in your world if you're not activated the economy feature in the `worlds.yml` for this world.
+Claim the nearest free plot in your world. If the economy feature is activated in the `worlds.yml` for this world, claiming can cost money.
 
 **Usage:**
 `/plot auto [length, width]`
@@ -455,7 +470,7 @@ _Secondary:_
 
 Add one or more players to the plot.
 
-"Trusted" players gives the added user more permissions as the normal [/plot add](#add) command: Trusted users can build on the plot every time and use WorldEdit (see [Plot Membership Tiers](plot-membership-tiers.md)).
+This gives the players more permissions than the normal [/plot add](#add) command: Trusted players can build on the plot at any time and use WorldEdit (see [Plot Membership Tiers](plot-membership-tiers.md)).
 
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
@@ -481,7 +496,7 @@ _Secondary:_
 
 ### REMOVE
 
-Remove a player from a plot. This includes "whitelisted" player ([ADD](#add), [TRUST](#trust)) and "blacklisted" players ([DENY](#deny)) of the plot.
+Remove a player from a plot. This includes "whitelisted" players ([ADD](#add), [TRUST](#trust)) and "blacklisted" players ([DENY](#deny)) of the plot.
 
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
@@ -499,13 +514,13 @@ _Primary:_
 
 _Secondary:_
 
-* `plots.admin.command.remove` Administrative override
+* `plots.admin.command.remove` - Administrative override
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/Remove.java)
 
 ### DENY
 
-Deny a user from entering a plot. With this command, you add him to the "blacklist" of the plot (see [Plot Membership Tiers](plot-membership-tiers.md)).
+Deny a user from entering a plot. With this command, you add them to the "blacklist" of the plot (see [Plot Membership Tiers](plot-membership-tiers.md)).
 
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
@@ -588,14 +603,16 @@ By default `removeroads` is set to `true`. This argument removes the plot road l
 
 _Primary:_
 
-* `plots.merge` - Access to the command `/plot claim`
+* `plots.merge` - Access to the command `/plot merge`
 
 _Secondary:_
 
 * `plots.merge.<amount>` - Limit the amount of plots a player can merge to a mega plot
+* `plots.merge.all` - Access to merge in all directions with `all`
 * `plots.merge.other` - Access to merge the plot with other people
 * `plots.merge.keeproad` - Access to use the keeproad argument
 * `plots.admin.command.merge` - Administrative override
+* `plots.admin.command.merge.other.offline` - Administrative override to merge with plots of offline players
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/Merge.java)
 
@@ -629,7 +646,7 @@ _Secondary:_
 
 Set the plot home.
 
-The plot home is the location where the player will teleport if he uses the `/plot home` or `/plot visit` command. With the argument `none` you reset the position to the default home location of this plot world.
+The plot home is the location where the player will teleport when using the `/plot home` or `/plot visit` command. With the argument `none` you reset the position to the default home location of this plot world.
 
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
@@ -706,7 +723,7 @@ The first plot location argument is optional. Alternatively, it refers to the pl
 
 ### SETBIOME
 
-List all possible biomes or change the plot biome. (You can change the biome with WorldEdit / FAWE too.) If you clear or delete the plot, you reset the biom setting too, so the default biome (changeable in the `worlds.yml`) will be used.
+List all possible biomes or change the plot biome. (You can change the biome with WorldEdit / FAWE too.) If you clear or delete the plot, you reset the biome setting too, so the default biome (changeable in the `worlds.yml`) will be used.
 
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
@@ -756,7 +773,7 @@ _Secondary:_
 * `plots.set.flag.other` - Access to set flag on other people's plots
 * `plots.flag.add` - Access to the command `/plot flag add`
 * `plots.flag.remove` - Access to the command `/plot flag remove`
-* `plots.flag.list` - Access to the command `/plot flag list`
+* `plots.flag.list` and `plots.flag.list.other` - Access to the command `/plot flag list`
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/FlagCommand.java)
 
@@ -827,9 +844,9 @@ _Secondary:_
 * `plots.toggle.chat` - Access to the command `/plot toggle chat`
 * `plots.admin.command.chat` - Access to the command `/plot toggle chat-spy`
 * `plots.admin.command.autoclear` - Access to the command `/plot toggle clear-confirmation`
-* `plots.toggle.time` - Access to the command `/plots toggle time`
+* `plots.toggle.time` - Access to the command `/plot toggle time`
 * `plots.toggle.titles` - Access to the command `/plot toggle titles`
-* `plots.toggle.debug` - Access to the command `/plots toggle debug`
+* `plots.toggle.debug` - Access to the command `/plot toggle debug`
 * `plots.worldedit.bypass` - Access to the command `/plot wea`
 * `plots.admin.debug.other` - Administrative override to toggle the debugmode for other players
 
@@ -857,7 +874,7 @@ _Primary:_
 
 _Secondary:_
 
-* `plots.set. + <component>`
+* `plots.set.<component>`
 * `plots.backup.bypass` - Access to the `-b` flag
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/Set.java)
@@ -1062,7 +1079,7 @@ Use and manage the plot schematics.
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
 **Usage:**
-`/plot [[world;]X;Z] schematic <save | saveall | paste>`
+`/plot [[world;]X;Z] schematic <save | saveall | paste | list>`
 
 **Aliases:**
 `[ sch, schem ]`
@@ -1078,7 +1095,8 @@ _Secondary:_
 * `plots.admin.command.schematic.paste` - Administrative override to paste schematics
 * `plots.admin.command.schematic.save` - Administrative override to save schematics
 * `plots.schematic.save` - Access to the command `/plot schematic save`
-* `plots.schematic.paste` - Access to the command `/plot schematic paste `
+* `plots.schematic.paste` - Access to the command `/plot schematic paste`
+* `plots.schematic.list` - Access to the command `/plot schematic list`
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/SchematicCmd.java)
 
@@ -1107,7 +1125,7 @@ _Secondary:_
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/Like.java)
 
-### Dislike
+### DISLIKE
 
 Dislike a plot.
 
@@ -1120,7 +1138,7 @@ The first plot location argument is optional. Alternatively, it refers to the pl
 
 _Primary:_
 
-* `plots.dislike` - Access to the command `/plot like`
+* `plots.dislike` - Access to the command `/plot dislike`
 
 _Secondary:_
 
@@ -1303,7 +1321,7 @@ Reload translations and world settings.
 Convert or backup storage.
 
 **Usage:**
-`/plots database [area] <sqlite | mysql | import>`
+`/plot database [area] <sqlite | mysql | import>`
 
 **Aliases:**
 `[ convert ]`
@@ -1373,6 +1391,7 @@ _Primary:_
 _Secondary:_
 
 * `plots.cluster.<#>` - Limit the amount of clusters a player can have
+* `plots.cluster.size.<#>` - Limit the total size of the clusters a player can have
 * `plots.cluster.list` - Access to the command `/plot cluster list`
 * `plots.cluster.info` - Access to the command `/plot cluster info`
 * `plots.cluster.create` - Access to the command `/plot cluster create`

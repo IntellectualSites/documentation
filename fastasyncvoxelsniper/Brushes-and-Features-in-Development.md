@@ -1,12 +1,13 @@
 # Brushes and Features in Development
+
 {% hint style="info" %}
-Some Brushes not included in current packages of VoxelSniper.
+Some brushes are not included in the current packages of VoxelSniper.
 {% endhint %}
 
 
 
 ## Coast creation Brush
-* **/b coast ecc[number] nb[number] sig[number] str[number]**: This brush is used for generating a coast line. The default parameters are ecc0.75 nb5 sg0.5 str10 .
+* **/b coast ecc[number] nb[number] sig[number] str[number]**: This brush is used for generating a coast line. The default parameters are ecc0.75 nb5 sig0.5 str10.
     * **ecc[#]**: Eccentricity is how far out the random distortions of your brush can be generated. Units are multiples of the brush size. If you want to ensure overlap, use eccentricity less than 0.5.
     * **nb[#]**: How many 'blobs' your distorted brush will have. The more blobs you have will result in a smoother, more circular end shape.
     * **sig[#]**: Sets the hardness of the sigmoid curve. The parameter must be between 0 and 1. The closer to 0, you will have more sudden cliffs, while the closer to 1 it will be more gentle

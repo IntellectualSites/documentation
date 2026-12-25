@@ -16,7 +16,7 @@ These brushes do not use Performers
 You must be within arm's length of the painting to use your tools in this fashion.
 {% endhint %}
 {% hint style="info" %}
-Any player (**not just snipers!**) may access this function by targeting a painting with arm's reach and using the **/paint (0-24)** command.
+Any player (**not just snipers!**) may access this function by targeting a painting within arm's reach and using the **/paint (0-24)** command.
 {% endhint %}
 
 ## The Volt-Meter Brush

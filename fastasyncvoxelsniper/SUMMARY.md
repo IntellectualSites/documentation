@@ -2,7 +2,7 @@
 
 ## Default Commands
 
-* [These are the Voxel Sniper Commands](./Commands.md)
+* [VoxelSniper Commands](./Commands.md)
 
 ## Brushes
 

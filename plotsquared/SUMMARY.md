@@ -4,6 +4,8 @@
 
 * [Why should you switch to PlotSquared?](./why-plotsquared.md)
 * [Installation](./installation/installation.md)
+* [Migrating from an older major release](./installation/migrating-from-an-older-major-release.md)
+* [Updating from 1.12 to 1.13](./installation/updating-from-1.12-to-1.13.md)
 
 ## Features
 
@@ -54,3 +56,8 @@
 * [Schematic export](./schematics/schematic-export.md)
 * [Plot Schematic on Generation](./schematics/schematic-generation.md)
 * [Plot Schematic on Claim](./schematics/schematic-on-claim.md)
+
+## Old Changelogs
+
+* [Changelog (old)](./old/changelog-old.md)
+* [Spigot Changelog from v4 and v5](./old/spigot-changelog-v4-and-v5.md)

@@ -5,7 +5,7 @@ These brushes do not use Performers
 {% endhint %}
 
 ## The Entity Brush
-**/b en [EntityType]**: The Entity Brush allows a user to snipe-spawn single or groups (defined by the brush size variable) of  entities from a safe distance. (Item, XPOrb, Painting, Arrow, Snowball, Fireball, SmallFireball, ThrownEnderpearl, EyeOfEnderSignal, ThrownExpBottle, PrimedTnt, FallingSand, Minecart, Boat, Creeper, Skeleton, Spider, Giant, Zombie, Slime, Ghast, PigZombie, Enderman, CaveSpider, Silverfish, Blaze, LavaSlime, EnderDragon, WitherBoss, Bat, Witch, Pig, Sheep, Cow, Chicken, Squid, Wolf, MushroomCow, SnowMan, Ozelot, VillagerGolem, Villager, EnderCrystal). *Thanks to xmlns for use of his Mob Class from SpawnMob.*
+**/b en [EntityType]**: The Entity Brush allows a user to snipe-spawn single or groups (defined by the brush size variable) of  entities from a safe distance. (Item, XPOrb, Painting, Arrow, Snowball, Fireball, SmallFireball, ThrownEnderpearl, EyeOfEnderSignal, ThrownExpBottle, PrimedTnt, FallingSand, Minecart, Boat, Creeper, Skeleton, Spider, Giant, Zombie, Slime, Ghast, PigZombie, Enderman, CaveSpider, Silverfish, Blaze, LavaSlime, EnderDragon, WitherBoss, Bat, Witch, Pig, Sheep, Cow, Chicken, Squid, Wolf, MushroomCow, SnowMan, Ocelot, VillagerGolem, Villager, EnderCrystal). *Thanks to xmlns for use of his Mob Class from SpawnMob.*
 
 {% hint style="success" %}
 After entering "/b en Sheep" and "/b 5", clicking the sniper will spawn 5 sheep at the snipe-point.
@@ -19,11 +19,11 @@ You must have the animal or monster you wish to spawn enabled in Bukkit to be ab
 
 ## Entity Removal Brush
 
-**/b er**: Removes all entities except itemframes and paintings within your brush size in chunks.
+**/b er**: Removes all entities except item frames and paintings within your brush size in chunks.
 
 ## The Heat Ray
 
-**/b hr**: The Heat Ray Brush burns nearby blocks and cinders  others to a "burned" state by altering them to materials like  cobblestone, or obsidian. Try torching a village with it! The Heat Ray  Brush uses the brush size variable to widen or narrow it's beam.
+**/b hr**: The Heat Ray Brush burns nearby blocks and cinders  others to a "burned" state by altering them to materials like  cobblestone, or obsidian. Try torching a village with it! The Heat Ray  Brush uses the brush size variable to widen or narrow its beam.
 
 * **/b hr oct[int]**: Octaves parameter for the noise generator.
 * **/b hr amp[float]**: Amplitude parameter for the noise generator.
@@ -36,13 +36,14 @@ You must have the animal or monster you wish to spawn enabled in Bukkit to be ab
 **/vs lightning**: Engages VoxelLightning mode. Each time you pull the trigger on your sniper, the block clicked will also be struck by lightning.
 
 {% hint style="info" %}
-Bear in mind your regular snipe action will be performed in ADDITION to the lighting strike. If all you want is lightning, use the lightning brush.
+Bear in mind your regular snipe action will be performed in ADDITION to the lightning strike. If all you want is lightning, use the lightning brush.
 {% endhint %}
 
 ## The Meteor Brush
-**/b meteor**: A ghast fireball is launched towards the block sniped. 
+**/b meteor**: A ghast fireball is launched towards the block sniped.
+
 {% hint style="warning" %}
-Can not be undone! Also, anti-grief plugins that block explosions may nerf this brush.
+Cannot be undone! Also, anti-grief plugins that block explosions may nerf this brush.
 {% endhint %}
 
 ## The Weather Wizard
@@ -55,9 +56,9 @@ Can not be undone! Also, anti-grief plugins that block explosions may nerf this 
 
 ## The Jockey Brush
 
-**/b jockey** This brush allows you to sit on any other player or creature. Ride a slime, or just annoy the holy hell out of someone you wish would log off. Crotch + Face = FUN!
-* **-i:[y|n]** - Enables (y) or disables (n) the inverse mode. The inverse modes lets your target sit on you.
-* **-po:[y|n]** - Enables (y) or disables (n) the player-only mode. If the player-only mode is enabled, only other players can used as a target.
+**/b jockey**: This brush allows you to sit on any other player or creature. Ride a slime, or just annoy the holy hell out of someone you wish would log off. Crotch + Face = FUN!
+* **-i:[y|n]** - Enables (y) or disables (n) the inverse mode. The inverse mode lets your target sit on you.
+* **-po:[y|n]** - Enables (y) or disables (n) the player-only mode. If the player-only mode is enabled, only other players can be used as a target.
 * **-s:[y|n]** - Enables (y) or disables (n) the stack mode. If enabled, stacks all entities above the player within the players brush size.
 
 ## Three-Point Circle Brush
@@ -106,7 +107,7 @@ Available parameters:
 * **-3 [...]** - Sets the third text line of the internal buffer. (e.g. /b sio -3 This is text.)
 * **-4 [...]** - Sets the fourth text line of the internal buffer. (e.g. /b sio -4 This is text.)
 * **-clear** - Clears the internal buffer by setting all lines to an empty string. (Alias: -c)
-* **-multiple [on|off]** - Enables or disables the ranged mode. With ranged mode enabled all sings in a box (with x=z=2*brushSize+1 and y=2*voxelHeight+1) will be set.  Keep in mind that the maximum length of a sign line is 15.
+* **-multiple [on|off]** - Enables or disables the ranged mode. With ranged mode enabled all signs in a box (with x=z=2*brushSize+1 and y=2*voxelHeight+1) will be set.  Keep in mind that the maximum length of a sign line is 15.
 
 ## Extrude Brush
 
@@ -120,4 +121,4 @@ Available parameters:
 {% endhint %}
 
 ## Snow cone brush
-**/b snow**: Great for making snowy mountain tops. This brush only works with the gun powder and you need to click a block of snow for it to generate.
+**/b snow**: Great for making snowy mountain tops. This brush only works with the gunpowder and you need to click a block of snow for it to generate.

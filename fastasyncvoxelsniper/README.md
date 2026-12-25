@@ -11,6 +11,6 @@ FAVS adds support for newer versions of Spigot and Paper keeping available all f
 
 * [Download FastAsyncVoxelSniper](https://modrinth.com/plugin/fastasyncvoxelsniper)
 * [Discord](https://discord.gg/intellectualsites)
-* [Issues & Feature](https://github.com/IntellectualSites/FastAsyncVoxelSniper/issues)
+* [Issues & Features](https://github.com/IntellectualSites/FastAsyncVoxelSniper/issues)
 * [Translations](https://intellectualsites.crowdin.com/FastAsyncVoxelSniper/)
 * [Download Translations](https://github.com/IntellectualSites/Translations/tree/main/FastAsyncVoxelSniper)

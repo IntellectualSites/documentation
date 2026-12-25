@@ -2,7 +2,7 @@
 
 ## Maven & Gradle Examples
 
-JavaDocs: [https://intellectualsites.github.io/fastasyncworldedit-javadocs/](https://intellectualsites.github.io/fastasyncworldedit-javadocs/ )
+JavaDocs: [https://intellectualsites.github.io/fastasyncworldedit-javadocs/](https://intellectualsites.github.io/fastasyncworldedit-javadocs/)
 
 The WorldEdit documentation widely applies to FAWE too, you can find it here: [https://worldedit.enginehub.org/en/latest/api/index.html](https://worldedit.enginehub.org/en/latest/api/index.html)
 

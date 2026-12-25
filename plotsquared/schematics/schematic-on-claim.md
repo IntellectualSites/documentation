@@ -2,7 +2,7 @@
 
 ## Introduction
 
-With PlotSquared you can generate a predefined plot-schematic when a player gets a new plot (`/plot claim`, `/plot auto`, ...).
+With PlotSquared, you can generate a predefined plot-schematic when a player gets a new plot (`/plot claim`, `/plot auto`, ...).
 
 {% hint style="tip" %}
 The plot-schematics only affect the plot itself. For instructions on how to set up road-schematics for the plotworld, see the article [Plotworld Road Schematic](../schematics/road-schematic.md).
@@ -15,7 +15,7 @@ To have a schematic pasted on a plot when the plot is claimed you need to:
 1. Build in a plot. If you want an external schematic, then use WorldEdit to paste it in the plot ([Tutorial](https://worldedit.enginehub.org/en/latest/usage/clipboard/#clipboard)).
 2. Use `/plot schematic save` to save the schematic. You can find a list of saved schematics by using `/plot schematic list`
 
-Now you have a working schematic file. To have it paste on claim you'll need to configure your `worlds.yml`, here is a simple snippet explaining how to do that.
+Now you have a working schematic file. To have it paste on claim you'll need to configure your `worlds.yml`. Here is a simple snippet explaining how to do that.
 
 ```yaml
 # The following is a slice from the plotworld settings, change this for each plotworld
@@ -39,5 +39,5 @@ schematics:
 You can use the same schematic for more than one plotworld.
 
 {% hint style="tip" %}
-If you activated the `specify_on_claim` option in the worlds.yml the user can define a plot-schematic with the claim-command.
+If you activated the `specify_on_claim` option in the `worlds.yml`, the user can define a plot-schematic with the claim-command.
 {% endhint %}

@@ -1,6 +1,6 @@
 # World reduction
 
-With the following features you limit and reduce the size of your plotworld to save performance, memory and prevent an unattractive endless plotworld with many unused world space.
+With the following features, you can limit and reduce the size of your plotworld to save performance, memory and prevent an unattractive, endless plotworld with lots of unused space.
 
 ## World border
 
@@ -10,7 +10,7 @@ If you already have plots which are far away from the origin, the world border w
 
 ### Plot expiry
 
-In the `settings.yml` look for the following section
+In the `settings.yml` look for the following section:
 
 ```yaml
 # Expiry will clear old or simplistic plots
@@ -28,7 +28,7 @@ auto-clear:
     days: 7
     worlds:
       - "*"
-    # See: https://intellectualsites.github.io/plotsquared-documentation/optimization/plot-analysis
+    # See: https://intellectualsites.gitbook.io/plotsquared/optimization/plot-analysis
     calibration:
       variety: 0
       variety-sd: 0
@@ -42,13 +42,13 @@ auto-clear:
       data: 0
 ```
 
-To enable Expire Manager, set `enabled` to true, and set the expiry delay in days. This clears and deletes plots where the owner has been inactive (i.e. not logged on) for the amount of days specified.
+To enable plot expiry, set `plot-expiry` to `true`, and set the expiry delay with `days`. This clears and deletes plots where the owner has been inactive (i.e. not logged on) for the amount of days specified.
 
 For more **advanced plot clearing**, see the [plot analysis page](plot-analysis.md).
 
 ### Plot condensation (intensive)
 
-The plot condensation (Added in 2.7.5) will move any exist plots outside a specified radius nearer to the origin `(0;0)`.
+The plot condensation (Added in 2.7.5) will move any existing plots outside a specified radius nearer to the origin `(0;0)`.
 
 ## Check the plot amount (optional)
 
@@ -64,7 +64,7 @@ To run the task use: `/plot condense <world> start <radius>`.
 
 ## World trim (intensive)
 
-The world trim function will attempt to delete as many chunks which contain no plots. It will drastically reduce the size of the world on disk. It is an intensive task, so it is recommended to run it only every week or so.
+The world trim function will attempt to delete as many chunks without plots as possible. It will drastically reduce the size of the world on disk. It is an intensive task, so it is recommended to run it only every week or so.
 
 To run the task use: `/plot trim <world>`.
 

@@ -94,7 +94,7 @@ Accept flags with multiple string parameters, e.g. `/plot f set greeting Welcome
 
 ### TeleportDeny
 
-Accepts the follow plot membership `trusted`, `members`, `nonmembers`, `nontrusted` and `nonowners`.
+Accepts the following plot membership groups: `trusted`, `members`, `nonmembers`, `nontrusted` and `nonowners`.
 
 ### Timed
 
@@ -145,12 +145,11 @@ The following tables contain phrases covering certain stances of plot member inh
 Flags such as mob caps, interaction flags, etc, make use of entity categories. PlotSquared divides entities in the following categories:
 
 * **animal:** cod donkey squid skeleton_horse mule trader_llama parrot zombie_horse cow horse bee polar_bear pufferfish cat bat salmon fox pig llama iron_golem turtle tropical_fish sheep snow_golem mooshroom ocelot dolphin chicken wolf panda rabbit
-* **hostile:** blaze pillager skeleton giant elder_guardian zombie_pigman end_crystal ravager ghast guardian vindicator magma_cube spider creeper wither evoker slime illusioner phantom witch wither_skeleton husk ender_dragon cave_spider stray enderman silverfish endermite vex zombie drowned zombie_villager, shulker
+* **hostile:** blaze pillager skeleton giant elder_guardian zombie_pigman end_crystal ravager ghast guardian vindicator magma_cube spider creeper wither evoker slime illusioner phantom witch wither_skeleton husk ender_dragon cave_spider stray enderman silverfish endermite vex zombie drowned zombie_villager shulker
 * **player:** player
-* **projectile:** ender_pearl dragon_fireball fireball wither_skull llama_spit fishing_bobber experience_bottle egg arrow small_fireball
+* **projectile:** ender_pearl dragon_fireball fireball wither_skull llama_spit fishing_bobber experience_bottle egg arrow small_fireball snowball spectral_arrow shulker_bullet potion trident
 * **vehicle:** spawner_minecart donkey pig llama furnace_minecart skeleton_horse mule hopper_minecart trader_llama zombie_horse tnt_minecart boat chest_minecart horse command_block_minecart minecart
 * **villager:** villager wandering_trader
-snowball spectral_arrow shulker_bullet potion trident
 * **hanging:** item_frame leash_knot painting
 * **other:** dragon_fireball tnt experience_orb lightning_bolt fireball wither_skull area_effect_cloud evoker_fangs eye_of_ender armor_stand small_fireball firework_rocket falling_block item
 * **tamable:** cat trader_llama parrot zombie_horse donkey wolf llama horse skeleton_horse mule
@@ -174,7 +173,7 @@ snowball spectral_arrow shulker_bullet potion trident
 | beacon-effects          | Set to `false` to disable beacon effects on the plot.                                                                      | True          |
 | block-burn              | Set to `true` to allow blocks to burn within the plot.                                                                     | False         |
 | block-ignition          | Set to `false` to disallow blocks to ignite within the plot.                                                               | True          |
-| chat                    | Set to `false` to prevent plot chat on the plot.                                                                           | False         |
+| chat                    | Set to `false` to prevent plot chat on the plot.                                                                           | True          |
 | concrete-harden         | Set to `false` to disable concrete powder forming to concrete with water.                                                  | True          |
 | coral-dry               | Set to `true` to allow corals to dry within the plot.                                                                      | False         |
 | crop-grow               | Set to `false` to disable crop growing on the plot.                                                                        | True          |
@@ -200,6 +199,7 @@ snowball spectral_arrow shulker_bullet potion trident
 | ice-form                | Set to `true` to allow ice to form in the plot.                                                                            | False         |
 | ice-melt                | Set to `true` to allow ice to melt in the plot.                                                                            | False         |
 | instabreak              | Set to `true` to allow blocks to be instantaneously broken in survival mode.                                               | False         |
+| interaction-interact    | Set to `true` to allow guests to interact with interaction entities in the plot.                                           | False         |
 | invincible              | Set to `true` to prevent players from taking damage inside the plot.                                                       | False         |
 | item-drop               | Set to `false` to prevent items from being dropped inside the plot.                                                        | True          |
 | keep-inventory          | Prevents players from dropping their items when they die inside the plot.                                                  | False         |
@@ -208,7 +208,7 @@ snowball spectral_arrow shulker_bullet potion trident
 | lectern-read-book       | Prevent players taking books from lecterns.                                                                                | False         |
 | misc-break              | Set to `true` to allow guests to break miscellaneous items. Applies to the following entity categories: armorstands        | False         |
 | misc-place              | Set to `true` to allow guests to place miscellaneous items.                                                                | False         |
-| misc-interact           | Set to `true` to allow guests to interact with miscellaneous items. Applies to the following entities                      |               |
+| misc-interact           | Set to `true` to allow guests to interact with miscellaneous items.                                                        | False         |
 | mob-break               | Set to `true` to allow mobs to break blocks within the plot.                                                               | False         |
 | mob-place               | Set to `true` to allow mobs to place blocks within the plot.                                                               | False         |
 | mycel-grow              | Set to `false` to disable mycelium to grow in the plot.                                                                    | True          |
@@ -222,6 +222,7 @@ snowball spectral_arrow shulker_bullet potion trident
 | projectiles             | Prevents guests from shooting projectiles on the plot when set to false.                                                   | False         |
 | projectile-change-block | Set to `true` to allow projectiles to change blocks (tnt, etc.) on the plot.                                               | False         |
 | redstone                | Set to `false` to disable redstone in the plot.                                                                            | True          |
+| sculk-sensor-interact   | Set to `true` to allow guests to interact with sculk sensors.                                                              | False         |
 | server-plot             | Set to `true` to turn the plot into a server plot. This is equivalent to setting the server as the plot owner.             | False         |
 | snow-form               | Set to `false` to disallow snow to form within the plot.                                                                   | False         |
 | snow-melt               | Set to `true` to allow snow to melt within the plot.                                                                       | True          |
@@ -236,12 +237,13 @@ snowball spectral_arrow shulker_bullet potion trident
 | villager-interact       | Set to `true` to allow guests to interact with villagers in the plot.                                                      | False         |
 | vine-grow               | Set to `false` to disable vines to grow within the plot.                                                                   | True          |
 | weaving-death-place     | Set to `true` to allow the spawning of cobwebs on death by the [Weaving status effect](https://minecraft.wiki/w/Weaving).  | False         |
+| wind-charge             | Set to `true` to enable wind charge interactions on the plot.                                                              | False         |
 
 ### Double
 
 | Name  | Description                                                                                                                               | Default Value |
 |-------|-------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| price | If set a plot can be bought for this price using `/plot buy`. Requires economy to be enabled and lists plots under `/plots list forsale`. | Not Buyable   |
+| price | If set a plot can be bought for this price using `/plot buy`. Requires economy to be enabled and lists plots under `/plot list forsale`. | Not Buyable   |
 
 ### Enum
 
@@ -250,7 +252,7 @@ snowball spectral_arrow shulker_bullet potion trident
 | deny-teleport | Deny a certain group from teleporting to the plot. Available groups: members, nonmembers, trusted, nontrusted, nonowners | None          |
 | liquid-flow   | Set to `false` to disable liquid flowing.                                                                                | None          |
 | titles        | Set to `true` to allow the plot title when someone enters the plot.                                                      | None          |
-| weather       | Specifies the simulated weather inside the plot. This has no effect of weather-dependent game mechanics.                 | None          |
+| weather       | Specifies the simulated weather inside the plot. This has no effect on weather-dependent game mechanics.                 | None          |
 
 ### Integer
 
@@ -295,7 +297,10 @@ The time inside the plot stands still at the value you set. Only what players se
 | blocked-cmds   | A list of commands that are blocked in the plot.           | None          |
 | gamemode       | Determines the gamemode in the plot.                       | None          |
 | guest-gamemode | Determines the guest gamemode in the plot.                 | None          |
+| keep           | Prevents the plot from expiring.                           | False         |
 | music          | Set to a music disk ID (item name) to play the music disc. | None          |
+
+The `keep` flag accepts `true`, `false`, a number of milliseconds or a duration such as `3w 2d 5h`.
 
 ### String
 

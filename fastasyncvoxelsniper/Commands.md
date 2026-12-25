@@ -1,4 +1,5 @@
-# These are the Voxel Sniper commands
+# VoxelSniper Commands
+
 ## VoxelSniper Default Commands
 
 ---
@@ -17,7 +18,8 @@ This command is to reset your brush settings
 Primary:
 
 {% hint style="info" %}
-When you are new to VoxelSniper, be in the habit of using this after every job, especially if you are doing heavy terraforming where one click can cause a big mess to clean up.{% endhint %}
+When you are new to VoxelSniper, be in the habit of using this after every job, especially if you are doing heavy terraforming where one click can cause a big mess to clean up.
+{% endhint %}
 
 ---
 
@@ -36,7 +38,7 @@ This command will give you a printout of all of VoxelSniper's current settings, 
 Primary:
 
 {% hint style="info" %}
-Replace and ink information is only displayed on applicable brushes. If you're not seeing them, make sure you are using the proper brush!  /vs brushes Brush List. This command returns all of VoxelSniper's brush options.
+Replace and ink information is only displayed on applicable brushes. If you're not seeing them, make sure you are using the proper brush! `/vs brushes`: This command returns all of VoxelSniper's brush options.
 {% endhint %}
 
 ---
@@ -163,7 +165,7 @@ Some brushes, such as the erosion brush or the monster brush, do not use Perform
 * To replace a ball of stone with a ball of dirt, use `/b b mm`
     * The first m means that you are only placing a material, just like in the disc examples. Just like before, you'd need to `/v dirt` for this. The second m means that you are only replacing a material - likewise you'd need to `/vr stone` for this.
 * To replace a ball of stone with a ball of redwood log, use `/b b cm`
-    * The c means that you are placing both a material (`/v log`) and a data (`/vi 1`), the m means that you are replacing just a material(`/vr stone`)
+    * The c means that you are placing both a material (`/v log`) and a data (`/vi 1`), the m means that you are replacing just a material (`/vr stone`)
 * To rotate a collection of cobblestone stairs and wooden stairs (all with data 2) to face a different direction (data 3) without disturbing that data 10 cloth right next to it, use `/b b ii`
     * The first i indicates that you are placing data (`/vi 3`) and the second i indicates that you are replacing only a specific ink (`/vir 2`)
 * To snipe in a still water block, use `/b s mp`
@@ -185,7 +187,7 @@ The ideal sizes for erosion brushes tended to run between 8-20. Larger brushes a
 ## Anatomy of an Instruction Set
 Let's take a look at how these variables get the desired effect from  the Erosion Brush's "melt" preset. The preset's instructions look like this:
 
-`/b e e2 f5 re1 rf1 b10.`
+`/b e e2 f5 re1 rf1 b10`
 
 **Aliases:** none
 
@@ -194,7 +196,7 @@ Let's take a look at how these variables get the desired effect from  the Erosio
 * **e2** - Our brush will be eroding blocks with 2 or more exposed faces. This means that only blocks that are well-embedded within the landscape will be eroded, giving us that "wither" to the landscape we want.
 * **f5** - New blocks will only be created if what has been eroded has created a block space with 5 covered faces. This is just to keep things a bit smoother as we melt our landscape away.
 * **re1** - This is our brush strength parameter for erosion. The melt brush repeats its erode function in the assigned area once.
-* **ref** - This is our brush strength parameter for filling. The melt brush repeats its fill function in the assigned area once.
+* **rf1** - This is our brush strength parameter for filling. The melt brush repeats its fill function in the assigned area once.
 
 {% hint style="info" %}
 Note how powerful the melt brush is with just *one* recursion!
@@ -213,14 +215,17 @@ Usage: `/b re`
 **Permissions:**
 
 {% hint style="info" %}
-The **arrow tool* variant of the brush favors erosion while the **gunpowder tool** version favors fill.
+The **arrow tool** variant of the brush favors erosion while the **gunpowder tool** version favors fill.
 {% endhint %}
 
 **Example with arrow:**
+
 ![img.png](images/Commands/randomErodeArrow.png)
 
 **Example with gunpowder:**
+
 ![img.png](images/Commands/randomErodeGunpowder.png)
+
 ---
 
 ## The Overlay / Topsoil Brush
@@ -229,10 +234,11 @@ The overlay brush paints over existing landscape.
 
 ![img.png](images/Commands/bOverlay.png)
 
-Usage: `/b over d[#]:` 
-The Overlay Brush will "spray-paint" the top  most blocks in its area to the blocktype set by your "/v" command. This  can be used to easily clean up any exposed materials once you are done  with the erosion brush, or to create new fill material two link two pieces of landscape together.
+Usage: `/b over d[#]`
 
-Usage: `/b over info:`
+The Overlay Brush will "spray-paint" the top  most blocks in its area to the blocktype set by your "/v" command. This  can be used to easily clean up any exposed materials once you are done  with the erosion brush, or to create new fill material to link two pieces of landscape together.
+
+Usage: `/b over info`
 
 ![img.png](images/Commands/overlayInfo.png)
 
@@ -244,11 +250,11 @@ Usage: `/b over info:`
 By default, this brush will only paint over "natural" materials (stone, dirt, gravel, grass, trees, ores, etc)
 {% endhint %}
 
-The area to the covered bit by the Overlay Brush is defined by the brush size variable.
-When using this brush, The arrow tool will "spray down" onto the topmost blocks of the spray zone.
+The area covered by the Overlay Brush is defined by the brush size variable.
+When using this brush, the arrow tool will "spray down" onto the topmost blocks of the spray zone.
 
 **/b over all** will set the brush to paint over all material types.
-You can return to "natural" mode with **/b over some**. overlay brush is sprayed near them.
+You can return to "natural" mode with **/b over some**.
 
 {% hint style="success" %}
 **/b over d5 + /v 12 + /b 20 + /b over all** will be a substantial "desert maker" brush that will demolish any structures in its wake using the arrow tool.
@@ -268,7 +274,9 @@ Usage:  `/b sover s[#] g[#] r[#]`
 
 **Permissions:**
 
-{% hint style="info" %} What you see through /b sover info: {% endhint %}
+{% hint style="info" %}
+What you see through `/b sover info`:
+{% endhint %}
 
 ![img.png](images/Commands/splatterOverlayInfo.png)
 
@@ -300,11 +308,11 @@ The user may choose to either include or exclude air in this search:
 
 By using the **arrow tool**, air is included, so repeated uses of these brushes are likely to act similarly to the melt and smooth presets of the erosion brush. 
 
-On the other hand, excluding air (by using the **gunpowder tool** will make repeated uses of the blend brushes act more like the fill preset of the erosion brush. 
+On the other hand, excluding air (by using the **gunpowder tool**) will make repeated uses of the blend brushes act more like the fill preset of the erosion brush. 
 
 Additionally, water may also be optionally included or excluded (default). 
 
-Blend brushes use standard brush size and several available sized shapes:
+Blend brushes use standard brush size and several available shapes:
 
 ![img.png](images/Commands/blendBall.png)
 
@@ -327,10 +335,10 @@ The drain brush removes all liquid (water or lava) in a ball shape using the sta
 
 ![img.png](images/Commands/drain.png)
 
-Usage: `/b drain`:
+Usage: `/b drain`
 
-* */b drain d*: Toggles the shape of the brush to be a disc.
-* */b drain true|false*: Uses either the true sphere algorithm or the normal one.
+* `/b drain d`: Toggles the shape of the brush to be a disc.
+* `/b drain true|false`: Uses either the true sphere algorithm or the normal one.
 
 **Aliases:**
 

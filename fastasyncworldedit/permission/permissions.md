@@ -14,13 +14,13 @@ For command related permissions, see [here](../main-commands-and-permissions.md)
 ## User permissions
 
 - `fawe.limit.<limitgroup>` (Grants the user the specific group of limits. With the limitgroup `unlimited` all limits are infinite.)
-- [`fawe.permpack.basic`](https://github.com/IntellectualSites/FastAsyncWorldEdit/blob/main/worldedit-bukkit/src/main/resources/plugin.yml#L31) (A bunch of WorldEdit perms which are okay to use on a creative server)
+- [`fawe.permpack.basic`](https://github.com/IntellectualSites/FastAsyncWorldEdit/blob/main/worldedit-bukkit/src/main/resources/plugin.yml#L31) (A bunch of WorldEdit permissions which are okay to use on a creative server)
 - `worldedit.navigation.jumpto.tool` (Access to the "jumpto" tool)
 - `worldedit.navigation.thru.tool` (Access to the "thru" tool)
 
 ## Region permissions
 
-FAWE by default is restricted to regions, this is useful for servers wanting to give ordinary players access to WorldEdit. To enable region restrictions, set config setting `region-restrictions` true, and give players the appropriate region permission.  If you want an admin to be able to WorldEdit anywhere using `//wea` command, give them the `fawe.admin` permission.
+FAWE by default is restricted to regions, this is useful for servers wanting to give ordinary players access to WorldEdit. To enable region restrictions, set config setting `region-restrictions` true, and give players the appropriate region permission.  If you want an admin to be able to WorldEdit anywhere using the `//wea` command, give them the `fawe.admin` permission.
 
 ### WorldGuard
 

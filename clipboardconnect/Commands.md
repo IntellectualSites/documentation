@@ -1,10 +1,9 @@
-# These are the Clipboard Connect commands
-## Clipboard Connect Commands
+# Commands
 
 ---
 ### Load clipboard
 
-This command loads a clipboard from redis
+This command loads a clipboard from Redis.
 
 **Usage:** `/clipboardconnect load`
 
@@ -17,7 +16,7 @@ This command loads a clipboard from redis
 ---
 ### Save clipboard
 
-This command saves a clipboard to redis
+This command saves a clipboard to Redis.
 
 **Usage:** `/clipboardconnect save`
 
@@ -30,7 +29,7 @@ This command saves a clipboard to redis
 ---
 ### Setup process
 
-This command starts the setup process
+This command starts the setup process.
 
 **Usage:** `/clipboardconnect setup`
 
@@ -38,5 +37,3 @@ This command starts the setup process
 
 **Permissions:**
 - `clipboardconnect.command.setup`
-
----

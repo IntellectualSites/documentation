@@ -4,7 +4,7 @@
 
 PlotSquared works with the following tiers of memberships to define the different behaviors / permissions / restrictions for Minecraft events, plot flags, commands etc.
 
-The member ties are one of the main part of PlotSquared by self. Plugins can check the membership tier for a player for a specific plot with the [PlotSquared API](api/api-documentation.md). No configurations are
+The membership tiers are one of the main parts of PlotSquared itself. Plugins can check the membership tier for a player for a specific plot with the [PlotSquared API](api/api-documentation.md). No configurations are
 needed to have memberships.
 
 ## Tiers

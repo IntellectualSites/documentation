@@ -2,13 +2,13 @@ Welcome to the official documentation of **IntellectualSites**.
 
 # About
 
-IntellectualSites is an open source organization that develops game modifications for Minecraft server.
+IntellectualSites is an open source organization that develops game modifications for Minecraft servers.
 
 - [Discord](https://discord.gg/intellectualsites)
 - [GitHub](https://github.com/IntellectualSites)
 - [Resources on Modrinth](https://modrinth.com/organization/intellectualsites)
 
-# Documentations
+## Documentation
 
 From here, you can navigate to the project documentation of:
 

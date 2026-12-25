@@ -13,6 +13,6 @@ If you use other plugins which depend on WorldEdit, simply having FAWE installed
 ## Other Links
 
 * [Discord](https://discord.gg/intellectualsites)
-* [Issues & Feature](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues)
+* [Issues & Features](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues)
 * [Translations](https://intellectualsites.crowdin.com/fastasyncworldedit)
 * [Download Translations](https://github.com/IntellectualSites/Translations/tree/main/FastAsyncWorldEdit)

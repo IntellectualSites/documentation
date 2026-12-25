@@ -4,7 +4,7 @@
 
 FAWE works well out of the box, but configuration settings in the Limits and Queue Operation sections may be used to fine tune FAWE for your server operation. Refer to the following discussions as well as the comments in the Default Configuration file shown below.
 
-If you make setting changes and encounter problems with edit operations, return to the default setting values before additional finetuning attempts.  To reset the config.yml file, delete it and restart the server or reload FAWE using the `/fawe` command.
+If you make setting changes and encounter problems with edit operations, return to the default setting values before additional fine-tuning attempts.  To reset the config.yml file, delete it and restart the server or reload FAWE using the `/fawe` command.
 
 ## Asynchronous Operation
 
@@ -52,7 +52,7 @@ FAWE uses *target-size* to regulate placing blocks from incomplete queues and to
 
 Some commands such as `//smooth` and `//deform` may not smooth or deform properly if they are dispatched while the command is still processing (though these usually don't modify anywhere near 64 chunks).  The blocks changed depend on the position of other blocks in the world, and related blocks may be changed multiple times.  In this case, the likelihood that any block will be re-modified falls off after around 64 chunks worth of blocks have been queued. This is not an issue with simple operations like `//copy` and `//set`, since those blocks are not changed multiple times.
 
-The global queue will start processing available blocks from still in--process edits if there are no completed local queues waiting to be placed AND there are target--size or more in--process edit chunks queued.
+The global queue will start processing available blocks from still in-process edits if there are no completed local queues waiting to be placed AND there are target-size or more in-process edit chunks queued.
 
 This setting ensures that blocks from commands like `//smooth` and `//deform` are stable, and it also contributes to making sure that the global queue keeps placing available blocks rather than staying idle.
 
@@ -60,7 +60,7 @@ The default *target-size* value is 64.
 
 Without *target-size*, running a huge edit with `/fastmode` would normally cause the incomplete queue to fill up faster than the *max-wait-ms* setting could empty it.
 
-Reducing *target--size* may reduce performance for operations like `//smooth` and `//deform`, since time may be wasted re-changing blocks that have already been placed.  Also, since these commands depend on the position of other blocks, if the *target--size* is not large enough and blocks from incomplete queues are placed but may be changed later, the final result of blocks placed might be different from if the processing completed before any changes are placed. This would result in the commands not performing properly.   So having a large enough *target-size* will avoid this problem.
+Reducing *target-size* may reduce performance for operations like `//smooth` and `//deform`, since time may be wasted re-changing blocks that have already been placed.  Also, since these commands depend on the position of other blocks, if the *target-size* is not large enough and blocks from incomplete queues are placed but may be changed later, the final result of blocks placed might be different from if the processing completed before any changes are placed. This would result in the commands not performing properly.   So having a large enough *target-size* will avoid this problem.
 
 Increasing *target-size* is not helpful since most related changes occur in less than 64 chunks processing time. ALSO if set exceptionally large, it would reduce FAWE's ability to recover from exceptionally large edits that would potentially run the server out of memory.
 
@@ -68,8 +68,8 @@ Increasing *target-size* is not helpful since most related changes occur in less
 
 FAWE is most efficient when placing blocks from edits that have finished processing.  However, waiting till completion wastes time and fills memory, therefore, this setting is used to try to keep dispatching blocks from the global queue rather than letting it sit idle while edits haven't finished but blocks are available to place.
 
-The global queue will start placing blocks from still-processing edits if there are no blocks from completed local queues waiting to be placed AND the global queue remains idle for *max--wait--ms* milliseconds or more.
+The global queue will start placing blocks from still-processing edits if there are no blocks from completed local queues waiting to be placed AND the global queue remains idle for *max-wait-ms* milliseconds or more.
 
-The *max--wait--ms* setting also serves as a time--out for chunk load problems.  Chunks normally load in much less than a second, so the default *max--wait--ms* value of 1000 ms avoids having edits freeze on chunk load errors.
+The *max-wait-ms* setting also serves as a time-out for chunk load problems.  Chunks normally load in much less than a second, so the default *max-wait-ms* value of 1000 ms avoids having edits freeze on chunk load errors.
 
 Increase it if chunks fail to load in time.
