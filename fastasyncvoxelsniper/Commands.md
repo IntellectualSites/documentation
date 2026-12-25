@@ -173,6 +173,51 @@ Some brushes, such as the erosion brush, do not use performers as it would not a
 
 ---
 
+## Height and Center
+
+Some brushes also use a height and a center:
+
+* `/vh [n]`: Sets the height, e.g. for the [cylinder brush](./Shape-Brushes.md#cylinder-brush). Aliases: `[voxel_height, voxelheight]`
+* `/vc [n]`: Sets the center, e.g. for the [cylinder brush](./Shape-Brushes.md#cylinder-brush). Aliases: `[voxel_center, voxelcenter]`
+
+**Permissions:** `voxelsniper.sniper`
+
+---
+
+## Toolkits
+
+By default, the arrow and gunpowder are your only tools. With toolkits, you can use other items as well. Each toolkit has its own brush, brush size, blocks and other settings, so you can switch between brushes by changing the item in your hand.
+
+**Usage:**
+
+* `/btool assign <arrow|gunpowder> <toolkit>`: Assigns the item in your hand to a toolkit, either as its arrow or as its gunpowder. The toolkit is created if it does not exist yet.
+* `/btool remove`: Removes the item in your hand from its toolkit.
+* `/btool remove <toolkit>`: Removes a toolkit.
+
+**Aliases:** `[brush_toolkit, brushtoolkit]`
+
+**Permissions:** `voxelsniper.sniper`
+
+{% hint style="success" %}
+Hold a stick and use `/btool assign arrow trees`, then hold a blaze rod and use `/btool assign gunpowder trees`. While you hold one of them, commands such as `/b t` and `/b 5` only change the toolkit `trees`. The arrow and gunpowder keep their own settings.
+{% endhint %}
+
+{% hint style="info" %}
+The toolkit `default` contains the arrow and gunpowder and cannot be changed or removed. Toolkits are lost when the server restarts, and also when you leave if `persist-sessions-on-logout` is disabled in the [`config.yml`](./Configuration.md).
+{% endhint %}
+
+---
+
+## Goto
+
+Teleports you to the highest block at these coordinates in your current world.
+
+**Usage:** `/goto <x> <z>`
+
+**Permissions:** `voxelsniper.goto`
+
+---
+
 ## The Erosion Brush
 
 The erosion brush removes blocks with many exposed faces and fills up blocks with many covered faces.

@@ -42,6 +42,12 @@ You must have the animal or monster you wish to spawn enabled in Bukkit to be ab
 
 * **/b meteor balls big|small**: Sets the size of the fireball. The default is small.
 
+This brush is called "Comet" in game.
+
+**Aliases:** `[comet, com, met]`
+
+**Permissions:** `voxelsniper.brush.comet`
+
 {% hint style="warning" %}
 Cannot be undone! Also, anti-grief plugins that block explosions may nerf this brush.
 {% endhint %}

@@ -6,3 +6,6 @@ check-filename = false
 "schem" = "schem"
 # sover -> s over
 "sover" = "sover"
+# /b shs and /b fo brush aliases
+"shs" = "shs"
+"fo" = "fo"

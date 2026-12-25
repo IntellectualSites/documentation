@@ -154,7 +154,8 @@ Explanation: Allows any block where the adjacent block is between 3 and
 
 ### | &lt;mask&gt; \[min=1\] \[max=8\]
 
-**Desc**: sides with a specific number of other blocks
+**Desc**: sides with a specific number of other blocks  
+Aliases: `#beside`
 
 ### \#air
 

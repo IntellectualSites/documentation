@@ -928,6 +928,7 @@ _Primary:_
 _Secondary:_
 
 * `plots.set.<component>` - Access to set this plot component, e.g. `plots.set.floor`
+* `plots.set.alias` - Shows `alias` in the tab completion of `/plot set`. To set an alias, `plots.alias` and `plots.alias.set` are needed
 * `plots.admin.unsafe` - Access to use blocks that are not allowed in plot components
 * `plots.backup.bypass` - Access to the `-b` flag
 
@@ -1262,7 +1263,16 @@ _Secondary:_
 * `/plot template import <world> <template>`
 
 **Permissions:**
-`plots.admin` - Access to the command `/plot template`
+
+_Primary:_
+
+* `plots.admin` - Access to the command `/plot template`
+
+_Secondary:_
+
+* `plots.template.import` - Shows `import` in the tab completion
+* `plots.template.export` - Shows `export` in the tab completion
+* `plots.template` - Shows player names in the tab completion
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/Template.java)
 

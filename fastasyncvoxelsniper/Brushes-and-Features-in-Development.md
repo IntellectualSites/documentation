@@ -21,10 +21,3 @@ This brush is not included in FastAsyncVoxelSniper.
 * **/b f**: The flatten brush uses a cylinder to flatten everything inside the selected range. With this brush, you use /vh to determine how high the cylinder is and the brush size determines the radius.  
 * **/b f f[#]**: This sets the brush falloff. The range of this argument must be between 0-1. This is set to 0.5 by default.
 * **/b f s[#]**: This sets the brush falloff smoothness. This must also be between 0 and 1. By default, it is set to 0.5
-
-## Spline Brush
-* **/b sp**: This brush is used to create a spline. You can use either end points or control points to create your spline. To select these points, use the Gunpowder to select blocks, and use the arrow to remove them.
-* **/b sp ss**: Enable endpoint selection mode for desired curve.
-* **/b sp sc**: Enable control point selection mode for desired curve.
-* **/b sp clear**: Clear out the curve selection.
-* **/b sp ren**: Render curve from control points. This requires two endpoints and two control points.

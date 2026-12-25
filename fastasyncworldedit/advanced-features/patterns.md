@@ -160,7 +160,8 @@ blocks in your clipboard
 ### \#typeswap &lt;input&gt; &lt;output&gt;
 
 **Desc**: Swap a part of the block name and keep the block states, e.g. `#typeswap[spruce][oak]` turns spruce stairs into oak stairs  
-Aliases: `#ts`, `#swaptype`
+Aliases: `#ts`, `#swaptype`  
+Regular expressions can be used as input with the permission `fawe.pattern.typeswap.regex`
 
 ### \#hotbar
 
