@@ -348,7 +348,7 @@ Buy the plot.
 
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
-For this command, the economy feature has to be activated in the `worlds.yml` for this world. You can also change the prices for "merge", "sell" and "claim" there.
+For this command, the economy feature has to be activated in the `worlds.yml` for this world. You can also change the [command prices](configuration/worlds.md#command-prices) there.
 
 **Usage:**
 `/plot [[world;]X;Z] buy`
@@ -460,6 +460,8 @@ Add one or more players to the plot.
 
 "Added" players can build on the plot if the plot owner is online (see [Plot Membership Tiers](plot-membership-tiers.md)).
 
+If the economy feature is activated in the `worlds.yml` for this world, adding players can cost money (see [Command Prices](configuration/worlds.md#command-prices)).
+
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
 **Usage:**
@@ -484,6 +486,8 @@ _Secondary:_
 Add one or more players to the plot.
 
 This gives the players more permissions than the normal [/plot add](#add) command: Trusted players can build on the plot at any time and use WorldEdit (see [Plot Membership Tiers](plot-membership-tiers.md)).
+
+If the economy feature is activated in the `worlds.yml` for this world, trusting players can cost money (see [Command Prices](configuration/worlds.md#command-prices)).
 
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
@@ -758,6 +762,8 @@ _Secondary:_
 ### SETBIOME
 
 List all possible biomes or change the plot biome. (You can change the biome with WorldEdit / FAWE too.) If you clear or delete the plot, you reset the biome setting too, so the default biome (changeable in the `worlds.yml`) will be used.
+
+If the economy feature is activated in the `worlds.yml` for this world, changing the biome with this command can cost money (see [Command Prices](configuration/worlds.md#command-prices)).
 
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 

@@ -99,6 +99,10 @@ worlds:
         merge: 100
         sell: 100
         claim: 100
+        # Price per added or trusted player
+        add: 0
+        trust: 0
+        biome: 0
       # Whether the setting should be active
       use: false
     world:
@@ -131,3 +135,32 @@ worlds:
     # Global plot flags, see: https://intellectualsites.gitbook.io/plotsquared/plot-flags
     flags: {}
 ```
+
+## Command Prices
+
+If the economy feature is activated, players have to pay for some commands. This requires [Vault](https://www.spigotmc.org/resources/34315), an economy plugin, `economy: true` in the `enabled-components` section of the [settings.yml](settings.md), and `use: true` in the `economy` section of the world.
+
+| Price   | Command                                             | Meaning of `plots`                     | Default |
+|---------|-----------------------------------------------------|----------------------------------------|---------|
+| `claim` | `/plot claim`, `/plot auto`                         | Plots the player owns                  | 100     |
+| `merge` | `/plot merge`, `/plot auto` with multiple plots     | Plots that are merged together         | 100     |
+| `sell`  | `/plot delete`, **received** for each deleted plot   | Plots the player owns                  | 100     |
+| `add`   | `/plot add`, charged for each added player          | Plots merged together, 1 if not merged | 0       |
+| `trust` | `/plot trust`, charged for each trusted player      | Plots merged together, 1 if not merged | 0       |
+| `biome` | `/plot biome`                                       | Plots merged together, 1 if not merged | 0       |
+
+A price of `0` makes the command free. You can use the `plots` variable for dynamic prices. In this example, changing the biome costs 50 for each plot of a merged plot:
+
+```yaml
+worlds:
+  <world>:
+    [...]
+    economy:
+      use: true
+      prices:
+        add: 25
+        trust: 50
+        biome: 50 * plots
+```
+
+Players with the permission `plots.admin.econ.bypass` do not have to pay.
