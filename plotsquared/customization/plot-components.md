@@ -45,7 +45,7 @@ This allows you to update various parts of the plot. The components that exist a
 * `outline`: Blocks in the area surrounding the plot
 * `middle`: The block(s) in the middle of the plot
 
-Each component has a separate permission node, namely `plots.set.<component>`, and they share the syntax `/plot set <component> <pattern>`.
+Each component has a separate permission node, namely `plots.set.<component>`, and they share the syntax `/plot set <component> <pattern> [-b]`. The optional `-b` flag [skips the automatic backup](../plot-backups.md#skipping-automatic-backups).
 
 This is a powerful system as it allows you to use the power of [BlockBuckets](../block-bucket.md) to define block-patterns.
 

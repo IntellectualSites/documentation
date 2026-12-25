@@ -840,7 +840,9 @@ Set a plot value.
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
 **Usage:**
-`/plot [[world;]X;Z] set <biome | alias | home | floor | wall | all | air | main | middle | outline | border> <value...>`
+`/plot [[world;]X;Z] set <biome | alias | home | floor | wall | all | air | main | middle | outline | border> <value...> [-b]`
+
+Add `-b` to the end of the command to skip the [automatic backup](plot-backups.md#skipping-automatic-backups) when setting a [plot component](customization/plot-components.md). It does not apply to `biome`, `alias` and `home`.
 
 **Aliases:**
 `[ s ]`
@@ -854,6 +856,7 @@ _Primary:_
 _Secondary:_
 
 * `plots.set. + <component>`
+* `plots.backup.bypass` - Access to the `-b` flag
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/Set.java)
 
@@ -951,7 +954,9 @@ Clear the plot you stand on. It doesn't reset any plot settings or flag (except 
 The first plot location argument is optional. Alternatively, it refers to the plot on which the user is currently located.
 
 **Usage:**
-`/plot [[world;]X;Z] clear`
+`/plot [[world;]X;Z] clear [-b]`
+
+Add `-b` to skip the [automatic backup](plot-backups.md#skipping-automatic-backups).
 
 **Aliases:**
 `[ reset ]`
@@ -965,6 +970,7 @@ _Primary:_
 _Secondary:_
 
 * `plots.admin.command.clear` - Administrative override
+* `plots.backup.bypass` - Access to the `-b` flag
 
 **Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/main/Core/src/main/java/com/plotsquared/core/command/Clear.java)
 

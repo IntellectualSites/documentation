@@ -30,6 +30,19 @@ backup:
   delete-on-unclaim: true
 ```
 
+## Skipping automatic backups
+
+If automatic backups are enabled, you can skip the backup for a single command by adding the `-b` flag to the end of it:
+
+* `/plot clear -b`
+* `/plot set <component> <pattern> -b`, for example `/plot set floor stone -b`
+
+This requires the permission `plots.backup.bypass`, in addition to the permissions for the command itself. Without it, the command is not executed.
+
+{% hint style="warning" %}
+If you skip the backup, the previous state of the plot cannot be restored unless you have another backup of it.
+{% endhint %}
+
 ## Commands
 
 * /plot backup save
