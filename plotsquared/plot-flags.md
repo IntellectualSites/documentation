@@ -262,7 +262,24 @@ snowball spectral_arrow shulker_bullet potion trident
 | misc-cap    | Set to an integer value to limit the amount of miscellaneous entities on the plot. Applies to the following entity categories: projectile, other, hanging | Infinity      |
 | mob-cap     | Set to an integer value to limit the amount of mobs on the plot. Applies to the following entity categories: animal, villager, tamable, hostile           | Infinity      |
 | vehicle-cap | Set to an integer value to limit the amount of vehicles on the plot. Applies to the following entity categories: vehicle                                  | Infinity      |
-| time        | Specifies the simulated time inside the plot. This has no effect of time dependent game mechanics.                                                        | Disabled      |
+| time        | Specifies the simulated time inside the plot. Accepts `day`, `night` or a [time in ticks](#time). This has no effect on time dependent game mechanics.    | Disabled      |
+
+#### time
+
+The value is the time of day in ticks. A Minecraft day has 24000 ticks and starts at sunrise, so one in-game hour is 1000 ticks.
+
+| Value   | Time of day                      |
+|---------|----------------------------------|
+| `day`   | Day, the same as `1000`          |
+| `night` | Night, the same as `13000`       |
+| `0`     | Sunrise                          |
+| `6000`  | Noon                             |
+| `12000` | Sunset                           |
+| `18000` | Midnight                         |
+
+For example, `/plot flag set time night` and `/plot flag set time 13000` do the same. Tab completion suggests the values above, but you can use any other whole number too.
+
+The time inside the plot stands still at the value you set. Only what players see changes, the time of the world stays the same. Players can turn this off for themselves with `/plot toggle time`.
 
 ### Internal
 
