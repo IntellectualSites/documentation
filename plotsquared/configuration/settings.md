@@ -349,6 +349,13 @@ backup:
 chat:
   # Should the plot chat be logged to console?
   log-plotchat-to-console: true
+  # Whether a boss bar should be shown to players while they are on a plot and their messages are sent to plot chat.
+  # The text can be changed with the lang key "chat.plot_chat_bossbar".
+  plot-chat-bossbar: false
+  # The color of the plot chat boss bar. One of: pink, blue, red, green, yellow, purple, white
+  plot-chat-bossbar-color: "yellow"
+  # The style of the plot chat boss bar. One of: progress, notched_6, notched_10, notched_12, notched_20
+  plot-chat-bossbar-style: "progress"
   # Whether an action bar message should be send over a chat message for notification purposes such for the 
   # notify-enter, notify-leave, greeting or farewell flag.
   notification-as-actionbar: false

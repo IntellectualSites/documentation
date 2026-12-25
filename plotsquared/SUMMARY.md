@@ -11,6 +11,7 @@
 * [ChestShop Compatibility](./chestshop-compatibility.md)
 * [Commands](./commands.md)
 * [Plot backups](./plot-backups.md)
+* [Plot chat](./plot-chat.md)
 * [Plot flags](./plot-flags.md)
 * [Plot membership tiers](./plot-membership-tiers.md)
 * [UUID conversion](./uuid-conversion.md)

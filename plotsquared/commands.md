@@ -814,6 +814,8 @@ The first plot location argument is optional. Alternatively, it refers to the pl
 **Usage:**
 `/plot [[world;]X;Z] toggle <chat | chatspy | clear-confirmation | time | titles | worldedit>`
 
+See [Plot Chat](plot-chat.md) for more information about `/plot toggle chat`.
+
 **Permissions:**
 
 _Primary:_
