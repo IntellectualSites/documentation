@@ -98,7 +98,12 @@ Accepts the follow plot membership `trusted`, `members`, `nonmembers`, `nontrust
 
 ### Timed
 
-A binary tuple of numbers e.g. `53 6` or `7 93`.
+Accepts two whole positive numbers separated by a space: `<interval> [amount]`, e.g. `10 5`.
+
+* `interval`: The time in seconds between each time the flag takes effect.
+* `amount`: How much is applied each time. Optional, `1` by default.
+
+See [feed and heal](#timed-1) for what the amount stands for.
 
 ## Flag Permissions
 
@@ -286,7 +291,24 @@ snowball spectral_arrow shulker_bullet potion trident
 
 ### Timed
 
-| Name | Description                                                                                                                                | Default Value |
-|------|--------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| feed | Specify an interval in seconds and an optional amount by which the players will be fed (amount is 0 by default = vanilla-regeneration).    | None          |
-| heal | Specify an interval in seconds and an optional amount by which the players will be healed (amount is 0 by default = vanilla-regeneration). | None          |
+| Name | Description                                                                                                                      | Default Value |
+|------|----------------------------------------------------------------------------------------------------------------------------------|---------------|
+| feed | Set to `<interval> [amount]` to feed players on the plot by the amount every interval, in seconds. The amount is `1` by default. | None          |
+| heal | Set to `<interval> [amount]` to heal players on the plot by the amount every interval, in seconds. The amount is `1` by default. | None          |
+
+The amount is measured in half icons, so `1` is half a hunger bar icon or half a heart, and `2` is a full one. Players are fed and healed up to a maximum of `20`, which is 10 full icons.
+
+**Examples:**
+
+| Command                    | Effect                                      |
+|----------------------------|---------------------------------------------|
+| `/plot flag set feed 1 1`  | Restores half a hunger icon every second.   |
+| `/plot flag set feed 10 5` | Restores 2.5 hunger icons every 10 seconds. |
+| `/plot flag set heal 5`    | Restores half a heart every 5 seconds.      |
+| `/plot flag set heal 20 2` | Restores one heart every 20 seconds.        |
+
+When you enter the command, tab completion suggests common values: `1 1`, `5 1`, `10 5`, `30 10` and `60 20`. You can use any other whole positive numbers too.
+
+{% hint style="info" %}
+Use `/plot flag set` to change the values. `/plot flag add` adds the new numbers to the existing ones: if `feed` is set to `10 5`, `/plot flag add feed 5 1` results in `15 6`.
+{% endhint %}
