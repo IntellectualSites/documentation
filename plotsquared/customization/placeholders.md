@@ -61,6 +61,8 @@ _Available placeholders in 6.0.0 onwards:_
 | `%plotsquared_has_plot_(world or 'this')%`        | Displays `true` or `false` whether the player has plot in a specific world                                            |
 | `%plotsquared_plot_count%`                        | Amount of plots of a player across all worlds                                                                         |
 | `%plotsquared_plot_count_(world or 'this')%`      | Amount of plots for a player in a specific world                                                                      |
+| `%plotsquared_plot_likes%`                        | Amount of likes a player received on all of their plots (see [below](#likes-and-dislikes))                            |
+| `%plotsquared_plot_dislikes%`                     | Amount of dislikes a player received on all of their plots (see [below](#likes-and-dislikes))                         |
 | `%plotsquared_base_plot_count%`                   | Amount of global plots of a player, counting merged plots as one                                                      |
 | `%plotsquared_base_plot_count_(world or 'this')%` | Amount of plots for a player in a specific world, counting merged plots as one                                        |
 | `%plotsquared_allowed_plot_count%`                | Amount of maximum plots a player can have (returns "infinite" if you have `plots.admin` or `plots.plot.*` permission) |
@@ -97,6 +99,15 @@ To get the value for the world the player is currently in, use `%plotsquared_plo
 {% hint style="info" %}
 In previous versions, `%plotsquared_plot_count%` and `%plotsquared_has_plot%` only covered the current world if `limit.global` was set to `false`. If you relied on that, switch to the `this` variants.
 {% endhint %}
+
+### Likes and dislikes
+
+`%plotsquared_plot_likes%` and `%plotsquared_plot_dislikes%` cover the plots a player owns across all worlds. Reactions on a merged plot are only counted once.
+
+They only work if both of these options are set in the [settings.yml](../configuration/settings.md):
+
+* `use-likes: true` in the `ratings` section. This is `false` by default, and both placeholders always show `0` until you enable it.
+* `rating-cache: true` in the `enabled-components` section, which is the default. Without it, likes and dislikes from before the last server restart are not counted.
 
 ### Plot list placeholders
 
