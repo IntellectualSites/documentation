@@ -57,9 +57,9 @@ _Available placeholders in 6.0.0 onwards:_
 | `%plotsquared_currentplot_members_denied_list%`   | Display a list of denied members                                                                                      |
 | `%plotsquared_currentplot_can_build%`             | Displays `true` or `false` whether the player has build rights on the plot                                            |
 | `%plotsquared_world_name%`                        | Get the name of the world                                                                                             |
-| `%plotsquared_has_plot%`                          | Displays `true` or `false` whether the player has plot                                                                |
+| `%plotsquared_has_plot%`                          | Displays `true` or `false` whether the player has a plot in any world                                                 |
 | `%plotsquared_has_plot_(world or 'this')%`        | Displays `true` or `false` whether the player has plot in a specific world                                            |
-| `%plotsquared_plot_count%`                        | Amount of global plots of a player                                                                                    |
+| `%plotsquared_plot_count%`                        | Amount of plots of a player across all worlds                                                                         |
 | `%plotsquared_plot_count_(world or 'this')%`      | Amount of plots for a player in a specific world                                                                      |
 | `%plotsquared_base_plot_count%`                   | Amount of global plots of a player, counting merged plots as one                                                      |
 | `%plotsquared_base_plot_count_(world or 'this')%` | Amount of plots for a player in a specific world, counting merged plots as one                                        |
@@ -87,6 +87,16 @@ _Available placeholders in 6.0.0 onwards:_
 | `%server_plot_count_(world or 'this')%`           | Amount of all plots on the entire server in the specified world                                                       |
 | `%server_base_plot_count%`                        | Amount of all plots on the entire server, counting merged plots as one                                                |
 | `%server_base_plot_count_(world or 'this')%`      | Amount of all plots on the entire server in the specified world, counting merged plots as one                         |
+
+### Global and per-world plot counts
+
+`%plotsquared_plot_count%` and `%plotsquared_has_plot%` always cover all worlds, regardless of the `limit.global` setting in `settings.yml`.
+
+To get the value for the world the player is currently in, use `%plotsquared_plot_count_this%` and `%plotsquared_has_plot_this%`. To get the value for a specific world, replace `this` with the name of the world, for example `%plotsquared_plot_count_plotworld%`. The per-world variants are only available with PlaceholderAPI.
+
+{% hint style="info" %}
+In previous versions, `%plotsquared_plot_count%` and `%plotsquared_has_plot%` only covered the current world if `limit.global` was set to `false`. If you relied on that, switch to the `this` variants.
+{% endhint %}
 
 ### Plot list placeholders
 
