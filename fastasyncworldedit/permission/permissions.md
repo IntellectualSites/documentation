@@ -8,7 +8,11 @@ For command related permissions, see [here](../main-commands-and-permissions.md)
 
 - `fawe.admin` (allow bypassing through `/wea` command)
 - `fawe.bypass` (automatically bypass WorldEdit restrictions and limits)
+- `fawe.bypass.regions` (bypass the region restrictions)
 - `worldedit.anyblock` (bypass `disallowed-blocks` in the `worldedit-config.yml`)
+- `worldedit.anyblock.nbt` (use blocks with custom NBT data)
+- `worldedit.limit.unrestricted` and `worldedit.timeout.unrestricted` (go beyond the maximum of `//limit` and `//timeout`)
+- `worldedit.override.bedrock` (break bedrock with the super pickaxe)
 - `worldedit.inventory.unrestricted` (bypass inventory restrictions if those are enabled)
 
 ## User permissions

@@ -57,7 +57,6 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 | Aliases          | Permission         | Flags | Usage                                |
 |------------------|--------------------|-------|--------------------------------------|
 | //cancel         | `fawe.cancel`      | None  | Cancels your current operations      |
-| /plot replaceall | `plots.replaceall` | None  | Replace all blocks in the plot world |
 
 
 ### *World Edit Commands*
@@ -84,15 +83,17 @@ Informational, debug and help commands
 
 #### /we cui
 
+*Perm*: `worldedit.cui`  
 *Desc*: Complete CUI handshake (internal usage)
 
 #### /fawe debugpaste
 
-*Perm*: `worldedit.debugpaste`  
+*Perm*: `worldedit.report`, `worldedit.debugpaste`  
 *Desc*: Upload debug information to https://athion.net/ISPaster/paste
 
 #### /we tz [timezone]
 
+*Perm*: `worldedit.timezone`  
 *Desc*: Set your timezone for snapshots
 
 #### /we trace [active|inactive]
@@ -119,6 +120,7 @@ Various utility commands
 
 #### //help [\<command>]
 
+*Perm*: `worldedit.help`  
 *Desc*: Displays help for WorldEdit commands
 
 #### //drain \<radius>
@@ -240,6 +242,12 @@ Flags:
 
 *Perm*: `worldedit.region.set`  
 *Desc*: Set all blocks within selection
+
+#### //air
+
+*Perm*: `worldedit.region.set`  
+*Desc*: Set all blocks within the selection to air  
+Aliases: `//0`
 
 #### //fall [replace] [-m]
 
@@ -439,6 +447,7 @@ Change your selection points, mode or view info about your selection
 
 #### //sel [cuboid|extend|poly|ellipsoid|sphere|cyl|convex] [-d]
 
+*Perm*: `worldedit.analysis.sel`  
 *Desc*: Choose a region selector
 
 #### //contract \<amount> [reverse-amount] [direction]
@@ -528,12 +537,12 @@ Commands to undo, redo, and clear history
 
 #### //undo [times] [player]
 
-*Perm*: `worldedit.history.undo`   
+*Perm*: `worldedit.history.undo`, `worldedit.history.undo.self` (`worldedit.history.undo.other` for other players)  
 *Desc*: Undoes the last action
 
 #### //redo [times] [player]
 
-*Perm*: `worldedit.history.redo`   
+*Perm*: `worldedit.history.redo`, `worldedit.history.redo.self` (`worldedit.history.redo.other` for other players)  
 *Desc*: Redoes the last action (from history)
 
 #### //inspect
@@ -541,11 +550,51 @@ Commands to undo, redo, and clear history
 *Perm*: `worldedit.tool.inspect`   
 *Desc*: Scan blocks for changes
 
-#### //frb history \<user=Empire92> \<radius=5> \<time=3d4h>
+#### //history rollback [-u \<user>] [-r \<radius>] [-t \<time>] [-f]
 
-*Perm*: `worldedit.history.rollback`   
-*Desc*: Undo a specific edit.  - The time uses s, m, h, d, y.  
-- Import from disk: /frb #import
+*Perm*: `worldedit.history.rollback`  
+*Desc*: Undo edits by user, radius and time. The time uses s, m, h, d, y, e.g. `3d4h`.  
+-f restores the edits instead  
+All `//history` commands can also be used with `//frb`.
+
+#### //history restore [-u \<user>] [-r \<radius>] [-t \<time>]
+
+*Perm*: `worldedit.history.restore`  
+*Desc*: Redo edits that have been rolled back  
+Aliases: `//history rerun`
+
+#### //history find [-u \<user>] [-r \<radius>] [-t \<time>] [-p \<page>]
+
+*Perm*: `worldedit.history.find`  
+*Desc*: Find nearby edits  
+Aliases: `//history inspect`, `//history search`, `//history near`
+
+#### //history list \<user> [-p \<page>]
+
+*Perm*: `worldedit.history.list`  
+*Desc*: List the edits of a player
+
+#### //history info \<user> \<index>
+
+*Perm*: `worldedit.history.info`  
+*Desc*: Summarize an edit  
+Aliases: `//history summary`, `//history summarize`
+
+#### //history distr \<user> \<index> [-p \<page>]
+
+*Perm*: `worldedit.history.distr`  
+*Desc*: View the block distribution of an edit  
+Aliases: `//history distribution`
+
+#### //history clear
+
+*Perm*: `worldedit.history.clear`  
+*Desc*: Clear your history
+
+#### //history import
+
+*Perm*: `fawe.rollback.import`  
+*Desc*: Import the history from the disk into the database
 
 ---
 
@@ -560,7 +609,7 @@ Commands that work with schematic files
 
 #### /schematic load [\<format>] \<filename>
 
-*Perm*: `worldedit.clipboard.load`, `worldedit.schematic.load`, `worldedit.schematic.load.other`   
+*Perm*: `worldedit.clipboard.load`, `worldedit.schematic.load`, `worldedit.schematic.load.asset`, `worldedit.schematic.load.web` (required for `url:`), `worldedit.schematic.load.other`  
 *Desc*: Load a schematic into your clipboard
 
 #### /schematic delete \<filename|*>
@@ -577,7 +626,7 @@ Commands that work with schematic files
 
 #### /schematic save [format] \<filename>
 
-*Perm*: `worldedit.clipboard.save`, `worldedit.schematic.save`, `worldedit.schematic.save.other`  
+*Perm*: `worldedit.clipboard.save`, `worldedit.schematic.save`, `worldedit.schematic.save.other`, `worldedit.schematic.save.global` (required for `-g`)  
 *Desc*: Save your clipboard as a schematic
 
 #### /schematic unload [file]
@@ -587,7 +636,7 @@ Commands that work with schematic files
 
 #### /schematic loadall [<format>] \<filename|url>
 
-*Perm*: `worldedit.clipboard.load`, `worldedit.schematic.load`  
+*Perm*: `worldedit.clipboard.load`, `worldedit.schematic.load`, `worldedit.schematic.load.web`, `worldedit.schematic.load.asset`  
 *Desc*: Load multiple clipboards  
 The -r flag will apply random rotation
 
@@ -789,7 +838,7 @@ The 1st radius is north/south, the 2nd radius is east/west.
 
 #### //generatebiome \<biome> \<expression> [-h] [-r] [-o] [-c]
 
-*Perm*: `worldedit.generation.shape`, `worldedit.biome.set`   
+*Perm*: `worldedit.generation.shape.biome`  
 *Desc*: Generates a shape according to a formula that is expected to  
 return positive numbers (true) if the point is inside the shape  
 Sets the biome of blocks in that shape.  
@@ -813,6 +862,17 @@ The 1st radius is north/south, the 2nd radius is east/west.
 *Perm*: `worldedit.generation.feature`  
 *Desc*: Generate Minecraft features  
 Aliases: `//placefeature`
+
+#### //structure \<structure>
+
+*Perm*: `worldedit.generation.structure`  
+*Desc*: Generate Minecraft structures
+
+#### //blob \<pattern> [size=5] [radius=5] [roundness=100] [frequency=30] [amplitude=50]
+
+*Perm*: `worldedit.generation.blob`  
+*Desc*: Creates a distorted sphere  
+Aliases: `//rock`
 
 ---
 
@@ -995,16 +1055,17 @@ Player toggles, settings and item info
 
 #### //gsmask [mask]
 
-*Perm*: `worldedit.global-mask`  
+*Perm*: `worldedit.global-mask`, `worldedit.mask.global`  
 *Desc*: The global source mask applies to all edits you do and masks based on the source blocks (e.g. the blocks in your clipboard)
 
 #### //gtransform [transform]
 
-*Perm*: `worldedit.global-transform`  
+*Perm*: `worldedit.global-transform`, `worldedit.transform.global`  
 *Desc*: Set the global transform
 
 #### //toggleplace
 
+*Perm*: `worldedit.toggleplace`  
 *Desc*: Switch between your position and pos1 for placement
 
 #### //searchitem \<query> [-b] [-i]
@@ -1025,6 +1086,16 @@ Run it without a mask to remove the current one. See [Excluding a region from ed
 
 *Perm*: `fawe.tips`  
 *Desc*: Toggle FAWE tips
+
+#### //limit [limit]
+
+*Perm*: `worldedit.limit` (`worldedit.limit.unrestricted` to go beyond the maximum)  
+*Desc*: Modify the block change limit
+
+#### //world [world]
+
+*Perm*: `worldedit.world`  
+*Desc*: Set the world your commands are applied to. Run it without a world to reset it.
 
 #### //timeout [limit]
 
@@ -1083,7 +1154,7 @@ Tool commands
 *Perm*: `worldedit.brush.options.size`  
 *Desc*: Set the brush size
 
-#### //listbrush [mine|<filter>] [page=1] [-d] [-n] [-p]
+#### /brush /listbrush [mine|<filter>] [page=1] [-d] [-n] [-p]
 
 *Perm*: `worldedit.brush.list`  
 *Desc*: List all brushes in the brush directory  
@@ -1096,12 +1167,12 @@ Tool commands
 
 #### /mask [mask]
 
-*Perm*: `worldedit.brush.options.mask`  
+*Perm*: `worldedit.brush.options.mask`, `worldedit.mask.brush`  
 *Desc*: Set the brush destination mask
 
 #### /transform [transform]
 
-*Perm*: `worldedit.brush.options.transform`  
+*Perm*: `worldedit.brush.options.transform`, `worldedit.transform.brush`  
 *Desc*: Set the brush transform
 
 #### /mat [pattern]
@@ -1109,14 +1180,14 @@ Tool commands
 *Perm*: `worldedit.brush.options.material`  
 *Desc*: Set the brush material
 
-#### /loadbrush [name]
+#### /brush loadbrush \<name>
 
 *Perm*: `worldedit.brush.load`  
 *Desc*: Load a brush
 
 #### /smask [mask]
 
-*Perm*: `worldedit.brush.options.mask`  
+*Perm*: `worldedit.brush.options.mask`, `worldedit.mask.brush`  
 *Desc*: Set the brush source mask
 
 #### // [on|off]
@@ -1142,6 +1213,7 @@ Aliases: `/targetmask`, `/tarmask`, `/tm`
 
 #### /none
 
+*Perm*: `worldedit.tool.none`  
 *Desc*: Unbind a bound tool from your current item
 
 #### /secondary [brush-arguments]
@@ -1149,7 +1221,7 @@ Aliases: `/targetmask`, `/tarmask`, `/tm`
 *Perm*: `worldedit.brush.secondary`  
 *Desc*: Set the left click brush
 
-#### /savebrush [name]
+#### /brush savebrush \<name> [-g]
 
 *Perm*: `worldedit.brush.save`  
 *Desc*: Save your current brush  
@@ -1517,6 +1589,40 @@ Example: `/brush snowsmooth 5 1 -l 3`
 *Perm*: `worldedit.brush.feature`  
 *Desc*: Paints Minecraft generation features
 
+#### /brush structure \<shape> [radius=5] [density=5] \<structure>
+
+*Perm*: `worldedit.brush.feature`  
+*Desc*: Paints Minecraft generation structures
+
+#### /brush set \<shape> [radius=5] \<pattern>
+
+*Perm*: `worldedit.brush.set`  
+*Desc*: Sets all blocks in the area
+
+#### /brush deform \<shape> [radius=5] [expression=y-=0.2] [-r] [-o]
+
+*Perm*: `worldedit.brush.deform`  
+*Desc*: Applies an expression to an area  
+-r uses the game's coordinate origin  
+-o uses the placement position as the origin
+
+#### /brush forest \<shape> [radius=5] [density=20] \<tree-type>
+
+*Perm*: `worldedit.brush.forest`  
+*Desc*: Creates a forest in the area
+
+#### /brush snow \<shape> [radius=5] [-s]
+
+*Perm*: `worldedit.brush.snow`  
+*Desc*: Sets snow in the area  
+-s stacks the snow
+
+#### /brush biome \<shape> [radius=5] \<biome> [-c]
+
+*Perm*: `worldedit.brush.biome`  
+*Desc*: Sets the biome in the area  
+-c sets the full column
+
 ---
 
 ### */Masks*
@@ -1526,7 +1632,7 @@ Masks determine if a block can be placed
 * Use [brackets] for arguments
 * Use , to OR multiple
 * Use & to AND multiple  
-e.g. >[stone,dirt],#light[0][5],$jungle
+e.g. >[stone,dirt],#wall,$jungle
 
 ---
 
@@ -1538,17 +1644,9 @@ e.g. >[stone,dirt],#light[0][5],$jungle
 
 *Desc*: percentage chance
 
-### #id
-
-*Desc*: Restrict to initial id
-
 ### #existing
 
 *Desc*: If there is a non-air block
-
-### #data
-
-*Desc*: Restrict to initial data
 
 ### { \<min> \<max>
 
@@ -1596,51 +1694,23 @@ Explanation: Allows any block where the adjacent block is between 3 and 20 block
 
 *Desc*: Restrict to initial x axis
 
-### #skylight \<min> \<max>
-
-*Desc*: Restrict to specific sky light levels
-
-### #blocklight \<min> \<max>
-
-*Desc*: Restrict to specific block light levels
-
-### #opacity \<min> \<max>
-
-*Desc*: Restrict to specific opacity levels
-
-### #haslight
-
-*Desc*: Restricts to blocks with light (sky or emitted)
-
-### #brightness \<min> \<max>
-
-*Desc*: Restrict to specific block brightness
-
 ### #liquid
 
 *Desc*: If there is a liquid block
 
-### true
+### #true
 
 *Desc*: Always true
 
-### #nolight
-
-*Desc*: Restrict to blocks without light (sky or emitted)
-
-### false
+### #false
 
 *Desc*: Always false
-
-### #iddata
-
-*Desc*: Restrict to initial block id and data
 
 ### > \<mask>
 
 *Desc*: above a specific block
 
-### | \<mask> \<min> \<max>
+### | \<mask> [min=1] [max=8]
 
 *Desc*: sides with a specific number of other blocks
 
@@ -1664,13 +1734,37 @@ Explanation: Allows any block where the adjacent block is between 3 and 20 block
 
 *Desc*: Use simplex noise as the mask
 
-### #light \<min> \<max>
-
-*Desc*: Restrict to specific light levels
-
 ### #solid
 
 *Desc*: If there is a solid block
+
+### #air
+
+*Desc*: If there is an air block
+
+### #hotbar
+
+*Desc*: Restrict to the blocks in your hotbar
+
+### ##\<tag>
+
+*Desc*: Restrict to the blocks of a block tag, e.g. `##wool`
+
+### ^[\<state>=\<value>]
+
+*Desc*: Restrict to blocks with this state, e.g. `^[waterlogged=true]`. Blocks that do not have the state at all also match, use `^=[...]` to exclude them
+
+### #surfaceangle \<min> \<max> [size=1]
+
+*Desc*: Restrict to surfaces with a specific angle
+
+### #extrema \<min> \<max> [-o]
+
+*Desc*: Restrict to terrain extrema, such as peaks and valleys
+
+### #roc \<min> \<max> [-o]
+
+*Desc*: Restrict to a specific rate of change of the terrain slope
 
 Also see: https://worldedit.enginehub.org/en/latest/usage/general/masks/#available-masks
 
@@ -1703,7 +1797,7 @@ e.g. #surfacespread[10][#existing],andesite
 *Desc*: Only place a block once while a pattern is in use  
 Use with a brush when you don't want to apply to the same spot twice
 
-### #color \<r> \<g> \<b>
+### #color \<r> \<g> \<b> \<a>
 
 *Desc*: Use the block closest to a specific color
 
@@ -1747,7 +1841,7 @@ Use with a brush when you don't want to apply to the same spot twice
 
 *Desc*: Average between the existing block and a color
 
-### #fullcopy [schem|folder|url=#copy] [rotate=false] [flip=false]
+### #fullcopy \<#copy|schem|folder|url> [rotate=false] [flip=false]
 
 *Desc*: Places your full clipboard at each block
 
@@ -1795,6 +1889,39 @@ Example: #!x[#!z[#~[#l3d[pattern]]]]
 ### #simplex \<scale=10> \<pattern>
 
 *Desc*: Use simplex noise to randomize blocks
+
+### #perlin \<scale=10> \<pattern>
+
+*Desc*: Use perlin noise to randomize blocks
+
+### #rmf \<scale=10> \<pattern>
+
+*Desc*: Use ridged multi-fractal noise to randomize blocks
+
+### #voronoi \<scale=10> \<pattern>
+
+*Desc*: Use voronoi noise to randomize blocks
+
+### #typeswap \<input> \<output>
+
+*Desc*: Swap a part of the block name and keep the block states, e.g. `#typeswap[spruce][oak]` turns spruce stairs into oak stairs  
+Aliases: `#ts`, `#swaptype`
+
+### #hotbar
+
+*Desc*: Randomly use the blocks in your hotbar
+
+### ##\<tag>
+
+*Desc*: Randomly use the blocks of a block tag, e.g. `##wool`
+
+### *\<block>
+
+*Desc*: Use a random state of the block, e.g. `*oak_log`
+
+### ^\<block>
+
+*Desc*: Change the block type and keep the block states, e.g. `^acacia_stairs`. Use `^[state=value]` to only change a state
 
 Also see: https://worldedit.enginehub.org/en/latest/usage/general/patterns/#available-patterns
 

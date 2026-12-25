@@ -29,11 +29,11 @@ Transform arguments should be inside square brackets e.g.
 ## Setting a transform
 
 ### `//gtransform [transform]`
-Perm: `worldedit.global-transform`  
+Perm: `worldedit.global-transform`, `worldedit.transform.global`  
 Desc: Set the global transform
 
 ### `/transform [transform]`
-Perm: `worldedit.brush.options.transform`  
+Perm: `worldedit.brush.options.transform`, `worldedit.transform.brush`  
 Desc: Set the brush transform
 
 ## Transform List

@@ -188,7 +188,7 @@ Flags such as mob caps, interaction flags, etc, make use of entity categories. P
 | entity-change-block     | Set to `true` to allow entities to change blocks within the plot, if not covered by other flags.                           | False         |
 | explosion               | Set to `true` to allow explosions inside a plot.                                                                           | False         |
 | fishing                 | Set to `true` to allow guests to use a fishing rod in the plot.                                                            | False         |
-| fly                     | Set to `true` to enable flight within the plot.                                                                            | False         |
+| fly                     | Set to `true` to enable flight within the plot, `false` to disable it, or `default` to use the default of the game mode.   | Default       |
 | forcefield              | Set to `true` to enable member forcefield in the plot.                                                                     | False         |
 | grass-grow              | Set to `false` to disable grass to grow within the plot.                                                                   | True          |
 | hanging-break           | Set to `true` to allow guests to break hanging objects in the plot. Applies to the following entity categories: hanging    | False         |

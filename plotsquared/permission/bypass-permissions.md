@@ -42,6 +42,8 @@ Bypass destroy and build needs "plots.admin.interact.other" to function.
 * plots.admin.pvp.unowned
 * plots.admin.pvp.other
 * plots.admin.entry.denied
+* plots.admin.entry.forcefield
+* plots.admin.exit.denied
 * plots.admin.chat.bypass
 
 ### Command bypass
@@ -51,7 +53,7 @@ Bypass destroy and build needs "plots.admin.interact.other" to function.
 * plots.admin.command.schematic.save
 * plots.admin.command.clear
 * plots.admin.command.continue
-* plots.admin.command.add
+* plots.admin.command.claim
 * plots.admin.command.deny
 * plots.admin.command.done
 * plots.admin.command.kick
@@ -60,20 +62,20 @@ Bypass destroy and build needs "plots.admin.interact.other" to function.
 * plots.admin.command.reload
 * plots.admin.command.load
 * plots.admin.command.download
-* plots.admin.command.chat
-* plots.admin.command.save
+* plots.admin.command.chatspy
 * plots.admin.command.setowner
 * plots.admin.command.setup
-* plots.admin.command.swap
+* plots.admin.command.setbiome
+* plots.admin.command.sethome
+* plots.admin.command.setdescription
 * plots.admin.command.trust
-* plots.admin.command.untrust
 * plots.admin.command.unlink
-* plots.admin.command.update
+* plots.admin.command.purge.ratings
 * plots.admin.command.delete
 * plots.admin.command.autoclear
 * plots.admin.command.remove
 * plots.admin.command.blocked-cmds.shared
-* plots.admin.command.blocked-cmds.other
+* plots.admin.command.blocked-cmds.road
 * plots.admin.alias.remove
 * plots.admin.alias.set
 
@@ -82,12 +84,21 @@ Bypass destroy and build needs "plots.admin.interact.other" to function.
 * plots.flag.notify-leave.bypass
 * plots.flag.notify-enter.bypass
 * plots.gamemode.bypass
+* plots.admin.flight
+* plots.admin.interact.blockedcommands
 
 ### Misc bypass
 
 * plots.teleport.delay.bypass
 * plots.admin.build.heightlimit
 * plots.backup.bypass
+* plots.admin.unsafe
+* plots.admin.area.sudo
+* plots.admin.visit.untrusted
+* plots.admin.caps.other
+* plots.admin.music.other
+* plots.admin.backup.other
+* plots.admin.info.force
 * plots.admin.component.other
 * plots.admin.border.bypass
 * plots.admin.econ.bypass

@@ -37,16 +37,16 @@ all your WorldEdit actions globally. This command masks based on the
 destination blocks (i.e. the blocks in the world).
 
 ### `//gsmask [mask]`
-Perm: `worldedit.global-mask`  
+Perm: `worldedit.global-mask`, `worldedit.mask.global`  
 Desc: The global source mask applies to all edits you do and masks based
 on the source blocks (e.g. the blocks in your clipboard)
 
 ### `/mask [mask]`
-Perm: `worldedit.brush.options.mask`  
+Perm: `worldedit.brush.options.mask`, `worldedit.mask.brush`  
 Desc: Set the brush destination mask
 
 ### `/smask [mask]`
-Perm: `worldedit.brush.options.mask`  
+Perm: `worldedit.brush.options.mask`, `worldedit.mask.brush`  
 Desc: Set the brush source mask
 
 ## Mask list
@@ -59,17 +59,9 @@ Desc: Set the brush source mask
 
 **Desc**: percentage chance
 
-### \#id
-
-**Desc**: Restrict to initial id
-
 ### \#existing
 
 **Desc**: If there is a non-air block
-
-### \#data
-
-**Desc**: Restrict to initial data
 
 ### { &lt;min&gt; &lt;max&gt;
 
@@ -124,11 +116,11 @@ Explanation: Allows any block where the adjacent block is between 3 and
 
 **Desc**: If there is a liquid block
 
-### true
+### \#true
 
 **Desc**: Always true
 
-### false
+### \#false
 
 **Desc**: Always false
 
@@ -160,6 +152,35 @@ Explanation: Allows any block where the adjacent block is between 3 and
 
 **Desc**: If there is a solid block
 
-### \#surfaceangle\[min\]\[max\]\[depth\] (material)
+### | &lt;mask&gt; \[min=1\] \[max=8\]
 
-**Desc**: Replace the surface of blocks
+**Desc**: sides with a specific number of other blocks
+
+### \#air
+
+**Desc**: If there is an air block
+
+### \#hotbar
+
+**Desc**: Restrict to the blocks in your hotbar
+
+### \#\#&lt;tag&gt;
+
+**Desc**: Restrict to the blocks of a block tag, e.g. `##wool`
+
+### ^\[&lt;state&gt;=&lt;value&gt;\]
+
+**Desc**: Restrict to blocks with this state, e.g. `^[waterlogged=true]`.
+Blocks that do not have the state at all also match, use `^=[...]` to exclude them
+
+### \#surfaceangle &lt;min&gt; &lt;max&gt; \[size=1\]
+
+**Desc**: Restrict to surfaces with a specific angle
+
+### \#extrema &lt;min&gt; &lt;max&gt; \[-o\]
+
+**Desc**: Restrict to terrain extrema, such as peaks and valleys
+
+### \#roc &lt;min&gt; &lt;max&gt; \[-o\]
+
+**Desc**: Restrict to a specific rate of change of the terrain slope

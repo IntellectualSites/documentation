@@ -48,7 +48,7 @@ Pattern arguments should be inside square brackets e.g.
 **Desc**: Only place a block once while a pattern is in use  
 Use with a brush when you don’t want to apply to the same spot twice
 
-### \#color &lt;color&gt;
+### \#color &lt;r&gt; &lt;g&gt; &lt;b&gt; &lt;a&gt;
 
 **Desc**: Use the block closest to a specific color
 
@@ -73,7 +73,7 @@ Use with a brush when you don’t want to apply to the same spot twice
 
 **Desc**: Offset the pattern to where you click
 
-### \#saturate &lt;r&gt; &lt;g&gt; &lt;b&gt;
+### \#saturate &lt;r&gt; &lt;g&gt; &lt;b&gt; &lt;a&gt;
 
 **Desc**: Saturate the existing block with a color
 
@@ -89,11 +89,11 @@ Use with a brush when you don’t want to apply to the same spot twice
 
 **Desc**: Desaturated color of the existing block
 
-### \#averagecolor &lt;r&gt; &lt;g&gt; &lt;b&gt;
+### \#averagecolor &lt;r&gt; &lt;g&gt; &lt;b&gt; &lt;a&gt;
 
 **Desc**: Average between the existing block and a color
 
-### \#fullcopy \[schem|folder|url=#copy\] \[rotate=false\] \[flip=false\]
+### \#fullcopy &lt;#copy|schem|folder|url&gt; \[rotate=false\] \[flip=false\]
 
 **Desc**: Places your full clipboard at each block
 
@@ -101,11 +101,7 @@ Use with a brush when you don’t want to apply to the same spot twice
 
 **Desc**: Only place a block once in a column while a pattern is in use
 
-### \#angledata
-
-**Desc**: Block data based on the existing terrain angle
-
-### \#lighten \[randomize=true\] \[max-complexity=100\]
+### \#lighten
 
 **Desc**: Lighten the existing block
 
@@ -160,3 +156,24 @@ blocks in your clipboard
 ### \#voronoi &lt;scale=10&gt; &lt;pattern&gt;
 
 **Desc**: Use voronoi noise to randomize blocks
+
+### \#typeswap &lt;input&gt; &lt;output&gt;
+
+**Desc**: Swap a part of the block name and keep the block states, e.g. `#typeswap[spruce][oak]` turns spruce stairs into oak stairs  
+Aliases: `#ts`, `#swaptype`
+
+### \#hotbar
+
+**Desc**: Randomly use the blocks in your hotbar
+
+### \#\#&lt;tag&gt;
+
+**Desc**: Randomly use the blocks of a block tag, e.g. `##wool`
+
+### \*&lt;block&gt;
+
+**Desc**: Use a random state of the block, e.g. `*oak_log`
+
+### ^&lt;block&gt;
+
+**Desc**: Change the block type and keep the block states, e.g. `^acacia_stairs`. Use `^[state=value]` to only change a state
