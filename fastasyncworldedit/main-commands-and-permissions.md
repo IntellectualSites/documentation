@@ -1300,6 +1300,18 @@ Note: Decrease brush radius, and enabled visualization to assist with placement 
 Note: Use a negative yscale to reduce height  
 Snow Pic: https://i.imgur.com/Hrzn0I4.png
 
+#### /brush image \<url> [size=5] [yscale=1] [-a] [-f]
+
+*Perm*: `worldedit.brush.image`   
+*Desc*: Paints an image onto the surface you are aiming at, using the blocks that match its colors best. The image is projected from the direction you are looking in.  
+- `url` is a direct link to the image, e.g. `https://i.imgur.com/Hrzn0I4.png`  
+- `size` is the length of the longer side of the image in blocks  
+- `yscale` scales the opacity of the image, e.g. `0.5` blends it half with the existing blocks. Any value other than `1` also enables `-a`  
+- The `-a` flag uses the transparency of the image. Fully transparent parts are not painted, partially transparent parts are blended with the existing blocks  
+- The `-f` flag fades the image out towards its edges, to blend it with the existing terrain. It also enables `-a`  
+Example: `/brush image https://i.imgur.com/Hrzn0I4.png 30 -f`  
+Note: By default, only images from `i.imgur.com` are allowed. Other hosts can be added to `allowed-image-hosts` in the `web` section of FAWE's `config.yml`.
+
 #### /brush flatten [radius=5] [file|#clipboard|imgur=null] [rotation=0] [yscale=1.00] [-h]
 
 *Perm*: `worldedit.brush.height`   
