@@ -10,7 +10,7 @@ Setting a flag is easy, just use `/plot flag set <flag> <value>`. For a boolean 
 
 To bring up a list of flags use `/plot flag list`. These values are clickable, and clicking a flag name will show you information about that particular flag. You can also use `/plot flag info <flag>` directly, if you already know the flag name.
 
-![Flag system](./images/plot-flags.png)
+![List of plot flags by category, and the details of the animal-cap flag](./images/plot-flags.png)
 
 ## Default Plot and Road Flags
 

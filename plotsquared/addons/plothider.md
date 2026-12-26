@@ -4,7 +4,7 @@
 
 PlotHider is an official PlotSquared addon that hides plots from other players. A hidden plot looks like an empty hole, and players who can't see it can't enter it.
 
-![A hidden plot, seen by another player](../images/plothider.png)
+![A hidden plot, seen by another player as an empty hole](../images/plothider.png)
 
 * [Download on Modrinth](https://modrinth.com/plugin/plothider)
 * [Project on GitHub](https://github.com/IntellectualSites/plothider)

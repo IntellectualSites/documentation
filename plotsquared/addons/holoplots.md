@@ -4,7 +4,7 @@
 
 HoloPlots is an official PlotSquared addon that shows a hologram at the sign location of every claimed plot. If configured, the head of the plot owner floats above it.
 
-![A plot hologram with the owner's head above it](../images/holoplots.png)
+![A hologram above a plot sign, showing the plot ID and owner, with the owner's head above it](../images/holoplots.png)
 
 * [Download on Modrinth](https://modrinth.com/plugin/holoplots)
 * [Project on GitHub](https://github.com/IntellectualSites/HoloPlots)

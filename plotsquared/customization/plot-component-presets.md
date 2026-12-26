@@ -61,4 +61,4 @@ The command for opening the GUI is `/plot components` and has the permission nod
 
 Using this command will bring up the GUI menu, but only if the player is in a plot that they own.
 
-![image](../images/plot-components.png)
+![The plot components menu with a preset for the plot floor](../images/plot-components.png)

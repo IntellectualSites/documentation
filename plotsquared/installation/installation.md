@@ -46,7 +46,7 @@ If you don't need a vanilla world you can set up the default world as a plotworl
 
 1. (Stop your server and) delete the vanilla worlds `world`, `world_nether` and `world_the_end` like selected below:
 
-![image](../images/default-world-folders.png)
+![Server folder with world, world_nether and world_the_end selected](../images/default-world-folders.png)
 
 2. Then, open the file called `server.properties`; this is located in your server's root folder.
 
