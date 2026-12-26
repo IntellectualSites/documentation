@@ -1,13 +1,9 @@
 # Transforms
 
-{% hint style="info" %}
-This page is currently being revised.
-{% endhint %}
-
 ## Introduction
 
 A transformation can be applied to a brush or globally to modify where
-and how blocks are changed.
+and how blocks are changed. Transforms are only available in FAWE.
 
 ## Syntax
 
@@ -17,8 +13,8 @@ Use a comma (`,`) to randomly use a transform from a list e.g.
 `#offset[0][1][0],#pattern[stone]` (offset the block one up, OR change
 it to stone)
 
-Use an ampersand (`&`) to use multiple transforms for each block e.g.
-`#offset[0][1][0]&#pattern[stone]` (offset the block one up AND change
+To use multiple transforms for each block, put one inside the other, e.g.
+`#offset[0][1][0][#pattern[stone]]` (offset the block one up AND change
 it to stone)
 
 ### Arguments
@@ -38,30 +34,41 @@ Desc: Set the brush transform
 
 ## Transform List
 
-### \#offset &lt;dx&gt; &lt;dy&gt; &lt;dz&gt; \[transform\]
+The last `[transform]` is optional, and is applied in addition.
 
-**Desc**: Offset transform
+### `#offset[x][y][z][transform]`
 
-### \#rotate &lt;rotateX&gt; &lt;rotateY&gt; &lt;rotateZ&gt; \[transform\]
+Offsets all changes  
+Example: `#offset[0][1][0]`
 
-**Desc**: All changes will be rotated around the initial position
+### `#spread[x][y][z][transform]`
 
-### \#scale &lt;dx&gt; &lt;dy&gt; &lt;dz&gt; \[transform\]
+Offsets each change randomly, up to the given distance in each direction  
+Example: `#spread[2][0][2]`  
+Aliases: `#randomoffset`
 
-**Desc**: All changes will be scaled
+### `#rotate[x][y][z][transform]`
 
-### \#pattern &lt;pattern&gt; \[transform\]
+Rotates all changes around the initial position, in degrees. A single number rotates around the y axis.  
+Example: `#rotate[90]`
 
-**Desc**: Always use a specific pattern
+### `#scale[x][y][z][transform]`
 
-### \#linear3d &lt;transform&gt;
+Scales all changes. A single number is used for all axes.  
+Example: `#scale[2]`
 
-**Desc**: Use the x,y,z coordinate to pick a transform from the list
+### `#pattern[pattern][transform]`
 
-### \#linear &lt;transform&gt;
+Always places a specific pattern  
+Example: `#pattern[stone]`
 
-**Desc**: Sequentially pick from a list of transforms
+### `#linear[transforms]`
 
-### \#spread &lt;dx&gt; &lt;dy&gt; &lt;dz&gt; \[transform\]
+Uses the transforms one after the other  
+Example: `#linear[#offset[0][1][0],#offset[0][3][0]]`  
+Aliases: `#l`
 
-**Desc**: Random offset transform
+### `#linear3d[transforms]`
+
+Picks a transform based on the x, y and z coordinate  
+Aliases: `#l3d`

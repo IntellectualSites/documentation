@@ -1,7 +1,7 @@
 # Permissions
 
 {% hint style="tip" %}
-For command related permissions, see [here](../main-commands-and-permissions.md).
+The permissions of the commands are listed in the [WorldEdit documentation](https://worldedit.enginehub.org/en/latest/permissions/). For the commands that FAWE adds, see [Commands and Permissions](../main-commands-and-permissions.md).
 {% endhint %}
 
 ## Admin permissions
@@ -15,6 +15,7 @@ For command related permissions, see [here](../main-commands-and-permissions.md)
 - `worldedit.setnbt` (keep the NBT data of placed blocks in survival simulation. Without it, the NBT data is removed)
 - `worldedit.limit.unrestricted` and `worldedit.timeout.unrestricted` (go beyond the maximum of `//limit` and `//timeout`)
 - `worldedit.override.bedrock` (break bedrock with the super pickaxe)
+- `worldedit.error.detailed` (show the stack trace of an error when hovering over its message)
 - `worldedit.inventory.unrestricted` (bypass inventory restrictions if those are enabled)
 
 ## User permissions
@@ -35,6 +36,8 @@ Restriction-Permissions if the Plugin [WorldGuard](https://dev.bukkit.org/projec
 
 - `fawe.worldguard` - Allow WorldGuard region owners (`/rg addowner ...`) to use WorldEdit.
 - `fawe.worldguard.member` - Allow WorldGuard region members (`/rg addmember ...`) to use WorldEdit.
+- `fawe.worldguardflag` - Also check the `build`, `block-place` and `block-break` flags at the player's position. The player cannot use WorldEdit if they deny building.
+- `worldguard.region.bypass` or `worldguard.region.bypass.<world>` - Allow WorldEdit in all WorldGuard regions.
 
 ### PlotSquared
 
@@ -59,10 +62,13 @@ Restriction-Permissions if the Plugin [GriefPrevention](https://www.spigotmc.org
 Restriction-Permissions if the Plugin [Towny Advanced](https://www.spigotmc.org/resources/72694) is used.
 
 - `fawe.towny`
-- `fawe.towny.member`
-- `fawe.towny.*`
+- `fawe.towny.<rank>` - Allow residents with this town rank to use WorldEdit in their town.
+- `fawe.towny.*` - Allow all residents to use WorldEdit in their town.
 
 ## Extended WorldEdit permissions
 
+See also the [changed permissions](../main-commands-and-permissions.md#permissions) of the commands.
+
+- `worldedit.history.undo.other` and `worldedit.history.redo.other` (use `/undo` and `/redo` on the edits of other players)
 - `worldedit.schematic.load.other` (allow loading of schematics in the main schematics folder via `../` when per-player-schematics are enabled)
 - `worldedit.schematic.save.other` (allow saving of schematics in the main schematics folder via `../` when per-player-schematics are enabled)

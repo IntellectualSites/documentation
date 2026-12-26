@@ -1,180 +1,169 @@
 # Patterns
 
-{% hint style="info" %}
-This page is currently being revised.
-{% endhint %}
+A pattern decides which blocks are placed, e.g. in `//set <pattern>` or `/material <pattern>`. The basics and the common patterns are documented by WorldEdit: [WorldEdit patterns](https://worldedit.enginehub.org/en/latest/usage/general/patterns/).
 
-## Introduction
-
-Patterns are used in various commands when changing blocks. e.g.
-`//set <pattern>` and `//material <pattern>`
+This page only covers what FAWE adds.
 
 ## Syntax
 
-### Blocks
+### Arguments
 
-Use the name or id of a block (e.g. `stone`).
+Arguments are put in square brackets, e.g. `#simplex[10][stone,dirt]`. An argument can be another pattern.
 
 ### Inventory
 
-You can use `hand`, or e.g. `slot5` to use blocks from your inventory.
+In addition to `hand` and `offhand`, you can use a slot of your inventory, e.g. `slot5`.
 
-### Multiple patterns
+## General patterns
 
-Use a comma (`,`) to randomly use a block from multiple patterns. For
-specific ratios you can use `%` e.g. `80%stone,20%planks`
+### `#existing`
 
-### Arguments
+The block that is already there
 
-Pattern arguments should be inside square brackets e.g.
-`#simplex[10][stone,wood]`
+### `#hotbar`
 
-## Pattern list
+Random blocks from your hotbar
 
-### \#offset &lt;dx&gt; &lt;dy&gt; &lt;dz&gt; &lt;pattern&gt;
+### `#biome[biome]`
 
-**Desc**: Offset a pattern
+Sets the biome instead of a block  
+Example: `#biome[forest]`  
+Aliases: `$forest`
 
-### \#mask &lt;mask&gt; &lt;pattern-true&gt; &lt;pattern-false&gt;
+### `#mask[mask][pattern][pattern]`
 
-**Desc**: Apply a pattern depending on a mask
+Uses the first pattern where the mask matches, and the second one everywhere else  
+Example: `#mask[oak_planks][dirt][stone]`
 
-### \#spread &lt;dx&gt; &lt;dy&gt; &lt;dz&gt; &lt;pattern&gt;
+### `#typeswap[input][output]`
 
-**Desc**: Randomly spread blocks
+Replaces a part of the block name and keeps the block states. The example turns spruce stairs into oak stairs.  
+With the permission `fawe.pattern.typeswap.regex`, the input can be a regular expression.  
+Example: `#typeswap[spruce][oak]`  
+Aliases: `#ts`, `#swaptype`
 
-### \#buffer &lt;pattern&gt;
+### `#fullcopy[source][rotate=false][flip=false]`
 
-**Desc**: Only place a block once while a pattern is in use  
-Use with a brush when you don’t want to apply to the same spot twice
+Places a whole clipboard at each block. The source is `#copy` for your clipboard, a schematic, a folder or a link. With `rotate` and `flip`, each copy is rotated or flipped randomly.  
+Example: `#fullcopy[#copy][true][false]`
 
-### \#color &lt;r&gt; &lt;g&gt; &lt;b&gt; &lt;a&gt;
+### `#buffer[pattern]`
 
-**Desc**: Use the block closest to a specific color
+Changes each block only once while the pattern is in use. Use it with a brush if you don't want to apply it to the same spot twice.  
+Example: `#buffer[stone,dirt]`
 
-### \#clipboard
+### `#buffer2d[pattern]`
 
-**Desc**: Use the blocks in your clipboard as the pattern
+Like `#buffer`, but only changes one block in each column
 
-### \#existing
+## Offset patterns
 
-**Desc**: Use the block that is already there
+`#offset`, `#spread` and `#solidspread` also take a single number for all three directions, e.g. `#spread[#existing][2]`.
 
-### \#biome &lt;biome&gt;
+### `#offset[pattern][x][y][z]`
 
-**Desc**: Set the biome
+Takes the block of the pattern at an offset  
+Example: `#offset[#existing][0][5][0]`
 
-### = &lt;expression&gt;
+### `#spread[pattern][x][y][z]`
 
-**Desc**: Expression pattern:
-<https://worldedit.enginehub.org/en/latest/usage/other/expressions/>
+Takes the block of the pattern at a random offset, up to the given distance in each direction  
+Example: `#spread[#existing][2][0][2]`  
+Aliases: `#randomoffset`
 
-### \#relative &lt;pattern&gt;
+### `#solidspread[pattern][x][y][z]`
 
-**Desc**: Offset the pattern to where you click
+Like `#spread`, but only if there is a solid block at the offset  
+Example: `#solidspread[#existing][2][0][2]`
 
-### \#saturate &lt;r&gt; &lt;g&gt; &lt;b&gt; &lt;a&gt;
+### `#surfacespread[pattern][distance]`
 
-**Desc**: Saturate the existing block with a color
+Like `#spread`, but only moves along the surface. The distance is the number of random steps.  
+Example: `#surfacespread[#existing][5]`
 
-### \#darken
+### `#relative[pattern]`
 
-**Desc**: Darken the existing block
+Aligns the pattern to the first block of the edit, e.g. where you click with a brush  
+Example: `#relative[#clipboard]`  
+Aliases: `#~`, `#rel`, `#r`
 
-### \#anglecolor &lt;distance&gt;
+### `#!x[pattern], #!y[pattern], #!z[pattern]`
 
-**Desc**: A darker block based on the existing terrain angle
+Ignores the x, y or z coordinate, so the pattern does not change along this axis  
+Example: `#!y[#linear3d[stone,dirt]]`  
+Aliases: `#nx`, `#nox`. Replace the `x` with `y` or `z` for the other axes
 
-### \#desaturate &lt;percent&gt;
+## Distributing patterns
 
-**Desc**: Desaturated color of the existing block
+These take a list of patterns, separated by commas.
 
-### \#averagecolor &lt;r&gt; &lt;g&gt; &lt;b&gt; &lt;a&gt;
+### `#linear[patterns]`
 
-**Desc**: Average between the existing block and a color
+Uses the patterns one after the other  
+Example: `#linear[stone,dirt]`  
+Aliases: `#l`
 
-### \#fullcopy &lt;#copy|schem|folder|url&gt; \[rotate=false\] \[flip=false\]
+### `#linear2d[patterns][xscale=1][zscale=1]`
 
-**Desc**: Places your full clipboard at each block
+Picks a pattern based on the x and z coordinate  
+Example: `#linear2d[stone,dirt]`  
+Aliases: `#l2d`
 
-### \#buffer2d &lt;pattern&gt;
+### `#linear3d[patterns][xscale=1][yscale=1][zscale=1]`
 
-**Desc**: Only place a block once in a column while a pattern is in use
+Picks a pattern based on the x, y and z coordinate  
+Example: `#linear3d[stone,dirt]`  
+Aliases: `#l3d`
 
-### \#lighten
+### `#simplex[scale][patterns]`
 
-**Desc**: Lighten the existing block
+Distributes the patterns with simplex noise. A larger scale makes larger spots.  
+Example: `#simplex[10][stone,dirt]`
 
-### \#!x &lt;pattern&gt;
+### `#perlin[scale][patterns]`
 
-**Desc**: The pattern will not be provided the x axis info.  
-Example: #!x\[#!z\[#~\[#l3d\[pattern\]\]\]\]
+Like `#simplex`, with perlin noise
 
-### \#surfacespread &lt;distance&gt; &lt;pattern&gt;
+### `#rmf[scale][patterns]`
 
-**Desc**: Applies to only blocks on a surface. Selects a block from
-provided pattern with a given randomized offset \[0, `<distance>`). e.g. Use
-`#existing` to randomly offset blocks in the world, or `#copy` to offset
-blocks in your clipboard
+Like `#simplex`, with ridged multi-fractal noise
 
-### \#solidspread &lt;dx&gt; &lt;dy&gt; &lt;dz&gt; &lt;pattern&gt;
+### `#voronoi[scale][patterns]`
 
-**Desc**: Randomly spread solid blocks
+Like `#simplex`, with voronoi noise
 
-### \#linear2d &lt;pattern&gt; \[xscale=1\] \[zscale=1\]
+## Color patterns
 
-**Desc**: Use the x,z coordinate to pick a block from the list
+The blocks are picked by the average color of their texture. Colors are given as red, green, blue and alpha, from 0 to 255. Use 255 for alpha, otherwise there may be no matching block.
 
-### \#!y &lt;pattern&gt;
+Use `//gtexture` to restrict which blocks are used.
 
-**Desc**: The pattern will not be provided the y axis info
+### `#color[r][g][b][a]`
 
-### \#linear3d &lt;pattern&gt; \[xscale=1\] \[yscale=1\] \[zscale=1\]
+The block that is closest to a color  
+Example: `#color[156][100][0][255]`  
+Aliases: `#colour`
 
-**Desc**: Use the x,y,z coordinate to pick a block from the list
+### `#averagecolor[r][g][b][a]`
 
-### \#linear &lt;pattern&gt;
+The average of the existing block and a color  
+Aliases: `#averagecolour`
 
-**Desc**: Sequentially set blocks from a list of patterns
+### `#saturate[r][g][b][a]`
 
-### \#!z &lt;pattern&gt;
+Saturates the existing block with a color
 
-**Desc**: The pattern will not be provided the z axis info
+### `#desaturate[percent]`
 
-### \#simplex &lt;scale=10&gt; &lt;pattern&gt;
+Desaturates the existing block  
+Example: `#desaturate[90]`
 
-**Desc**: Use simplex noise to randomize blocks
+### `#lighten, #darken`
 
-### \#perlin &lt;scale=10&gt; &lt;pattern&gt;
+A lighter or darker version of the existing block
 
-**Desc**: Use perlin noise to randomize blocks
+### `#anglecolor[distance]`
 
-### \#rmf &lt;scale=10&gt; &lt;pattern&gt;
-
-**Desc**: Use ridged multi-fractal noise to randomize blocks
-
-### \#voronoi &lt;scale=10&gt; &lt;pattern&gt;
-
-**Desc**: Use voronoi noise to randomize blocks
-
-### \#typeswap &lt;input&gt; &lt;output&gt;
-
-**Desc**: Swap a part of the block name and keep the block states, e.g. `#typeswap[spruce][oak]` turns spruce stairs into oak stairs  
-Aliases: `#ts`, `#swaptype`  
-Regular expressions can be used as input with the permission `fawe.pattern.typeswap.regex`
-
-### \#hotbar
-
-**Desc**: Randomly use the blocks in your hotbar
-
-### \#\#&lt;tag&gt;
-
-**Desc**: Randomly use the blocks of a block tag, e.g. `##wool`
-
-### \*&lt;block&gt;
-
-**Desc**: Use a random state of the block, e.g. `*oak_log`
-
-### ^&lt;block&gt;
-
-**Desc**: Change the block type and keep the block states, e.g. `^acacia_stairs`. Use `^[state=value]` to only change a state
+A darker block based on the angle of the existing terrain  
+Example: `#anglecolor[10]`  
+Aliases: `#anglecolour`

@@ -105,7 +105,7 @@ For the settings that start with `max-` or `schem-`, `-1` means unlimited.
 
 | Setting                       | Default | Description                                                                                                                                          |
 |-------------------------------|---------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `confirm-large`               | `true`  | Large edits of more than 16384 chunks must be confirmed.                                                                                             |
+| `confirm-large`               | `true`  | Large edits of more than 2048 chunks must be confirmed.                                                                                              |
 | `inventory-mode`              | `0`     | Whether blocks are taken from the inventory. `0` never uses the inventory, `1` uses it for removing and placing blocks, `2` only for placing blocks. |
 | `fast-placement`              | `true`  | Places chunks instead of individual blocks. Disabling this reduces the performance.                                                                  |
 | `speed-reduction`             | `0`     | Delays the placement of each block by this number of nanoseconds, e.g. for cinematic recordings.                                                     |
