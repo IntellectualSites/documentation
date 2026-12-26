@@ -93,7 +93,7 @@ Reproduce the problem on a test server and create the paste there. This keeps th
 #### //heightmapinterface [min] [max]
 
 *Perm*: `fawe.admin`  
-*Desc*: Generate the [heightmap interface](https://github.com/IntellectualSites/HeightMap)
+*Desc*: Generate the image list and previews for a [heightmap browser](https://github.com/IntellectualSites/HeightMap#a-browser-for-your-own-heightmaps) with the heightmaps on your own server. The page itself has to be added by hand.
 
 ## Selection Commands
 
@@ -398,7 +398,8 @@ use the -g flag to save globally
 These brushes are only available in FAWE. The others are part of the [WorldEdit brush commands](https://worldedit.enginehub.org/en/latest/commands/#brush-commands).
 
 {% hint style="info" %}
-Where a brush takes a height map, use a file from the `heightmap` directory, `#clipboard`, or the link to an image on an [allowed image host](configuration/configuration.md#web-settings).
+Where a brush takes a height map, use a file from the `heightmap` directory, `#clipboard`, or the link to an image on an [allowed image host](configuration/configuration.md#web-settings).  
+Download ready-made heightmaps from [FAWE HeightMaps](https://intellectualsites.github.io/HeightMap/), where you can also preview them and copy the brush command.
 {% endhint %}
 
 #### /brush blendball [radius=5] [minFreqDiff=1] [-a] [-m \<mask>]
@@ -430,7 +431,8 @@ Note: Decrease the brush radius to assist with placement mid-air
 *Desc*: This brush flattens terrain and creates cliffs.  
 - The `-r` flag enables random off-axis rotation  
 - The `-l` flag will work on snow layers  
-- The `-s` flag disables smoothing
+- The `-s` flag disables smoothing  
+Note: With a heightmap, this does the same as `/brush flatten`
 
 #### /brush command \<radius> \<cmd1;cmd2...> [-h]
 
