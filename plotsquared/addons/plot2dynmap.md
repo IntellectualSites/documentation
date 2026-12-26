@@ -4,7 +4,7 @@
 
 Plot2Dynmap is an official PlotSquared addon that adds a marker around every claimed plot on your Dynmap web map. Clicking a marker shows the plot ID, alias, owner, trusted players, members, flags and more.
 
-![Claimed plots outlined on the Dynmap web map](https://i.imgur.com/RbOwCuY.png)
+![Claimed plots outlined on the Dynmap web map](../images/plot2dynmap.png)
 
 * [Download on Modrinth](https://modrinth.com/plugin/plot2dynmap)
 * [Project on GitHub](https://github.com/IntellectualSites/Plot2Dynmap)

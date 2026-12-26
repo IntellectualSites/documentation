@@ -26,7 +26,7 @@ Currently, you need a symmetrical border construction for the schematic. Otherwi
 
 Here is a preview of the parts of a road schematic you have to create. The pink parts are just a recommendation, but the past has shown us that it's good to add them before creating the road schematic:
 
-![Road schematic](https://i.imgur.com/ISPEJPC.png)
+![Road schematic](../images/road-schematic.png)
 
 ### 2. Save the Schematic
 
