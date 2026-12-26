@@ -29,6 +29,7 @@
 ## API
 
 * [API documentation](./api/api-documentation.md)
+* [API examples](./api/api-examples.md)
 * [Event API](./api/event-api.md)
 * [Flag API](./api/flag-api.md)
 
