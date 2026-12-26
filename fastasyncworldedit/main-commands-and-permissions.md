@@ -5,11 +5,32 @@ FAWE includes the commands of WorldEdit, and most of them work the same way. The
 * [List of all WorldEdit commands](https://worldedit.enginehub.org/en/latest/commands/) with their permissions
 * [WorldEdit usage guide](https://worldedit.enginehub.org/en/latest/usage/) with explanations and examples
 
-This page only covers what FAWE adds or changes.
+This page lists [the commands from WorldEdit](#commands-from-worldedit) and explains what FAWE adds or changes.
 
 {% hint style="info" %}
 `<...>` is a required argument, `[...]` is an optional one. `/fawe` and `/fastasyncworldedit` can be used in place of `/worldedit` and `/we`.
 {% endhint %}
+
+## Commands From WorldEdit
+
+These commands are part of WorldEdit and also available in FAWE. Aliases are in parentheses. Follow the link of a category for their description, options and permissions. Commands marked with \* are [changed in FAWE](#changed-worldedit-commands).
+
+| Category | Commands |
+|----------|----------|
+| [General](https://worldedit.enginehub.org/en/latest/commands/#general-commands) | `/worldedit` (`/we`), `/worldedit help`, `/worldedit version` (`/worldedit ver`), `/worldedit trace`\*, `/worldedit reload`\*, `/worldedit cui`\*, `/worldedit tz`\*, `/undo`\* (`//undo`), `/redo`\* (`//redo`), `/clearhistory` (`//clearhistory`), `//limit`, `//timeout`, `//fast`\*, `//perf`, `//reorder`, `//drawsel`, `//world`, `//watchdog`, `/gmask` (`//gmask`), `/toggleplace`\* (`//toggleplace`), `/searchitem` (`//searchitem`, `//l`, `//search`), `//registry` |
+| [Navigation](https://worldedit.enginehub.org/en/latest/commands/#navigation-commands) | `/unstuck` (`/!`), `/ascend` (`/asc`), `/descend` (`/desc`), `/ceil`, `/thru`, `/jumpto`\* (`/j`), `/up` |
+| [Selection](https://worldedit.enginehub.org/en/latest/commands/#selection-commands) | `//pos1`\*, `//pos2`\*, `//hpos1`, `//hpos2`, `//chunk`, `//wand`, `/toggleeditwand`, `//contract`, `//shift`, `//outset`, `//inset`, `//trim`, `//size`\*, `//count`, `//distr`\*, `//sel`\* (`/;`, `//desel`, `//deselect`), `//expand`, `//expand vert` |
+| [Region](https://worldedit.enginehub.org/en/latest/commands/#region-commands) | `//set`, `//line`\*, `//curve`, `//replace` (`//re`, `//rep`), `//overlay`, `//center` (`//middle`), `//naturalize`, `//walls`, `//faces` (`//outline`), `//smooth`\*, `//snowsmooth`, `//move`\*, `//stack`, `//regen`\*, `//deform`\*, `//hollow`\*, `//forest`, `//flora` |
+| [Generation](https://worldedit.enginehub.org/en/latest/commands/#generation-commands) | `//hcyl`\*, `//cyl`\*, `//cone`\*, `//hsphere`, `//sphere`\*, `/forestgen`, `/pumpkins`\*, `//feature`, `//structure`, `//hpyramid`, `//pyramid`\*, `//generate`\* (`//gen`, `//g`), `//generatebiome` (`//genbiome`, `//gb`) |
+| [Schematic and Clipboard](https://worldedit.enginehub.org/en/latest/commands/#schematic-and-clipboard-commands) | `/schematic` (`/schem`, `//schematic`, `//schem`), `/schematic list`\* (`/schematic all`, `/schematic ls`), `/schematic formats` (`/schematic listformats`, `/schematic f`), `/schematic load`\*, `/schematic delete`\* (`/schematic d`), `/schematic save`\*, `/schematic share`\*, `//copy`\*, `//cut`\*, `//paste`\*, `//rotate`\*, `//flip`\* (`//mirror`), `/clearclipboard`\* |
+| [Tool](https://worldedit.enginehub.org/en/latest/commands/#tool-commands) | `/tool`, `/tool cycler`, `/tool repl`, `/tool farwand`, `/tool floodfill` (`/tool flood`), `/tool deltree`, `/tool stacker`, `/tool selwand`, `/tool tree`, `/tool none`\* (`/tool unbind`), `/tool info`, `/tool lrbuild`, `/tool navwand`, `/none`\*, `/selwand` (`//selwand`), `/navwand` (`//navwand`), `/info`, `/tree`, `/repl`, `/cycler`, `/floodfill` (`/flood`), `/deltree`, `/farwand`, `/lrbuild` (`//lrbuild`), `//` (`/,`), `/mask`\*, `/material`\* (`//material`), `/range`, `/size`, `/tracemask` |
+| [Super Pickaxe](https://worldedit.enginehub.org/en/latest/commands/#super-pickaxe-commands) | `/superpickaxe` (`/pickaxe`, `/sp`), `/superpickaxe single`, `/superpickaxe area`, `/superpickaxe recursive` (`/superpickaxe recur`) |
+| [Brush](https://worldedit.enginehub.org/en/latest/commands/#brush-commands) | `/brush` (`/br`, `//brush`, `//br`), `/brush forest`, `/brush splatter`\*, `/brush butcher` (`/brush kill`), `/brush paint`, `/brush none`\* (`/brush unbind`), `/brush clipboard`\*, `/brush snowsmooth`\*, `/brush gravity`\* (`/brush grav`), `/brush extinguish` (`/brush ex`), `/brush feature`, `/brush sphere`\* (`/brush s`), `/brush raise`, `/brush smooth`, `/brush cylinder`\* (`/brush cyl`, `/brush c`), `/brush set`, `/brush apply`, `/brush deform`, `/brush lower`, `/brush erode`\*, `/brush dilate`, `/brush snow`, `/brush biome`, `/brush morph` |
+| [Biome](https://worldedit.enginehub.org/en/latest/commands/#biome-commands) | `/biomelist` (`/biomels`), `/biomeinfo`, `//setbiome` |
+| [Chunk](https://worldedit.enginehub.org/en/latest/commands/#chunk-commands) | `/chunkinfo`, `/listchunks`, `/delchunks` |
+| [Snapshot](https://worldedit.enginehub.org/en/latest/commands/#snapshot-commands) | `/restore`\* (`//restore`), `/snapshot` (`/snap`), `/snapshot before`, `/snapshot use`, `/snapshot sel`, `/snapshot after`, `/snapshot list` |
+| [Scripting](https://worldedit.enginehub.org/en/latest/commands/#scripting-commands) | `/cs`, `/.s` |
+| [Utility](https://worldedit.enginehub.org/en/latest/commands/#utility-commands) | `//fill`\*, `//fillr`\*, `//drain`\*, `/fixlava` (`//fixlava`), `/fixwater` (`//fixwater`), `/removeabove`\* (`//removeabove`), `/removebelow`\* (`//removebelow`), `/removenear` (`//removenear`), `/replacenear` (`//replacenear`), `/snow` (`//snow`), `/thaw` (`//thaw`), `/green` (`//green`), `/extinguish` (`//ex`, `//ext`, `//extinguish`, `/ex`, `/ext`), `/butcher`\*, `/remove` (`/rem`, `/rement`), `//calculate` (`//calc`, `//eval`, `//evaluate`, `//solve`), `//help` |
 
 ## General Commands
 
@@ -571,7 +592,7 @@ These commands exist in WorldEdit too, but FAWE changes their permission, option
 |---------|--------------------|-------------------------|
 | `//sel` | `worldedit.analysis.sel` | None |
 | `/toggleplace` | `worldedit.toggleplace` | None |
-| `/tool none` | `worldedit.tool.none` | None |
+| `/tool none`, `/brush none`, `/none` | `worldedit.tool.none` | None |
 | `/worldedit cui` | `worldedit.cui` | None |
 | `/worldedit trace` | `worldedit.trace` | None |
 | `/worldedit tz` | `worldedit.timezone` | None |
@@ -616,7 +637,7 @@ Options in this table are added by FAWE, or have a different default or meaning 
 | `/schematic delete <filename>` | `*` deletes the files of all schematics you have loaded |
 | `/mask`, `/material` | `-h` changes the brush in your offhand |
 
-`/schematic list` also has more options, see [above](#clipboard-and-schematic-commands).
+`/schematic list` and `//hollow` also have more options, see [Clipboard and Schematic Commands](#clipboard-and-schematic-commands) and [Region Commands](#region-commands).
 
 #### Brushes
 
@@ -635,7 +656,7 @@ Options in this table are added by FAWE, or have a different default or meaning 
 
 * **Confirmation**: Commands that edit a selection, such as `//set`, `//copy` or `//stack`, must be confirmed with [`//confirm`](#confirm) if the selection covers more than 524,288 columns of blocks (2,048 chunks). The same applies if you undo or redo more than 50 edits at once. You have 15 seconds to do so. This can be disabled with `confirm-large` in the [configuration](configuration/configuration.md).
 * **Limits**: The maximum radius of commands, brushes, `/butcher` and the super pickaxe comes from the [limits](configuration/configuration.md) of the player instead of the `worldedit-config.yml`. `//copy`, `//cut` and `//smooth` are also refused if the selection has at least `max-checks` blocks, and `//cut` if it has at least `max-changes` blocks.
-* **`//fast`**: Also disables the history. Edits you make in fast mode cannot be undone, and `//undo` does not work until you turn fast mode off.
+* **`//fast`**: Also disables the history. Edits you make in fast mode cannot be undone, and `/undo` does not work until you turn fast mode off.
 * **`//rotate` and `//flip`**: If you use several of them, each one is applied to the result of the previous one. The result can differ from WorldEdit.
 * **`//line`**: Only works with cuboid selections. WorldEdit also supports convex selections.
 * **`//pos1` and `//pos2`**: Positions outside the height limits of the world are moved to the nearest valid height.
