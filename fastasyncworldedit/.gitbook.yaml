@@ -1,0 +1,39 @@
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
+redirects:
+  # Pages merged into "Commands and Permissions"
+  features/tool-items: main-commands-and-permissions.md
+  commands-in-detail/commands: main-commands-and-permissions.md
+  commands-in-detail/basic-commands: main-commands-and-permissions.md
+  commands-in-detail/selection: main-commands-and-permissions.md
+  commands-in-detail/administrative: main-commands-and-permissions.md
+  commands-in-detail/navigation: main-commands-and-permissions.md
+  commands-in-detail/analysis: main-commands-and-permissions.md
+  commands-in-detail/geometry: main-commands-and-permissions.md
+  commands-in-detail/biomes: main-commands-and-permissions.md
+  commands-in-detail/nature: main-commands-and-permissions.md
+  commands-in-detail/schematic: main-commands-and-permissions.md
+
+  # The same pages by their former file path
+  tool-items/tool-items: main-commands-and-permissions.md
+  commands/commands: main-commands-and-permissions.md
+  commands/basic-commands/basic-commands: main-commands-and-permissions.md
+  commands/selection/selection: main-commands-and-permissions.md
+  commands/administrative/administrative: main-commands-and-permissions.md
+  commands/navigation/navigation: main-commands-and-permissions.md
+  commands/analysis/analysis: main-commands-and-permissions.md
+  commands/geometry: main-commands-and-permissions.md
+  commands/biomes: main-commands-and-permissions.md
+  commands/nature: main-commands-and-permissions.md
+  commands/schematics/schematic: main-commands-and-permissions.md
+
+  # Pages moved from "Command Utilities" to "Features"
+  command-utilities/brushes: advanced-features/brushes.md
+  command-utilities/masks: advanced-features/masks.md
+  command-utilities/selection: advanced-commands/selection.md
+  command-utilities/patterns: advanced-features/patterns.md
+  command-utilities/transforms: advanced-features/transforms.md

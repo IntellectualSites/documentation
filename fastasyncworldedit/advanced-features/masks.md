@@ -1,187 +1,114 @@
 # Masks
 
+A mask restricts which blocks are changed by an edit. The basics and the common masks are documented by WorldEdit: [WorldEdit masks](https://worldedit.enginehub.org/en/latest/usage/general/masks/).
+
+This page only covers what FAWE adds.
+
 {% hint style="info" %}
-This page is currently being revised.
+The masks `#fullcube`, `#exposed` and `#clipboard` of the latest WorldEdit version are not available in FAWE.
 {% endhint %}
-
-## Introduction
-
-**To learn about basic masks that WorldEdit offers please click
-[here](https://worldedit.readthedocs.io/en/latest/usage/general/masks/).**
-
-A mask is a restriction on an edit for when blocks are placed e.g. only
-replace blocks below stone. Global masks apply to all edits, brush masks
-apply to just the current brush.
 
 ## Syntax
 
-### Blocks
-
-Use the name or id of a block (e.g. `stone`).
-
 ### Multiple masks
 
-Use `,`(OR) or `&`(AND) to separate multiple masks. e.g.
-`grass_block,$desert`
+Use `,` to match blocks that match any of the masks, and `&` to match blocks that match all of them. In WorldEdit, `,` only works for blocks, and a space is used instead of `&`.
+
+Example: `grass_block,$[desert]` matches all grass blocks, and all blocks in a desert.
+
+{% hint style="warning" %}
+If you combine masks, put what follows `!`, `$`, `%`, `<` and `>` in square brackets. With `grass_block,$desert`, only `$desert` would be used.
+{% endhint %}
 
 ### Arguments
 
-Mask arguments should be inside square brackets e.g. `#offset[0][5][3]`
+Arguments are put in square brackets, e.g. `#offset[0][5][3][stone]`. An argument can be another mask.
 
-## Setting a mask
+### Block names
 
-### `//gmask [mask]`
-Perm: `worldedit.global-mask`  
-Desc: This command applies masks to
-all your WorldEdit actions globally. This command masks based on the
-destination blocks (i.e. the blocks in the world).
+You can use a [regular expression](https://en.wikipedia.org/wiki/Regular_expression) to match several blocks, e.g. `.*_log` for all blocks ending with `_log`.
 
-### `//gsmask [mask]`
-Perm: `worldedit.global-mask`, `worldedit.mask.global`  
-Desc: The global source mask applies to all edits you do and masks based
-on the source blocks (e.g. the blocks in your clipboard)
+## Source masks
 
-### `/mask [mask]`
-Perm: `worldedit.brush.options.mask`, `worldedit.mask.brush`  
-Desc: Set the brush destination mask
+WorldEdit's `//gmask` and `/mask` are destination masks: they check the blocks that are already in the world. FAWE also has source masks, which check the blocks that are about to be placed, e.g. the blocks in your clipboard.
 
-### `/smask [mask]`
-Perm: `worldedit.brush.options.mask`, `worldedit.mask.brush`  
-Desc: Set the brush source mask
+* `//gsmask [mask]` applies to all your edits
+* `/smask [mask]` applies to the brush you are holding
+
+Run them without a mask to remove the current one.
+
+Example: `//gsmask !water` pastes your clipboard without its water.
 
 ## Mask list
 
-### \#offset &lt;dx&gt; &lt;dy&gt; &lt;dz&gt; &lt;mask&gt;
+### `#offset[x][y][z][mask]`
 
-**Desc**: Offset a mask
+Tests the mask at an offset from the block  
+Example: `#offset[0][-2][0][stone]`
 
-### % &lt;chance&gt;
+### `{[min][max]`
 
-**Desc**: percentage chance
+Restricts blocks to a radius range around the first block of the edit  
+Example: `{[0][10]`
 
-### \#existing
+### `~[mask][min=1][max=8]`
 
-**Desc**: If there is a non-air block
+Blocks with a specific number of neighbors that match the mask. WorldEdit only checks if there is at least one.  
+Example: `~[water][2][4]`
 
-### { &lt;min&gt; &lt;max&gt;
+### `|[mask][min=1][max=8]`
 
-**Desc**: Restricts blocks to within a specific radius range of the
-initial block
-
-### \#surface
-
-**Desc**: Restrict to surfaces (any solid block touching air)
-
-### = &lt;expression&gt;
-
-**Desc**: expression mask
-
-### ! &lt;mask&gt;
-
-**Desc**: Negate another mask
-
-### $ &lt;biome&gt;
-
-**Desc**: in a specific biome. For a list of biomes use `/biomelist`
-
-### \#region
-
-**Desc**: inside the provided selection  
-Use `!#region` with `//gmask` to [exclude a region from edits](../advanced-commands/selection.md).
-
-### ~ &lt;mask&gt; \[min=1\] \[max=8\]
-
-**Desc**: Adjacent to a specific number of other blocks
-
-### / &lt;min&gt; &lt;max&gt;
-
-**Desc**: Restrict to specific terrain angle  
-The -o flag will only overlay  
-Example: /\[0d\]\[45d\]  
-Explanation: Allows any block where the adjacent block is between 0 and
-45 degrees.  
-Example: /\[3\]\[20\]  
-Explanation: Allows any block where the adjacent block is between 3 and
-20 blocks below
-
-### \#dregion
-
-**Desc**: inside the player’s selection
-
-### \#xaxis
-
-**Desc**: Restrict to initial x axis
-
-### \#liquid
-
-**Desc**: If there is a liquid block
-
-### \#true
-
-**Desc**: Always true
-
-### \#false
-
-**Desc**: Always false
-
-### &gt; &lt;mask&gt;
-
-**Desc**: above a specific block
-
-### \#wall
-
-**Desc**: Restrict to walls (any block n,e,s,w of air)
-
-### \#zaxis
-
-**Desc**: Restrict to initial z axis
-
-### \#yaxis
-
-**Desc**: Restrict to initial y axis
-
-### &lt; &lt;mask&gt;
-
-**Desc**: below a specific block
-
-### \#simplex &lt;scale=10&gt; &lt;min=0&gt; &lt;max=100&gt;
-
-**Desc**: Use simplex noise as the mask
-
-### \#solid
-
-**Desc**: If there is a solid block
-
-### | &lt;mask&gt; \[min=1\] \[max=8\]
-
-**Desc**: sides with a specific number of other blocks  
+Like `~`, but only counts the four neighbors to the sides  
+Example: `|[air][1][2]`  
 Aliases: `#beside`
 
-### \#air
+### `#wall`
 
-**Desc**: If there is an air block
+Blocks that have air next to them on one of the four sides
 
-### \#hotbar
+### `/[min][max]`
 
-**Desc**: Restrict to the blocks in your hotbar
+Restricts to terrain with a specific slope. Use a `d` for degrees, otherwise the values are the number of blocks the terrain rises per block.  
+Add `[-o]` to only match blocks that are exposed at the surface.  
+Example: `/[0d][45d]`  
+Aliases: `#angle`
 
-### \#\#&lt;tag&gt;
+### `#surfaceangle[min][max][size=1]`
 
-**Desc**: Restrict to the blocks of a block tag, e.g. `##wool`
+Restricts to surfaces that face in a specific angle, in degrees. `0` is a flat floor, `90` is a wall. The size is the radius that is used to calculate the angle.  
+Example: `#surfaceangle[0][30]`
 
-### ^\[&lt;state&gt;=&lt;value&gt;\]
+### `#roc[min][max]`
 
-**Desc**: Restrict to blocks with this state, e.g. `^[waterlogged=true]`.
-Blocks that do not have the state at all also match, use `^=[...]` to exclude them
+Restricts to a specific rate of change of the slope. Takes the same arguments as `/`.  
+Example: `#roc[0d][45d]`
 
-### \#surfaceangle &lt;min&gt; &lt;max&gt; \[size=1\]
+### `#extrema[min][max]`
 
-**Desc**: Restrict to surfaces with a specific angle
+Restricts to terrain extrema, such as peaks and valleys. Takes the same arguments as `/`.  
+Example: `#extrema[0d][45d]`
 
-### \#extrema &lt;min&gt; &lt;max&gt; \[-o\]
+### `#simplex[scale][min][max]`
 
-**Desc**: Restrict to terrain extrema, such as peaks and valleys
+Uses simplex noise as the mask. `min` and `max` are between 0 and 100.  
+Example: `#simplex[10][0][50]`
 
-### \#roc &lt;min&gt; &lt;max&gt; \[-o\]
+### `#xaxis, #yaxis, #zaxis`
 
-**Desc**: Restrict to a specific rate of change of the terrain slope
+Restricts to the x, y or z axis of the first block of the edit
+
+### `#air`
+
+Air blocks
+
+### `#liquid`
+
+Liquid blocks
+
+### `#hotbar`
+
+The blocks in your hotbar
+
+### `#true, #false`
+
+Matches always or never

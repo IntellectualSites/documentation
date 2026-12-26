@@ -33,6 +33,6 @@ This example is a cuboid selection with a y height of 1 on a plot, you can use d
 
 ## How it works
 
-[`#region`](../advanced-features/masks.md#region) matches all blocks inside your selection, and the `!` in front of it inverts the mask. As a [global mask](../main-commands-and-permissions.md#gmask-mask), `!#region` only allows edits outside the selection.
+[`#region`](https://worldedit.enginehub.org/en/latest/usage/general/masks/#region-masks) matches all blocks inside your selection, and the `!` in front of it inverts the mask. As a [global mask](https://worldedit.enginehub.org/en/latest/usage/general/masks/), `!#region` only allows edits outside the selection.
 
 The mask remembers the selection you had when you ran `//gmask !#region`. That is why you can select the outer region afterwards without changing what is excluded.

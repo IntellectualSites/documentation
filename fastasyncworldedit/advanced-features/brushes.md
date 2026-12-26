@@ -52,4 +52,5 @@ This will, for example, clear the clipboard of the copypaste brush, and reset th
 
 ### Brushes
 
-[For a list of brushes, visit the command page.](../main-commands-and-permissions.md#brush-commands)
+* [Brushes that are only available in FAWE](../main-commands-and-permissions.md#brush-commands)
+* [WorldEdit brushes](https://worldedit.enginehub.org/en/latest/commands/#brush-commands)
