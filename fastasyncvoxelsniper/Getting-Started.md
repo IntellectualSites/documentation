@@ -1,8 +1,13 @@
 # Getting Started
 
+## Requirements
+
+* A Paper server on 1.21.1 or newer, running Java 21 or newer
+* [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit)
+
 ## Installation
 
-FastAsyncVoxelSniper requires [FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit). Place both plugins in the `plugins` folder and restart the server.
+Place FastAsyncVoxelSniper and FastAsyncWorldEdit in the `plugins` folder and restart the server.
 
 To use FastAsyncVoxelSniper, you need the permission `voxelsniper.sniper` and the [permission of the brush](./Permissions.md#brushes).
 

@@ -183,7 +183,7 @@ _Secondary:_
 
 ### NEAR
 
-Display the players that are on the plot you are standing on.
+Display the players that are on the plot you are standing on. Vanished players you can't see are not listed.
 
 **Usage:**
 `/plot near`
@@ -1233,7 +1233,7 @@ _Secondary:_
 
 ### PLUGIN
 
-Show plugin information.
+Show plugin information, such as the version and the commit it was built from.
 
 **Usage:**
 `/plot plugin`

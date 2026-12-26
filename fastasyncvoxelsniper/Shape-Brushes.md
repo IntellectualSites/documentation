@@ -144,7 +144,7 @@ This brush does not use performers. It always places the `/v` block.
 
 **Aliases:** `[spline]`
 
-**Permissions:** `voxelsniper.brush.ellipsoid` to select the brush and `voxelsniper.brush.spline` to use it
+**Permissions:** `voxelsniper.brush.spline`. Up to version 3.2.5, `voxelsniper.brush.ellipsoid` is also needed to select the brush.
 
 ## Triangle Brush
 

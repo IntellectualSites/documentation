@@ -122,7 +122,7 @@ These events were added in version 7.6.0. `getPlayer()` is the UUID of the affec
 | `PlotFlagAddEvent` | A flag is about to be set | Yes |
 | `PlotFlagRemoveEvent` | A flag is about to be removed | Yes |
 | `PlotDoneEvent` | A player marks a plot as done | Yes |
-| `PlotRateEvent` | A player rates a plot. You can change the rating. | By setting the rating to `null`, the result is ignored |
+| `PlotRateEvent` | A player rates a plot. You can change the rating. | Yes. Up to version 7.6.1, the result is ignored, set the rating to `null` instead. |
 
 ### Entities
 

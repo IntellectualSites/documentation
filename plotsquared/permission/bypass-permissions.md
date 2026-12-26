@@ -99,6 +99,7 @@ Bypass destroy and build needs "plots.admin.interact.other" to function.
 * plots.admin.music.other
 * plots.admin.backup.other
 * plots.admin.info.force
+* plots.admin.debug.other
 * plots.admin.component.other
 * plots.admin.border.bypass
 * plots.admin.econ.bypass

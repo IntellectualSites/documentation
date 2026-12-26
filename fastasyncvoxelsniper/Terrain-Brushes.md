@@ -109,7 +109,7 @@ Do not use the gunpowder. It is meant to also change the chunks around the click
 
 **Aliases:** `[regeneratechunk, regenerate_chunk]`
 
-**Permissions:** `voxelsniper.brush.ellipsoid` to select the brush and `voxelsniper.brush.regeneratechunk` to use it
+**Permissions:** `voxelsniper.brush.regeneratechunk`. Up to version 3.2.5, `voxelsniper.brush.ellipsoid` is also needed to select the brush.
 
 ## Block Reset Brush
 

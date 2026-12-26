@@ -10,6 +10,8 @@
 
 {% hint style="info" %}
 PlotSquared version 6.0.0 and higher require Java 17 to run.
+
+PlotSquared versions after 7.6.1 require Minecraft 1.21.9 or newer, which needs Java 21 or newer. For older Minecraft versions, use version 7.6.1 or older.
 {% endhint %}
 
 ## Database Configuration

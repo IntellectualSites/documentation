@@ -205,7 +205,7 @@ Flags such as mob caps, interaction flags, etc, make use of entity categories. P
 | fly                     | Set to `true` to enable flight within the plot, `false` to disable it, or `default` to use the default of the game mode.   | Default       |
 | forcefield              | Set to `true` to enable member forcefield in the plot.                                                                     | False         |
 | grass-grow              | Set to `false` to disable grass to grow within the plot.                                                                   | True          |
-| hanging-break           | Set to `true` to allow guests to break hanging objects in the plot. Applies to the following entity categories: hanging    | False         |
+| hanging-break           | Set to `true` to allow guests to break hanging objects in the plot. Applies to the following entity categories: hanging. Also applies to cushions (Minecraft 26.3+). | False         |
 | hanging-place           | Set to `true` to allow guests to hang objects in the plot.                                                                 | False         |
 | hide-info               | Set to `true` to hide plot information.                                                                                    | False         |
 | hostile-attack          | Set to `true` to enable players to attack hostile mobs in the plot.                                                        | False         |

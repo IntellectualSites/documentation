@@ -59,7 +59,7 @@ Without a permission plugin, only operators have these permissions.
 | [Pull](./Terrain-Brushes.md#pull-brush) | `/b pull` | `voxelsniper.brush.pull` |
 | [Punish](./Entity-Brushes.md#punish-brush) | `/b p` | `voxelsniper.brush.punish` |
 | [Random Erode](./Commands.md#the-random-erode-brush) | `/b re` | `voxelsniper.brush.randomerode` |
-| [Regenerate Chunk](./Terrain-Brushes.md#regenerate-chunk-brush) | `/b rc` | `voxelsniper.brush.regeneratechunk` and `voxelsniper.brush.ellipsoid` |
+| [Regenerate Chunk](./Terrain-Brushes.md#regenerate-chunk-brush) | `/b rc` | `voxelsniper.brush.regeneratechunk` |
 | [Ring](./Shape-Brushes.md#ring-brush) | `/b ri` | `voxelsniper.brush.ring` |
 | [Rotation 2D](./Building-Brushes.md#rotation-2d-brush) | `/b rot2` | `voxelsniper.brush.rot2d` |
 | [Rotation 2D Vertical](./Building-Brushes.md#rotation-2d-vertical-and-rotation-3d-brush) | `/b rot2v` | `voxelsniper.brush.rot2dvert` |
@@ -81,7 +81,7 @@ Without a permission plugin, only operators have these permissions.
 | [Splatter Overlay](./Commands.md#splatter-overlay-brush) | `/b sover` | `voxelsniper.brush.splatteroverlay` |
 | [Splatter Voxel](./Shape-Brushes.md#splatter-brushes) | `/b sv` | `voxelsniper.brush.splattervoxel` |
 | [Splatter Voxel Disc](./Shape-Brushes.md#splatter-brushes) | `/b svd` | `voxelsniper.brush.splattervoxeldisc` and `voxelsniper.brush.splattervoxel` |
-| [Spline](./Shape-Brushes.md#spline-brush) | `/b sp` | `voxelsniper.brush.spline` and `voxelsniper.brush.ellipsoid` |
+| [Spline](./Shape-Brushes.md#spline-brush) | `/b sp` | `voxelsniper.brush.spline` |
 | [Stencil](./Stencil-Brush.md#stencil-brush) | `/b st` | `voxelsniper.brush.stencil` |
 | [Stencil List](./Stencil-Brush.md#stencillist-brush) | `/b sl` | `voxelsniper.brush.stencillist` |
 | [Three Point Circle](./Entity-Brushes.md#three-point-circle-brush) | `/b tpc` | `voxelsniper.brush.threepointcircle` |
@@ -96,4 +96,6 @@ Without a permission plugin, only operators have these permissions.
 
 {% hint style="info" %}
 For brushes with two permissions, the first one is needed to use the brush, and the second one to select it. Without both, the brush does not work.
+
+Up to version 3.2.5, the Regenerate Chunk and Spline brushes also need `voxelsniper.brush.ellipsoid` to select them.
 {% endhint %}

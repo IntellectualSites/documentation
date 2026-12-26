@@ -5,7 +5,7 @@
 ## About the plugin
 
 FastAsyncVoxelSniper is a fork of the famous, but abandoned, plugin called "VoxelSniper".
-FAVS adds support for newer versions of Spigot and Paper keeping available all features from original version of plugin, but with optimizations and code cleanup.
+FAVS supports newer versions of [Paper](https://papermc.io/) and keeps all features of the original plugin, with optimizations and code cleanup.
 
 ## Links
 

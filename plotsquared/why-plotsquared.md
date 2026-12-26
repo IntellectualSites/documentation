@@ -3,7 +3,7 @@
 ## Support
 
 * Works on SpigotMC and PaperMC server systems
-* Support for Minecraft 1.13.2 to 1.21.x
+* Support for Minecraft 1.21.9 and newer
 * Works with offline-mode servers
 * Is considered a world generator and is therefore supported by most world management tools, such as [MultiverseCore](https://www.spigotmc.org/resources/390)
 * [Community Translations](https://intellectualsites.crowdin.com/plotsquared)
