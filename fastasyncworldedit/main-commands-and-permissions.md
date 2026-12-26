@@ -1326,12 +1326,28 @@ The -a flag Will apply auto view based rotation on paste
 Note: Works well with the clipboard scroll action  
 Video: https://www.youtube.com/watch?v=RPZIaTbqoZw
 
-#### /brush command \<radius> [cmd1;cmd2...]
+#### /brush command \<radius> "\<cmd1;cmd2...>" [-h]
 
 *Perm*: `worldedit.brush.command`   
 *Desc*: Run the commands at the clicked position.  
-- Your selection will be expanded to the specified size around each point  
+- Put the commands in quotes and separate them with `;`  
+- Only FAWE commands can be used. Other commands, such as `time set noon`, do nothing  
+- Write the commands with a single slash, e.g. `/replace` for `//replace`  
+- Your selection is set to a cuboid that extends by the radius in each direction from the clicked position  
+- The `-h` flag hides the output of the commands  
 - Placeholders: \{x}, \{y}, \{z}, \{world}, \{size}
+
+Example: Replace all blocks in a sphere with pink wool:
+
+```
+/brush command 32 "/sel sphere;/replace !air pink_wool"
+```
+
+If a command contains an expression with a `;`, write its first `;` as `{;}`. Otherwise, the expression is split into separate commands. Commands after the `{;}` are not separated anymore, so the command with the expression must be the last one:
+
+```
+/brush command 32 "/sel sphere;/move 32 u;/shift 32 u;/deform -c rotate(x,y,pi/3){;}y-=32"
+```
 
 #### /brush populateschematic \<file|folder|url> [mask] [radius=30] [points=5] [-r]
 
@@ -1339,12 +1355,14 @@ Video: https://www.youtube.com/watch?v=RPZIaTbqoZw
 *Desc*: Chooses the scatter schematic brush.  
 The -r flag will apply random rotation
 
-#### /brush scmd \<scatter-radius> \<points> \<cmd-radius=1> \<cmd1;cmd2...>
+#### /brush scmd \<scatter-radius> \<points> \<cmd-radius> "\<cmd1;cmd2...>" [-p]
 
 *Perm*: `worldedit.brush.scattercommand`   
 *Desc*: Run commands at random points on a surface  
-- The scatter radius is the min distance between each point  
-- Your selection will be expanded to the specified size around each point  
+- The scatter radius is the size of the area in which the points are placed  
+- The cmd radius is the min distance between each point, and the size your selection is expanded to around each point  
+- The `-p` flag shows the output of the commands  
+- Write the commands in the same way as for `/brush command` above  
 - Placeholders: \{x}, \{y}, \{z}, \{world}, \{size}
 
 #### /brush shatter \<pattern> [radius=10] [count=10]
