@@ -5,6 +5,8 @@ This page covers how to depend on PlotSquared and how to access its API. The oth
 * [API examples](api-examples.md): Players, locations, plots, members, UUIDs, messages and placeholders
 * [Event API](event-api.md): Listen to, modify and cancel what happens to plots
 * [Flag API](flag-api.md): Read, set and create plot flags
+* [Custom plot generators](plot-generators.md): Create plot worlds with your own terrain
+* [Working with schematics](schematics.md): Load, paste and save schematics
 
 Further resources:
 

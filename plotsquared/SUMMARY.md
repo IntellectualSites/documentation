@@ -32,6 +32,8 @@
 * [API examples](./api/api-examples.md)
 * [Event API](./api/event-api.md)
 * [Flag API](./api/flag-api.md)
+* [Custom plot generators](./api/plot-generators.md)
+* [Working with schematics](./api/schematics.md)
 
 ## Configuration
 
