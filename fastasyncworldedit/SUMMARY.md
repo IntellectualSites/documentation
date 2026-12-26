@@ -16,6 +16,7 @@
 ## API
 
 * [API Usage](./API/api-usage.md)
+* [API Examples](./API/api-examples.md)
 
 ## Customization
 
