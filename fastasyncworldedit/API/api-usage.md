@@ -12,11 +12,11 @@ We suggest that FAWE operations are completed asynchronously. Using FAWE API fro
 The API requires using Java 21 at development time. Make sure to point your toolchain to Java 21.
 {% endhint %}
 
-If you are looking for snapshots, add the repository of S01 OSS Sonatype to the repositories' block.
+Add either FAWE Core or FAWE Bukkit to your build script. FAWE Bukkit already includes FAWE Core, so you don't need to declare both. Replace the version of `paper-api` with the one your plugin targets.
 
 ### Gradle - FAWE Core
 
-```kt
+```kotlin
 repositories {
     mavenCentral()
     maven("https://repo.papermc.io/repository/maven-public/")
@@ -24,14 +24,13 @@ repositories {
 }
 
 dependencies {
-    implementation(platform("com.intellectualsites.bom:bom-newest:1.56")) // Ref: https://github.com/IntellectualSites/bom 
-    compileOnly("com.fastasyncworldedit:FastAsyncWorldEdit-Core")
+    compileOnly("com.fastasyncworldedit:FastAsyncWorldEdit-Core:2.16.3")
 }
 ```
 
 ### Gradle - FAWE Bukkit and Core
 
-```kt
+```kotlin
 repositories {
     mavenCentral()
     maven("https://repo.papermc.io/repository/maven-public/")
@@ -39,13 +38,12 @@ repositories {
 }
 
 dependencies {
-    implementation(platform("com.intellectualsites.bom:bom-newest:1.56")) // Ref: https://github.com/IntellectualSites/bom 
-    compileOnly("com.fastasyncworldedit:FastAsyncWorldEdit-Core")
-    compileOnly("com.fastasyncworldedit:FastAsyncWorldEdit-Bukkit") { isTransitive = false }
+    compileOnly("io.papermc.paper:paper-api:1.21.8-R0.1-SNAPSHOT")
+    compileOnly("com.fastasyncworldedit:FastAsyncWorldEdit-Bukkit:2.16.3")
 }
 ```
 
-### Maven - Fawe Core
+### Maven - FAWE Core
 
 ```xml
 <repositories>
@@ -58,27 +56,18 @@ dependencies {
         <url>https://maven.enginehub.org/repo/</url>
     </repository>
 </repositories>
-<dependencyManagement>
-    <dependencies>
-        <dependency>
-            <groupId>com.intellectualsites.bom</groupId>
-            <artifactId>bom-newest</artifactId> <!--  Ref: https://github.com/IntellectualSites/bom -->
-            <version>1.56</version>
-            <scope>import</scope>
-            <type>pom</type>
-        </dependency>
-    </dependencies>
-</dependencyManagement>
-<dependency>
-  <groupId>com.fastasyncworldedit</groupId>
-  <artifactId>FastAsyncWorldEdit-Core</artifactId>
-  <scope>provided</scope>
-</dependency>
+<dependencies>
+    <dependency>
+        <groupId>com.fastasyncworldedit</groupId>
+        <artifactId>FastAsyncWorldEdit-Core</artifactId>
+        <version>2.16.3</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
 ```
 
 ### Maven - FAWE Bukkit and Core
 
-
 ```xml
 <repositories>
     <repository>
@@ -90,34 +79,28 @@ dependencies {
         <url>https://maven.enginehub.org/repo/</url>
     </repository>
 </repositories>
-<dependencyManagement>
-    <dependencies>
-        <dependency>
-            <groupId>com.intellectualsites.bom</groupId>
-            <artifactId>bom-newest</artifactId> <!--  Ref: https://github.com/IntellectualSites/bom -->
-            <version>1.56</version>
-            <scope>import</scope>
-            <type>pom</type>
-        </dependency>
-    </dependencies>
-</dependencyManagement>
 <dependencies>
     <dependency>
-      <groupId>com.fastasyncworldedit</groupId>
-      <artifactId>FastAsyncWorldEdit-Core</artifactId>
-      <scope>provided</scope>
+        <groupId>io.papermc.paper</groupId>
+        <artifactId>paper-api</artifactId>
+        <version>1.21.8-R0.1-SNAPSHOT</version>
+        <scope>provided</scope>
     </dependency>
-
     <dependency>
         <groupId>com.fastasyncworldedit</groupId>
         <artifactId>FastAsyncWorldEdit-Bukkit</artifactId>
+        <version>2.16.3</version>
         <scope>provided</scope>
-        <exclusions>
-            <exclusion>
-                <artifactId>FastAsyncWorldEdit-Core</artifactId>
-                <groupId>*</groupId>
-            </exclusion>
-        </exclusions>
     </dependency>
 </dependencies>
+```
+
+### Snapshots
+
+Snapshots are published to the Central Portal. Add its repository and use a snapshot version, such as `2.16.4-SNAPSHOT`:
+
+```kotlin
+repositories {
+    maven("https://central.sonatype.com/repository/maven-snapshots/")
+}
 ```

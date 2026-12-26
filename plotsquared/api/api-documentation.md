@@ -17,9 +17,7 @@ Further resources:
 Gradle is the recommended build tool when working with the PlotSquared API. Ensure the [toolchain](https://docs.gradle.org/current/userguide/toolchains.html) points to Java 21 or higher, Gradle can't resolve the PlotSquared artifacts otherwise.
 {% endhint %}
 
-{% hint style="info" %}
-The BOM manages the PlotSquared version for you, but it can be behind the latest release. BOM 1.56 provides PlotSquared 7.5.12, for example. If you need something that was added later, specify the version of PlotSquared yourself, such as `com.intellectualsites.plotsquared:plotsquared-core:7.6.1`.
-{% endhint %}
+Add either PlotSquared Core or PlotSquared Bukkit to your build script. PlotSquared Bukkit already includes PlotSquared Core, so you don't need to declare both. Replace the version of `paper-api` with the one your plugin targets.
 
 ### Gradle - PlotSquared Core
 
@@ -33,10 +31,9 @@ repositories {
 }
 
 dependencies {
-    implementation(platform("com.intellectualsites.bom:bom-newest:1.56"))
-    compileOnly("io.papermc.paper:paper-api")
+    compileOnly("io.papermc.paper:paper-api:1.21.8-R0.1-SNAPSHOT")
     compileOnly("com.sk89q.worldedit:worldedit-bukkit:7.2.20")
-    compileOnly("com.intellectualsites.plotsquared:plotsquared-core")
+    compileOnly("com.intellectualsites.plotsquared:plotsquared-core:7.6.1")
 }
 ```
 
@@ -50,11 +47,9 @@ repositories {
 }
 
 dependencies {
-    implementation(platform("com.intellectualsites.bom:bom-newest:1.56"))
-    compileOnly("io.papermc.paper:paper-api")
+    compileOnly("io.papermc.paper:paper-api:1.21.8-R0.1-SNAPSHOT")
     compileOnly("com.sk89q.worldedit:worldedit-bukkit:7.2.20")
-    compileOnly("com.intellectualsites.plotsquared:plotsquared-core")
-    compileOnly("com.intellectualsites.plotsquared:plotsquared-bukkit") { isTransitive = false }
+    compileOnly("com.intellectualsites.plotsquared:plotsquared-bukkit:7.6.1")
 }
 ```
 
@@ -71,21 +66,11 @@ dependencies {
         <url>https://maven.enginehub.org/repo/</url>
     </repository>
 </repositories>
-<dependencyManagement>
-    <dependencies>
-        <dependency>
-            <groupId>com.intellectualsites.bom</groupId>
-            <artifactId>bom-newest</artifactId>
-            <version>1.56</version>
-            <scope>import</scope>
-            <type>pom</type>
-        </dependency>
-    </dependencies>
-</dependencyManagement>
 <dependencies>
     <dependency>
         <groupId>io.papermc.paper</groupId>
         <artifactId>paper-api</artifactId>
+        <version>1.21.8-R0.1-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
     <dependency>
@@ -97,6 +82,7 @@ dependencies {
     <dependency>
         <groupId>com.intellectualsites.plotsquared</groupId>
         <artifactId>plotsquared-core</artifactId>
+        <version>7.6.1</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -115,21 +101,11 @@ dependencies {
         <url>https://maven.enginehub.org/repo/</url>
     </repository>
 </repositories>
-<dependencyManagement>
-    <dependencies>
-        <dependency>
-            <groupId>com.intellectualsites.bom</groupId>
-            <artifactId>bom-newest</artifactId>
-            <version>1.56</version>
-            <scope>import</scope>
-            <type>pom</type>
-        </dependency>
-    </dependencies>
-</dependencyManagement>
 <dependencies>
     <dependency>
         <groupId>io.papermc.paper</groupId>
         <artifactId>paper-api</artifactId>
+        <version>1.21.8-R0.1-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
     <dependency>
@@ -140,19 +116,9 @@ dependencies {
     </dependency>
     <dependency>
         <groupId>com.intellectualsites.plotsquared</groupId>
-        <artifactId>plotsquared-core</artifactId>
-        <scope>provided</scope>
-    </dependency>
-    <dependency>
-        <groupId>com.intellectualsites.plotsquared</groupId>
         <artifactId>plotsquared-bukkit</artifactId>
+        <version>7.6.1</version>
         <scope>provided</scope>
-        <exclusions>
-            <exclusion>
-                <groupId>*</groupId>
-                <artifactId>*</artifactId>
-            </exclusion>
-        </exclusions>
     </dependency>
 </dependencies>
 ```
