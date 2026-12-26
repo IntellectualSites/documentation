@@ -14,6 +14,16 @@ Arguments are put in square brackets, e.g. `#simplex[10][stone,dirt]`. An argume
 
 In addition to `hand` and `offhand`, you can use a slot of your inventory, e.g. `slot5`.
 
+### NBT data
+
+Put a `|` in front of the NBT data. The WorldEdit syntax without it, e.g. `chest{Lock:"a"}`, does not work in FAWE.  
+Example: `chest[facing=east]|{Lock:"a"}`
+
+### Short names
+
+* The name of a color is the wool of that color, e.g. `red` for `red_wool`
+* Numeric block IDs from before Minecraft 1.13 work too, e.g. `35:14`, unless [`allow-legacy`](../configuration/configuration.md) is disabled
+
 ## General patterns
 
 ### `#existing`

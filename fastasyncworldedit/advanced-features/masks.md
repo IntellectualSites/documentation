@@ -71,7 +71,7 @@ Blocks that have air next to them on one of the four sides
 Restricts to terrain with a specific slope. Use a `d` for degrees, otherwise the values are the number of blocks the terrain rises per block.  
 Add `[-o]` to only match blocks that are exposed at the surface.  
 Example: `/[0d][45d]`  
-Aliases: `#angle`
+Aliases: `#angle`, `\`
 
 ### `#surfaceangle[min][max][size=1]`
 

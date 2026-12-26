@@ -51,6 +51,51 @@ boolean started = actor.runAsyncIfFree(() -> {
 });
 ```
 
+### Working safely with threads
+
+A typical edit collects its input on the main thread, edits asynchronously, and returns to the main thread for the result:
+
+```java
+// Main thread: read everything you need from Bukkit
+UUID playerId = player.getUniqueId();
+World world = BukkitAdapter.adapt(player.getWorld());
+LocalSession session = WorldEdit.getInstance().getSessionManager().get(BukkitAdapter.adapt(player));
+Region region;
+try {
+    // The player can change the selection during the edit, so use a copy
+    region = session.getSelection(world).clone();
+} catch (IncompleteRegionException e) {
+    player.sendMessage("Select a region first");
+    return;
+}
+
+Bukkit.getScheduler().runTaskAsynchronously(plugin, () -> {
+    String message;
+    try (EditSession editSession = WorldEdit.getInstance().newEditSession(world)) {
+        editSession.setBlocks(region, BlockTypes.STONE.getDefaultState());
+        message = "Done";
+    } catch (FaweException e) {
+        // For example, a limit was reached or another plugin cancelled the edit
+        message = "The edit was stopped: " + e.getMessage();
+    }
+
+    // Main thread: the player may have left in the meantime
+    String result = message;
+    Bukkit.getScheduler().runTask(plugin, () -> {
+        Player online = Bukkit.getPlayer(playerId);
+        if (online != null) {
+            online.sendMessage(result);
+        }
+    });
+});
+```
+
+* **Do not wait for an edit on the main thread**, e.g. with `Future#get` or `CompletableFuture#join`. The server freezes until the edit is finished, and forever if the edit itself needs the main thread, e.g. for `TaskManager#sync`.
+* **Read and change blocks with the `EditSession`**, not with `org.bukkit.World` or `org.bukkit.block.Block`, while you are not on the main thread.
+* **Use a new `EditSession` for each task.** Do not share one between threads, and do not use it again after closing it, except to undo it.
+* **Do not edit the same blocks in several tasks at once**, because the order is not defined. Do it in one task, or use `queueAction` for the edits of a player.
+* **Tasks of the `TaskManager` belong to FAWE.** They are not cancelled if your plugin is disabled. Use the Bukkit scheduler with your own plugin, as above, if they should be.
+
 ## Configuring an EditSession
 
 `newEditSessionBuilder` has more options in FAWE:
