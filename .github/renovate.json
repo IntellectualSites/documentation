@@ -22,9 +22,10 @@
         "/plotsquared/api/api-documentation.md/"
       ],
       "matchStrings": [
-        "implementation\\(platform\\(\"com.intellectualsites.bom:bom-newest:(?<currentValue>.*?)\\\""
+        "compileOnly\\(\"com.intellectualsites.plotsquared:plotsquared-core:(?<currentValue>.*?)\"\\)",
+        "<artifactId>plotsquared-core</artifactId>\\s*<version>(?<currentValue>.*?)</version>"
       ],
-      "depNameTemplate": "com.intellectualsites.bom:bom-newest",
+      "depNameTemplate": "com.intellectualsites.plotsquared:plotsquared-core",
       "datasourceTemplate": "maven"
     },
     {
@@ -33,9 +34,10 @@
         "/plotsquared/api/api-documentation.md/"
       ],
       "matchStrings": [
-        "<version>(?<currentValue>.*?)</version>"
+        "compileOnly\\(\"com.intellectualsites.plotsquared:plotsquared-bukkit:(?<currentValue>.*?)\"\\)",
+        "<artifactId>plotsquared-bukkit</artifactId>\\s*<version>(?<currentValue>.*?)</version>"
       ],
-      "depNameTemplate": "com.intellectualsites.bom:bom-newest",
+      "depNameTemplate": "com.intellectualsites.plotsquared:plotsquared-bukkit",
       "datasourceTemplate": "maven"
     },
     {
@@ -44,9 +46,10 @@
         "/fastasyncworldedit/API/api-usage.md/"
       ],
       "matchStrings": [
-        "implementation\\(platform\\(\"com.intellectualsites.bom:bom-newest:(?<currentValue>.*?)\\\""
+        "compileOnly\\(\"com.fastasyncworldedit:FastAsyncWorldEdit-Core:(?<currentValue>.*?)\"\\)",
+        "<artifactId>FastAsyncWorldEdit-Core</artifactId>\\s*<version>(?<currentValue>.*?)</version>"
       ],
-      "depNameTemplate": "com.intellectualsites.bom:bom-newest",
+      "depNameTemplate": "com.fastasyncworldedit:FastAsyncWorldEdit-Core",
       "datasourceTemplate": "maven"
     },
     {
@@ -55,9 +58,10 @@
         "/fastasyncworldedit/API/api-usage.md/"
       ],
       "matchStrings": [
-        "<version>(?<currentValue>.*?)</version>"
+        "compileOnly\\(\"com.fastasyncworldedit:FastAsyncWorldEdit-Bukkit:(?<currentValue>.*?)\"\\)",
+        "<artifactId>FastAsyncWorldEdit-Bukkit</artifactId>\\s*<version>(?<currentValue>.*?)</version>"
       ],
-      "depNameTemplate": "com.intellectualsites.bom:bom-newest",
+      "depNameTemplate": "com.fastasyncworldedit:FastAsyncWorldEdit-Bukkit",
       "datasourceTemplate": "maven"
     }
   ],
