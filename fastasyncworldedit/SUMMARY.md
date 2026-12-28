@@ -5,6 +5,7 @@
 ## Getting started
 
 * [Installation](installation/installation.md)
+* [FAQ](faq.md)
 
 ## Features
 
