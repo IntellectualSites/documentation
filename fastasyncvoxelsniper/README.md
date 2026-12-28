@@ -4,7 +4,7 @@ description: FastAsyncVoxelSniper is a maintained fork of VoxelSniper for newer 
 
 # Home
 
-![FastAsyncVoxelSniper Logo](./images/FAVS-Logo_160px.webp)
+<figure><picture><source srcset="https://raw.githubusercontent.com/IntellectualSites/.github/main/assets/logos/FastAsyncVoxelSniper-dark.svg" media="(prefers-color-scheme: dark)"><img src="https://raw.githubusercontent.com/IntellectualSites/.github/main/assets/logos/FastAsyncVoxelSniper.svg" width="160px" alt="FastAsyncVoxelSniper Logo" /></picture></figure>
 
 ## About the plugin
 
