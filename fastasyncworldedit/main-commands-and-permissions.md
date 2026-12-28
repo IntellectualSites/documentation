@@ -665,7 +665,7 @@ Options in this table are added by FAWE, or have a different default or meaning 
 * **`//size -c`**: Lists every clipboard if you have loaded multiple schematics.
 * **`/clearclipboard`**: Also deletes the clipboard that is saved on the disk.
 * **`//generate`, `//deform`, `//regen`, `//cyl`, `//cone`, `//sphere` and `//pyramid`**: Whether you are moved to a free position afterwards depends on `general.unstuck-on-generate`.
-* **`/worldedit reload`**: Also reloads the configuration and translations of FAWE.
+* **`/worldedit reload`**: Also reloads the configuration of FAWE. Restart the server to apply changed translations.
 
 ### Aliases
 

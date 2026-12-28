@@ -16,5 +16,4 @@ This documentation covers what FAWE adds or changes. For everything else, see th
 
 * [Discord](https://discord.gg/intellectualsites)
 * [Issues & Features](https://github.com/IntellectualSites/FastAsyncWorldEdit/issues)
-* [Translations](https://intellectualsites.crowdin.com/fastasyncworldedit)
-* [Download Translations](https://github.com/IntellectualSites/Translations/tree/main/FastAsyncWorldEdit)
+* [Translations](https://github.com/IntellectualSites/FastAsyncWorldEdit/tree/main/translations)

@@ -242,3 +242,17 @@ These settings are in the section `tick-limiter`. They limit falling blocks, phy
 | `falling`    | `64`    | Falling blocks per interval and chunk.                      |
 | `physics-ms` | `10`    | Milliseconds for physics per interval, except for redstone. |
 | `items`      | `256`   | Spawned items per interval and chunk.                       |
+
+## Messages and Translations
+
+All messages can be changed in `/plugins/FastAsyncWorldEdit/lang/strings.json`.
+
+To add a language, copy its folder from the [translations](https://github.com/IntellectualSites/FastAsyncWorldEdit/tree/main/translations), for example `de`, into `/plugins/FastAsyncWorldEdit/lang`. The file is then at `/plugins/FastAsyncWorldEdit/lang/de/strings.json`. Players see the messages in the language of their Minecraft client if it is installed, and in English otherwise.
+
+Every language file contains all messages. If you customized English ones, for example the prefix, change them in the language file too.
+
+To update a language, replace its file with the latest version. Keep a copy if you customized any messages.
+
+Restart the server to apply changes.
+
+You can improve translations with a pull request. The [README](https://github.com/IntellectualSites/FastAsyncWorldEdit/tree/main/translations#readme) explains how.

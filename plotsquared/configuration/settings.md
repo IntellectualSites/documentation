@@ -113,9 +113,8 @@ enabled-components:
   component-presets: true
   # Enable per user locale
   per-user-locale: false
-  # The default locale. Before changing the language, make sure you downloaded the appropriate file and put it in the 'lang' folder.
-  # You can find additional translations here: https://intellectualsites.crowdin.com/plotsquared and download here
-  # https://github.com/IntellectualSites/Translations/tree/main/PlotSquared
+  # The default locale, for example 'de' or 'pt-BR'. Before changing the language, make sure you downloaded the appropriate file and put it in the 'lang' folder.
+  # You can find translations here: https://github.com/IntellectualSites/PlotSquared/tree/main/translations
   default-locale: "en"
   # Use UUID cache to complete usernames
   extended-username-completion: true
@@ -721,3 +720,17 @@ flags:
   # If "instabreak" should consider the used tool.
   instabreak-consider-tool: false
 ```
+
+## Translations
+
+All messages can be changed in `/plugins/PlotSquared/lang/messages_en.json`. To use another language:
+
+1. Download its file from the [translations](https://github.com/IntellectualSites/PlotSquared/tree/main/translations), for example `messages_de.json`, and put it in `/plugins/PlotSquared/lang`.
+2. Set `default-locale` to the language in the file name, for example `de` or `pt-BR`.
+3. Run `/plot reload` or restart the server.
+
+If you enable `per-user-locale`, players see the messages in the language of their Minecraft client if its file is in the `lang` folder, and in the `default-locale` otherwise. Only the language is compared, not the region. Rename files such as `messages_pt-BR.json` to `messages_pt.json` for this.
+
+To update a language, replace its file with the latest version. Keep a copy if you customized any messages.
+
+You can improve translations with a pull request. The [README](https://github.com/IntellectualSites/PlotSquared#translations) explains how.

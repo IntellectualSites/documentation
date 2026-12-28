@@ -12,5 +12,4 @@ FAVS supports newer versions of [Paper](https://papermc.io/) and keeps all featu
 * [Download FastAsyncVoxelSniper](https://modrinth.com/plugin/fastasyncvoxelsniper)
 * [Discord](https://discord.gg/intellectualsites)
 * [Issues & Features](https://github.com/IntellectualSites/FastAsyncVoxelSniper/issues)
-* [Translations](https://intellectualsites.crowdin.com/FastAsyncVoxelSniper/)
-* [Download Translations](https://github.com/IntellectualSites/Translations/tree/main/FastAsyncVoxelSniper)
+* [Translations](https://github.com/IntellectualSites/fastasyncvoxelsniper/tree/main/translations)

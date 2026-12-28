@@ -6,8 +6,7 @@
 * Support for Minecraft 1.21.9 and newer
 * Works with offline-mode servers
 * Is considered a world generator and is therefore supported by most world management tools, such as [MultiverseCore](https://www.spigotmc.org/resources/390)
-* [Community Translations](https://intellectualsites.crowdin.com/plotsquared)
-* [Translation Download](https://github.com/IntellectualSites/Translations/tree/main/PlotSquared)
+* [Community Translations](https://github.com/IntellectualSites/PlotSquared/tree/main/translations)
 * Fast [Discord](https://discord.gg/intellectualsites) support
 * Very popular among players
 

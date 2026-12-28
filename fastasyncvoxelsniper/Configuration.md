@@ -143,6 +143,12 @@ Some names differ from what you might expect:
 
 All messages can be changed in `/plugins/FastAsyncVoxelSniper/lang/strings.json`.
 
-To add a [translation](https://github.com/IntellectualSites/Translations/tree/main/FastAsyncVoxelSniper), place its `strings.json` in a folder with the language code, e.g. `/plugins/FastAsyncVoxelSniper/lang/de/strings.json`. Players see the messages in the language of their Minecraft client if a translation for it exists, and in English otherwise.
+To add a language, copy its folder from the [translations](https://github.com/IntellectualSites/fastasyncvoxelsniper/tree/main/translations), for example `de`, into `/plugins/FastAsyncVoxelSniper/lang`. The file is then at `/plugins/FastAsyncVoxelSniper/lang/de/strings.json`. Players see the messages in the language of their Minecraft client if it is installed, and in English otherwise.
+
+Every language file contains all messages. If you customized English ones, for example the prefix, change them in the language file too.
+
+To update a language, replace its file with the latest version. Keep a copy if you customized any messages.
 
 Restart the server to apply changes.
+
+You can improve translations with a pull request. The [README](https://github.com/IntellectualSites/fastasyncvoxelsniper/tree/main/translations#readme) explains how.
