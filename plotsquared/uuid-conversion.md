@@ -1,39 +1,33 @@
 ---
-description: The different methods of UUID storage in PlotSquared.
+description: How PlotSquared stores player UUIDs, and what to know before you change the mode.
 ---
 
-# UUID conversion
+# UUID modes
 
-## Introduction
+PlotSquared stores the owners, trusted players and members of a plot by their UUID. By default, it uses the UUID that the server gives the player, so you do not have to configure anything.
 
-This was added in version 2.10. UUID conversion allows you to switch between different methods of UUID storage on your server.
+## Modes
 
-### Offline - Mode
+The mode is set in the `uuid` section of the [`settings.yml`](configuration/settings.md). Restart the server after changing it.
 
-Will use the same UUID as an offline-mode server. The UUID will be based on the player name (case-sensitive).
+| Mode | `offline` | `force-lowercase` | UUID |
+| --- | --- | --- | --- |
+| Default | `false` | `false` | The UUID provided by the server |
+| Offline | `true` | `false` | Based on the player name, case-sensitive |
+| Lowercase | `true` | `true` | Based on the lowercase player name |
 
-### Lower - Mode
+With the default mode, the UUID comes from Mojang if `online-mode` is enabled in the `server.properties`. If it is disabled, the server creates the UUID from the player name.
 
-Offline mode but case-insensitive, as it gets the UUID from the lowercase username.
+## Using a proxy
 
-### Online - Mode
+If you use a proxy such as Velocity, set up [player information forwarding](https://docs.papermc.io/velocity/player-information-forwarding/). The server then receives the correct UUID from the proxy, and the default mode works.
 
-Use online-mode UUID provided by Mojang.
-
-{% hint style="danger" %}
-This mode will not work properly if you are using a pre-UUID version of Bukkit, or your server is set to offline mode. Please check your `server.properties` to be sure.
-{% endhint %}
-
-{% hint style="info" %}
-If you use a proxy server (e.g. BungeeCord or Waterfall) follow this documentation to forward the player-UUID. Then the PlotSquared online UUID mode works fine too.
-{% endhint %}
-
-## Usage
-
-A command is required to be executed in order to convert between methods of UUID storage.
+## Changing the mode
 
 {% hint style="danger" %}
-You are strongly advised to back up your database before a conversion. Plots may be lost if something goes wrong!
+PlotSquared does not convert existing plots. If the UUID of a player changes, they lose access to their plots, because the plots still belong to the old UUID. This also happens if you change `online-mode` or the forwarding of your proxy.
 {% endhint %}
 
-`/plot uuidconvert <mode>`
+The `/plot uuidconvert` command from older versions no longer exists. Choose the mode before players claim plots, and back up your [database](configuration/storage.md) before you change it on an existing server.
+
+To give a single plot to the new UUID of a player, stand on the plot and use `/plot setowner <player>`.

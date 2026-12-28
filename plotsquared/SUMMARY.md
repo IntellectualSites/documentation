@@ -18,7 +18,7 @@
 * [Plot chat](./plot-chat.md)
 * [Plot flags](./plot-flags.md)
 * [Plot membership tiers](./plot-membership-tiers.md)
-* [UUID conversion](./uuid-conversion.md)
+* [UUID modes](./uuid-conversion.md)
 * [Vanilla tags](./vanilla-tags.md)
 * [WorldEdit & FastAsyncWorldEdit features](./worldedit-features.md)
 
