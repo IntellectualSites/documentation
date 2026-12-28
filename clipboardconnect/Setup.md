@@ -43,7 +43,7 @@ services:
     image: redis:latest
     restart: always
     ports:
-      - "6379:6379"
+      - "127.0.0.1:6379:6379"
     volumes:
       - redis-data:/data
 

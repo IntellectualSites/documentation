@@ -1,5 +1,5 @@
 ---
-description: "Documentation for the Minecraft server plugins by IntellectualSites: FastAsyncWorldEdit, FastAsyncVoxelSniper, PlotSquared and ClipboardConnect."
+description: "Documentation for the Minecraft server plugins by IntellectualSites: FastAsyncWorldEdit, FastAsyncVoxelSniper and PlotSquared."
 ---
 
 # Home
@@ -21,7 +21,6 @@ From here, you can navigate to the project documentation of:
 - [FastAsyncWorldEdit](https://intellectualsites.gitbook.io/fastasyncworldedit/)
 - [FastAsyncVoxelSniper](https://intellectualsites.gitbook.io/fastasyncvoxelsniper/)
 - [PlotSquared](https://intellectualsites.gitbook.io/plotsquared/)
-- [ClipboardConnect](https://intellectualsites.gitbook.io/clipboard-connect/)
 
 ## Contributing
 

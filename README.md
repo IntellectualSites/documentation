@@ -14,6 +14,6 @@ This repository is separated into different folders representing the plugins we 
 - [FastAsyncWorldEdit](fastasyncworldedit)
 - [FastAsyncVoxelSniper](fastasyncvoxelsniper)
 - [PlotSquared](plotsquared)
-- [ClipboardConnect](clipboardconnect)
+- [ClipboardConnect](clipboardconnect) (no longer published on gitbook)
 
 and the [root](root) folder which builds the homepage available on https://intellectualsites.gitbook.io/.
