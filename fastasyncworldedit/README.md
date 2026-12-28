@@ -1,6 +1,6 @@
 # Home
 
-<figure><img src="https://raw.githubusercontent.com/IntellectualSites/Assets/main/plugins/FastAsyncWorldEdit/FastAsyncWorldEdit.svg" width="160px" alt="FastAsyncWorldEdit Logo" /></figure>
+<figure><img src="https://raw.githubusercontent.com/IntellectualSites/.github/main/assets/logos/FastAsyncWorldEdit.svg" width="160px" alt="FastAsyncWorldEdit Logo" /></figure>
 
 ## About the plugin
 

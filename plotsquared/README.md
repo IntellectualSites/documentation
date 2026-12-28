@@ -1,6 +1,6 @@
 # Home
 
-<figure><img src="https://raw.githubusercontent.com/IntellectualSites/Assets/main/plugins/PlotSquared/PlotSquared.svg" width="160px" alt="PlotSquared Logo" /></figure>
+<figure><img src="https://raw.githubusercontent.com/IntellectualSites/.github/main/assets/logos/PlotSquared.svg" width="160px" alt="PlotSquared Logo" /></figure>
 
 ## About the plugin
 
