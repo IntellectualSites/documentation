@@ -1,3 +1,7 @@
+---
+description: Create and restore backups of plots.
+---
+
 # Plot Backups
 
 ## Introduction

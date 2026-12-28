@@ -1,6 +1,10 @@
+---
+description: Admin, bypass and region permissions of FAWE.
+---
+
 # Permissions
 
-{% hint style="tip" %}
+{% hint style="success" %}
 The permissions of the commands are listed in the [WorldEdit documentation](https://worldedit.enginehub.org/en/latest/permissions/). For the commands that FAWE adds, see [Commands and Permissions](../main-commands-and-permissions.md).
 {% endhint %}
 

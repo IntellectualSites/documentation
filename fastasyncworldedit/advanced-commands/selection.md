@@ -1,3 +1,7 @@
+---
+description: Protect a region from your own edits with a global mask.
+---
+
 # Excluding a region from edits
 
 ## Introduction

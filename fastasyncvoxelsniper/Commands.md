@@ -1,3 +1,7 @@
+---
+description: Commands, performers and common brushes of FastAsyncVoxelSniper.
+---
+
 # VoxelSniper Commands
 
 ## VoxelSniper Default Commands

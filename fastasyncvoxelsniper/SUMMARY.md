@@ -1,5 +1,7 @@
 # Summary
 
+* [Home](README.md)
+
 ## Introduction
 
 * [Getting Started](./Getting-Started.md)

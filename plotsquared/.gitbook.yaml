@@ -1,0 +1,15 @@
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
+redirects:
+  # Renamed configuration pages
+  configuration/settings.yml: configuration/settings.md
+  configuration/storage.yml: configuration/storage.md
+  configuration/worlds.yml: configuration/worlds.md
+
+  # Renamed changelog
+  old/spigot-changelog-v4----v5: old/spigot-changelog-v4-and-v5.md
+  old-changelogs/spigot-changelog-v4----v5: old/spigot-changelog-v4-and-v5.md

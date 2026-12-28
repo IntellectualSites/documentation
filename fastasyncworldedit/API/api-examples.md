@@ -1,3 +1,7 @@
+---
+description: Code examples for what FAWE adds to the WorldEdit API.
+---
+
 # API Examples
 
 These examples show what FAWE adds to the API of WorldEdit. They assume that you have [set up the dependency](api-usage.md#maven-and-gradle-examples) and that FAWE is enabled. For everything that works the same in both, see the [WorldEdit API documentation](https://worldedit.enginehub.org/en/latest/api/index.html).

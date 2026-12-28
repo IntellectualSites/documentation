@@ -1,3 +1,7 @@
+---
+description: Create single plots in worlds that are not plot worlds.
+---
+
 # Single Plot Area
 
 This feature was added in PlotSquared v5.12.0 and allows you to create plots one by one inside of ordinary (not a plot world) worlds. The process is quite simple:

@@ -1,10 +1,14 @@
+---
+description: Customize the roads between plots with a schematic.
+---
+
 # Plotworld Road Schematic
 
 ## Introduction
 
 PlotSquared allows you to customize **the road between the plots** with predefined schematics.
 
-{% hint style="tip" %}
+{% hint style="success" %}
 The road-schematics only affect the road of the plotworld. Not the plot itself. For instructions on how to set up plot-schematics, see the articles [Plot Schematic on Generation](../schematics/schematic-generation.md) and [Plot Schematic on Claim](../schematics/schematic-on-claim.md).
 {% endhint %}
 

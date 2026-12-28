@@ -1,3 +1,7 @@
+---
+description: Configure PlotSquared to work with ChestShop and other sign plugins.
+---
+
 # ChestShop Compatibility
 
 ## Usage

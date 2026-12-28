@@ -1,5 +1,7 @@
 # Summary
 
+* [Home](README.md)
+
 ## Getting started
 
 * [Installation](installation/installation.md)
@@ -16,7 +18,7 @@
 
 ## Commands in Detail
 
-* [Command Syntax and List](commands/commands.md)
+* [Command Syntax](commands/commands.md)
 * [Basic Commands](commands/basic-commands/basic-commands.md)
 * [Selection Commands](commands/selection/selection.md)
 * [Administrative Commands](commands/administrative/administrative.md)

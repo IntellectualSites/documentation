@@ -1,3 +1,7 @@
+---
+description: Commands for server administrators, such as reloading FAWE and creating debug pastes.
+---
+
 # Administrative Commands
 
 ## Version
@@ -63,7 +67,7 @@ Generate and upload basic server information, the last server-log and snapshots 
 https://athion.net/ISPaster/paste for faster technical support. This information is important for identifying customer 
 mistakes or technical problems and replicating bugs.
 
-{% hint style="tip" %}
+{% hint style="success" %}
 To minimize the publication of personal data from your players and to exclude dependency problems with other external plugins from the beginning, the final bug test and `/fawe debugpaste` output should be from a test server.
 {% endhint %}
 

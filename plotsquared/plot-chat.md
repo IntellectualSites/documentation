@@ -1,3 +1,7 @@
+---
+description: Limit chat messages to the players on the same plot.
+---
+
 # Plot Chat
 
 ## Introduction

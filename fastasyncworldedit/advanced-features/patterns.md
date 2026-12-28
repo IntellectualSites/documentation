@@ -1,3 +1,7 @@
+---
+description: Patterns that FAWE adds to decide which blocks are placed.
+---
+
 # Patterns
 
 A pattern decides which blocks are placed, e.g. in `//set <pattern>` or `/material <pattern>`. The basics and the common patterns are documented by WorldEdit: [WorldEdit patterns](https://worldedit.enginehub.org/en/latest/usage/general/patterns/).

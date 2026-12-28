@@ -1,3 +1,7 @@
+---
+description: Use several weighted blocks for each component of a plot.
+---
+
 # Block Buckets
 
 ## Introduction

@@ -1,3 +1,7 @@
+---
+description: Bundled permissions for ClipboardConnect users and admins.
+---
+
 # Permission Packs
 
 ## Introduction

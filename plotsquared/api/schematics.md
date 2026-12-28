@@ -1,3 +1,7 @@
+---
+description: Load, paste and save schematics with the PlotSquared API.
+---
+
 # Working with schematics
 
 `SchematicHandler` loads, pastes and saves schematics:

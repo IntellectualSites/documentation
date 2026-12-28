@@ -1,3 +1,7 @@
+---
+description: An overview of what PlotSquared supports and offers.
+---
+
 # Why should you switch to PlotSquared?
 
 ## Support

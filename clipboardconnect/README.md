@@ -1,3 +1,7 @@
+---
+description: ClipboardConnect synchronizes WorldEdit clipboards across multiple Minecraft servers using Redis.
+---
+
 # Home
 
 ![ClipboardConnect Logo](./images/clipboard-connect.webp)

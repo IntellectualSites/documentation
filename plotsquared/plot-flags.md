@@ -1,3 +1,7 @@
+---
+description: All plot flags and how to set them.
+---
+
 # Plot flags
 
 ## Introduction

@@ -1,3 +1,7 @@
+---
+description: Permissions that let admins bypass the restrictions of PlotSquared.
+---
+
 # Bypass Permissions
 
 ## Introduction

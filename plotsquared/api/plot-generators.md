@@ -1,3 +1,7 @@
+---
+description: Create plot worlds with your own terrain.
+---
+
 # Custom plot generators
 
 A plot generator defines what a plot world looks like, and where its plots are. You need one if the [world configuration](../configuration/worlds.md) and [road schematics](../schematics/road-schematic.md) can't do what you want.

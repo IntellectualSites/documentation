@@ -1,3 +1,7 @@
+---
+description: Utility brushes, such as the ruler.
+---
+
 # Tool brushes
 
 {% hint style="info" %}

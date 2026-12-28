@@ -1,3 +1,7 @@
+---
+description: Configure the Redis connection of ClipboardConnect.
+---
+
 # redis.yml
 
 ## Introduction

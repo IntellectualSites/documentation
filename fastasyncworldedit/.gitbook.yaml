@@ -11,3 +11,38 @@ redirects:
   command-utilities/selection: advanced-commands/selection.md
   command-utilities/patterns: advanced-features/patterns.md
   command-utilities/transforms: advanced-features/transforms.md
+
+  # Pages moved from the root of the space
+  analysis: commands/analysis/analysis.md
+  biomes: commands/biomes.md
+  geometry: commands/geometry.md
+  nature: commands/nature.md
+  navigation: commands/navigation/navigation.md
+  selection: commands/selection/selection.md
+  permissions: permission/permissions.md
+  main-commands-and-permissions: main-commands-and-permissions.md
+
+  # Pages moved from "Features" to "Commands in Detail"
+  features/analysis: commands/analysis/analysis.md
+  features/biomes: commands/biomes.md
+  features/geometry: commands/geometry.md
+  features/nature: commands/nature.md
+  features/navigation: commands/navigation/navigation.md
+
+  # Pages moved from "Basic Commands"
+  basic-commands/analysis: commands/analysis/analysis.md
+  basic-commands/biomes: commands/biomes.md
+  basic-commands/geometry: commands/geometry.md
+  basic-commands/nature: commands/nature.md
+  basic-commands/navigation: commands/navigation/navigation.md
+  basic-commands/brushes: advanced-features/brushes.md
+  basic-commands/main-commands-and-permissions: main-commands-and-permissions.md
+  basic-commands/selection: commands/selection/selection.md
+
+  # Permissions moved to "Customization"
+  command-utilities/permissions: permission/permissions.md
+  configuration/permissions: permission/permissions.md
+
+  # Fixed typo in the path
+  commands-in-detail/basic-commends: commands/basic-commands/basic-commands.md
+  commands/basic-commends/basic-commends: commands/basic-commands/basic-commands.md

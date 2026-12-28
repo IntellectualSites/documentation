@@ -1,5 +1,7 @@
 # Summary​
 
+* [Home](README.md)
+
 ## Getting Started
 
 * [Why should you switch to PlotSquared?](./why-plotsquared.md)

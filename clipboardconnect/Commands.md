@@ -1,3 +1,7 @@
+---
+description: Commands, aliases and permissions of ClipboardConnect.
+---
+
 # These are the Clipboard Connect commands
 ## Clipboard Connect Commands
 

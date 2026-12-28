@@ -1,3 +1,7 @@
+---
+description: FastAsyncWorldEdit is a fork of WorldEdit with speed and memory improvements and more features.
+---
+
 # Home
 
 <figure><img src="https://raw.githubusercontent.com/IntellectualSites/.github/main/assets/logos/FastAsyncWorldEdit.svg" width="160px" alt="FastAsyncWorldEdit Logo" /></figure>

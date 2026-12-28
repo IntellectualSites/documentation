@@ -1,3 +1,7 @@
+---
+description: Permissions for the tools, commands and brushes of FastAsyncVoxelSniper.
+---
+
 # Permissions
 
 Without a permission plugin, only operators have these permissions.

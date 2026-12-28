@@ -1,3 +1,7 @@
+---
+description: Install FAWE and learn which region protection plugins it supports.
+---
+
 # Installation
 
 ## Initial Setup
@@ -27,7 +31,7 @@ The following region restriction plugins are supported natively by us. Other thi
 * [Towny](https://www.spigotmc.org/resources/72694)
 * [WorldGuard](https://dev.bukkit.org/projects/worldguard)
 
-{% hint style="tip" %}
+{% hint style="success" %}
 This can be disabled in the config or bypassed with the `/wea` command or the `fawe.bypass` permission.
 {% endhint %}
 
@@ -40,6 +44,6 @@ We also offer an asynchronous version of VoxelSniper that follows the restrictio
 
 Enable `use-disk` and `use-database` in the `config.yml` to use the built-in FAWE logging / rollback.
 
-{% hint style="tip" %}
+{% hint style="success" %}
 It is safe to give normal players access to FAWE rollback. To bypass logging use `//fast`.
 {% endhint %}

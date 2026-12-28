@@ -1,3 +1,7 @@
+---
+description: The settings.yml, the main settings file of PlotSquared.
+---
+
 # General Settings
 
 ## Introduction

@@ -1,3 +1,7 @@
+---
+description: How PlotSquared restricts WorldEdit and FAWE to plots.
+---
+
 # WorldEdit & FAWE features
 
 {% hint style="info" %}

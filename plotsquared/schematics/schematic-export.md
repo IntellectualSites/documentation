@@ -1,3 +1,7 @@
+---
+description: Export plots as schematics to a directory of your choice.
+---
+
 # Schematic export
 
 ## Step 1: Choosing a directory

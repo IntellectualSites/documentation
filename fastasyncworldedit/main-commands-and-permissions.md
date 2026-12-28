@@ -1,3 +1,7 @@
+---
+description: All commands that FAWE adds or changes, with their permissions.
+---
+
 # Commands and Permissions
 
 FAWE includes the commands of WorldEdit, and most of them work the same way. They are documented by WorldEdit:
@@ -81,7 +85,7 @@ Aliases: `//worldeditregion`, `//select`
 *Perm*: `worldedit.report`, `worldedit.debugpaste`  
 *Desc*: Upload the latest server log and the FAWE configuration to https://athion.net/ISPaster/paste. Include the link when you ask for support or report a bug. This replaces `/worldedit report`.
 
-{% hint style="tip" %}
+{% hint style="success" %}
 Reproduce the problem on a test server and create the paste there. This keeps the data of your players out of it, and rules out problems with other plugins.
 {% endhint %}
 

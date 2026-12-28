@@ -1,3 +1,7 @@
+---
+description: Bundled permissions to assign instead of many single ones.
+---
+
 # Permission Packs
 
 ## Introduction

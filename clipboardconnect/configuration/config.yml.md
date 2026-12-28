@@ -1,3 +1,7 @@
+---
+description: Set the server name and how long clipboards are kept.
+---
+
 # config.yml
 
 ## Introduction

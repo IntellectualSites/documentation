@@ -1,10 +1,14 @@
+---
+description: Place a schematic when a player claims a plot.
+---
+
 # Plot Schematic on Claim
 
 ## Introduction
 
 With PlotSquared, you can generate a predefined plot-schematic when a player gets a new plot (`/plot claim`, `/plot auto`, ...).
 
-{% hint style="tip" %}
+{% hint style="success" %}
 The plot-schematics only affect the plot itself. For instructions on how to set up road-schematics for the plotworld, see the article [Plotworld Road Schematic](../schematics/road-schematic.md).
 {% endhint %}
 
@@ -38,6 +42,6 @@ schematics:
 
 You can use the same schematic for more than one plotworld.
 
-{% hint style="tip" %}
+{% hint style="success" %}
 If you activated the `specify_on_claim` option in the `worlds.yml`, the user can define a plot-schematic with the claim-command.
 {% endhint %}

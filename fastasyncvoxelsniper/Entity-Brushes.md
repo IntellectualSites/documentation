@@ -1,3 +1,7 @@
+---
+description: Brushes that spawn, remove or affect entities.
+---
+
 # Entity Brushes
 
 {% hint style="info" %}

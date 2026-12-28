@@ -1,3 +1,7 @@
+---
+description: Read, set and create plot flags.
+---
+
 # API Flag Documentation
 
 ## Introduction

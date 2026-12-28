@@ -1,3 +1,7 @@
+---
+description: FastAsyncVoxelSniper is a maintained fork of VoxelSniper for newer versions of Paper.
+---
+
 # Home
 
 ![FastAsyncVoxelSniper Logo](./images/FAVS-Logo_160px.webp)

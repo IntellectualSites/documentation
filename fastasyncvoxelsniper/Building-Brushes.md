@@ -1,3 +1,7 @@
+---
+description: Brushes that help with building, such as the shell brushes.
+---
+
 # Building Brushes
 
 {% hint style="info" %}

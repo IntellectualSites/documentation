@@ -1,3 +1,7 @@
+---
+description: Listen to, modify and cancel PlotSquared events.
+---
+
 # Event API
 
 ## Introduction

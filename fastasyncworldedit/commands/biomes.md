@@ -1,3 +1,7 @@
+---
+description: List, inspect and set biomes.
+---
+
 # Biome Commands
 
 ## Biomelist

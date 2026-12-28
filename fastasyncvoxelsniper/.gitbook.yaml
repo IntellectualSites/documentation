@@ -1,0 +1,10 @@
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
+redirects:
+  # "Deity Brushes" were renamed to "Entity Brushes"
+  deity-brushes: Entity-Brushes.md
+  brushes/deity-brushes: Entity-Brushes.md

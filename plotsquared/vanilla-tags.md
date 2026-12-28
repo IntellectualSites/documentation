@@ -1,3 +1,7 @@
+---
+description: Use Minecraft tags in plot flags that accept block types.
+---
+
 # Vanilla Tags
 
 ## What are "Tags"?

@@ -1,3 +1,7 @@
+---
+description: Show claimed plots on your Dynmap web map.
+---
+
 # Plot2Dynmap
 
 ## Introduction

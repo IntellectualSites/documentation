@@ -1,3 +1,7 @@
+---
+description: Brushes for trees and other parts of the environment.
+---
+
 # Environment brushes
 ## The Tree Brush
 **/b t [treetype]**: The tree brush plants a tree onto the block  clicked. The block must be able to support Minecraft's in-game tree-growth mechanics, so it must not be covered. You can specify which  tree type you wish. The available tree types can be listed with **/b t list**.

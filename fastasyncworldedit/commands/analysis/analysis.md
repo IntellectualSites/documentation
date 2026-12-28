@@ -1,3 +1,7 @@
+---
+description: Inspect blocks, chunks and selections.
+---
+
 # Analysis Commands
 
 ## Nbtinfo
@@ -25,7 +29,7 @@ With this command, you get information about the [chunk](https://minecraft.wiki/
 
 More information regarding the Region file format can be found [here](https://minecraft.wiki/w/Region_file_format).
 
-{% hint style="tip" %}
+{% hint style="success" %}
 With the client shortcut `F3 + G`, you see the chunk border.
 {% endhint %}
 

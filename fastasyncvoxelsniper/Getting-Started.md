@@ -1,3 +1,7 @@
+---
+description: Install FastAsyncVoxelSniper and use your first brush.
+---
+
 # Getting Started
 
 ## Requirements

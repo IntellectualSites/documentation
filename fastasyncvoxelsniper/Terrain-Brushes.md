@@ -1,3 +1,7 @@
+---
+description: Brushes that shape terrain and change biomes.
+---
+
 # Terrain Brushes
 
 {% hint style="info" %}

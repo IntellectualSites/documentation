@@ -1,10 +1,14 @@
+---
+description: Place a schematic in every plot when the world is generated.
+---
+
 # Plot Schematic on Generation
 
 ## Introduction
 
 PlotSquared allows you to place a predefined schematic **in each plot** when generating the world.
 
-{% hint style="tip" %}
+{% hint style="success" %}
 The plot-schematics only affect the plot itself. For instructions on how to set up road-schematics for the plotworld, see the article [Plotworld Road Schematic](../schematics/road-schematic.md).
 {% endhint %}
 

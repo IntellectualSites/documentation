@@ -1,3 +1,7 @@
+---
+description: Offer presets for plot components that players apply in a GUI.
+---
+
 # Plot component presets
 
 ## Introduction

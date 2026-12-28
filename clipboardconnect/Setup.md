@@ -1,3 +1,7 @@
+---
+description: Set up Redis and connect ClipboardConnect to it.
+---
+
 # Comprehensive Setup Guide for Clipboard Connect with Redis on Docker
 ## Introduction
 This guide provides detailed steps for setting up the Clipboard Connect plugin for Minecraft with Redis. Choose from several setup options, with a preference for the automated setup process using Docker Compose.

@@ -1,3 +1,7 @@
+---
+description: Get help and confirm large edits.
+---
+
 # Basic Commands
 
 ## Help

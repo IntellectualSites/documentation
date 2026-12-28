@@ -1,3 +1,7 @@
+---
+description: The different methods of UUID storage in PlotSquared.
+---
+
 # UUID conversion
 
 ## Introduction

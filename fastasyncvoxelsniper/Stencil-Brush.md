@@ -1,3 +1,7 @@
+---
+description: Save an area as a stencil and paste it with a brush.
+---
+
 # Stencil Brush
 
 Stencil works similarly to schematics, you select an area, save it and later load it and paste it. By default, the max size of a saved stencil is 50,000 blocks. It can be changed with `default-max-save-volume` in the `config.yml`.

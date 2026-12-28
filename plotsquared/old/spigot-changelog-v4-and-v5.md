@@ -1,3 +1,7 @@
+---
+description: Changes in PlotSquared v4 and v5 as published on SpigotMC.
+---
+
 # Spigot Changelog from v4 and v5
 
 ## New PlotSquared features since 5.1+

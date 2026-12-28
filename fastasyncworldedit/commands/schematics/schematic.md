@@ -1,3 +1,7 @@
+---
+description: List and move schematics.
+---
+
 # Schematic Commands
 
 FAWE allows you to copy built content and save it as separate files so that it can be transferred to other computers 

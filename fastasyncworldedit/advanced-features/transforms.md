@@ -1,3 +1,7 @@
+---
+description: Modify where and how a brush or edit changes blocks.
+---
+
 # Transforms
 
 ## Introduction

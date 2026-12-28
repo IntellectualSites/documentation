@@ -1,3 +1,7 @@
+---
+description: Use and configure the tool items of FAWE.
+---
+
 # Tool Item
 
 ## Navigation Tool Item

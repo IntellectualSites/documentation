@@ -1,3 +1,7 @@
+---
+description: Brushes that place blocks in a specific shape.
+---
+
 # Shape Brushes
 
 These brushes place blocks in a specific shape. Unless noted otherwise, they use the [performer](./Commands.md#performer) set with `/p`, the block set with `/v`, and the brush size set with `/b [size]`.

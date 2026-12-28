@@ -1,3 +1,7 @@
+---
+description: The storage.yml, the database settings of PlotSquared.
+---
+
 # Storage Configuration
 
 ## Introduction

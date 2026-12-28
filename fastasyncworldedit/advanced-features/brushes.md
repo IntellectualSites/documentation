@@ -1,3 +1,7 @@
+---
+description: Bind brushes to items and build from far away.
+---
+
 # Brushes
 
 ## Introduction

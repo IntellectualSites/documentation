@@ -1,3 +1,7 @@
+---
+description: Limit and reduce the size of your plot world.
+---
+
 # World reduction
 
 With the following features, you can limit and reduce the size of your plotworld to save performance, memory and prevent an unattractive, endless plotworld with lots of unused space.

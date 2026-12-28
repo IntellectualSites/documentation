@@ -1,3 +1,7 @@
+---
+description: Masks that FAWE adds to restrict which blocks an edit changes.
+---
+
 # Masks
 
 A mask restricts which blocks are changed by an edit. The basics and the common masks are documented by WorldEdit: [WorldEdit masks](https://worldedit.enginehub.org/en/latest/usage/general/masks/).

@@ -1,3 +1,7 @@
+---
+description: Code examples for players, plots, members, messages and placeholders.
+---
+
 # API Examples
 
 These examples assume that you have [set up the dependency](api-documentation.md#maven-and-gradle-examples) and that PlotSquared is enabled.

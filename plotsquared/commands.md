@@ -1,3 +1,7 @@
+---
+description: All PlotSquared commands with their syntax, aliases and permissions.
+---
+
 # Commands
 
 ## Introduction

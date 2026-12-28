@@ -1,3 +1,7 @@
+---
+description: What to check when updating a PlotSquared server from Minecraft 1.12 to 1.13.
+---
+
 # Updating from 1.12 to 1.13
 
 ## Updating to 1.13

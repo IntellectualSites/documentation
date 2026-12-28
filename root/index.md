@@ -1,6 +1,12 @@
+---
+description: "Documentation for the Minecraft server plugins by IntellectualSites: FastAsyncWorldEdit, FastAsyncVoxelSniper, PlotSquared and ClipboardConnect."
+---
+
+# Home
+
 Welcome to the official documentation of **IntellectualSites**.
 
-# About
+## About
 
 IntellectualSites is an open source organization that develops game modifications for Minecraft servers.
 

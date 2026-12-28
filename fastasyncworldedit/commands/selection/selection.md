@@ -1,3 +1,7 @@
+---
+description: Create, resize and change selections.
+---
+
 # Selection Commands
 
 ## Sel
@@ -148,7 +152,7 @@ _Secondary:_
 
 - To define your target direction, look to the direction or use the `direction` argument.
 
-{% hint style="tip" %}
+{% hint style="success" %}
 You can find the list of valid direction arguments [here](../commands.md#direction-argument).
 {% endhint %}
 
@@ -224,7 +228,7 @@ _Primary:_
 - With the `amount` argument, you specify the number of blocks by which the selection is decreased.
 - To define your target direction, look to the direction or use the `direction` argument.
 
-{% hint style="tip" %}
+{% hint style="success" %}
 You can find the list of valid direction arguments [here](../commands.md#direction-argument).
 {% endhint %}
 
@@ -255,7 +259,7 @@ _Primary:_
 - To define your target direction, look to the direction or use the `direction` argument.
 - With `vert` as the amount, the selection is expanded vertically over the full height of the world.
 
-{% hint style="tip" %}
+{% hint style="success" %}
 You can find the list of valid direction arguments [here](../commands.md#direction-argument).
 {% endhint %}
 

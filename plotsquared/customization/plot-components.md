@@ -1,3 +1,7 @@
+---
+description: Change the blocks, biome, alias and home of a plot.
+---
+
 # Plot components
 
 ## Introduction

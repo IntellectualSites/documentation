@@ -1,3 +1,7 @@
+---
+description: Process chunks as they are loaded and saved to limit what they contain.
+---
+
 # Chunk processor
 
 ## Introduction
@@ -58,7 +62,7 @@ Don't use negative values up to version 7.7.0. They delete tile entities and ent
 
 When the chunk processor is activated, players will not be able to use tile entities as a part of the plot components when using `/plot set`.
 
-{% hint style="tip" %}
+{% hint style="success" %}
 If using Paper, you may also enable `tile-entity-check` under the paper components. This will prevent players from placing new tile entities when the tile entity limit has been reached in that particular chunk.
 {% endhint %}
 

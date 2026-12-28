@@ -1,3 +1,7 @@
+---
+description: Brushes and features that are not included in FastAsyncVoxelSniper yet.
+---
+
 # Brushes and Features in Development
 
 ## Coast creation Brush

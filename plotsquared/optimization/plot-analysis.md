@@ -1,3 +1,7 @@
+---
+description: Rate the quality of plots to decide which expired plots are cleared.
+---
+
 # Plot analysis
 
 ## Introduction

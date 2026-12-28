@@ -1,3 +1,7 @@
+---
+description: Hide plots from other players.
+---
+
 # PlotHider
 
 ## Introduction

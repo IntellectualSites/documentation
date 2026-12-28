@@ -1,3 +1,7 @@
+---
+description: PlotSquared is a land and world management plugin for Minecraft servers.
+---
+
 # Home
 
 <figure><img src="https://raw.githubusercontent.com/IntellectualSites/.github/main/assets/logos/PlotSquared.svg" width="160px" alt="PlotSquared Logo" /></figure>
@@ -16,7 +20,7 @@ Whilst we provide a whole load of unique features, the biggest focus is to provi
 * [Project on GitHub](https://github.com/IntellectualSites/PlotSquared)
 
 
-{% hint style="tip" %}
+{% hint style="success" %}
 Learn more about the [advantages of PlotSquared](why-plotsquared.md).
 {% endhint %}
 

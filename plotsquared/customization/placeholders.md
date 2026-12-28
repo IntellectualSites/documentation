@@ -1,3 +1,7 @@
+---
+description: Show plot information in other plugins with placeholders.
+---
+
 # Placeholders
 
 ## Introduction
@@ -37,7 +41,7 @@ If you're using **EssentialsChat** and **PlaceholderAPI**, you must install [Cha
 
 ## PlotSquared placeholders
 
-{% hint style="tip" %}
+{% hint style="success" %}
 If you think a placeholder for PlotSquared should be added, then please [raise an issue here](https://github.com/IntellectualSites/PlotSquared/issues/new/choose).
 {% endhint %}
 

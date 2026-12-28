@@ -1,3 +1,7 @@
+---
+description: Install PlotSquared, configure its database and create a plot world.
+---
+
 # Installation
 
 ## Initial Setup
@@ -20,7 +24,7 @@ This section explains how to configure PlotSquared database access.
 
 PlotSquared allows the database types "MYSQL" and "SQLite". If you don't know the difference of both systems you can find a short comparison [in this article](https://dzone.com/articles/sqlite-vs-mysql).
 
-{% hint style="tip" %}
+{% hint style="success" %}
 You can convert to MySQL/SQLite at any time using the `/plot database` command.
 {% endhint %}
 

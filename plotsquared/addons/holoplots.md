@@ -1,3 +1,7 @@
+---
+description: Show holograms at the signs of claimed plots.
+---
+
 # HoloPlots
 
 ## Introduction

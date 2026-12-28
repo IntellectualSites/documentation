@@ -1,3 +1,7 @@
+---
+description: Teleport through walls, between floors and to blocks.
+---
+
 # Navigation Commands
 
 ## Jumpto

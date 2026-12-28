@@ -1,3 +1,7 @@
+---
+description: The membership tiers of a plot and what they allow.
+---
+
 # Plot membership tiers
 
 ## Introduction

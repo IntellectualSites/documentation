@@ -1,3 +1,7 @@
+---
+description: Add PlotSquared as a dependency and access its API.
+---
+
 # API Documentation
 
 This page covers how to depend on PlotSquared and how to access its API. The other pages build on it:
@@ -15,7 +19,7 @@ Further resources:
 
 ## Maven & Gradle Examples
 
-{% hint style="tip" %}
+{% hint style="success" %}
 Gradle is the recommended build tool when working with the PlotSquared API. Ensure the [toolchain](https://docs.gradle.org/current/userguide/toolchains.html) points to Java 21 or higher, Gradle can't resolve the PlotSquared artifacts otherwise.
 {% endhint %}
 
@@ -267,7 +271,7 @@ These addons are maintained by us and show how the API is used in practice:
 * [Plot2Dynmap](https://github.com/IntellectualSites/Plot2Dynmap): Reads plots and their flags
 * [PlotHider](https://github.com/IntellectualSites/PlotHider): Adds a custom flag with translatable messages
 
-{% hint style="tip" %}
+{% hint style="success" %}
 If you have made a tutorial, or an addon for PlotSquared, and want us to link it here, please create an issue. We'd really appreciate it!
 {% endhint %}
 

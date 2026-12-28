@@ -1,3 +1,7 @@
+---
+description: Add FAWE as a dependency with Gradle or Maven.
+---
+
 # API Usage
 
 ## Maven & Gradle Examples

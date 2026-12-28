@@ -1,3 +1,7 @@
+---
+description: Fill holes and remove blocks near you.
+---
+
 # Geometry Commands
 
 ## Fill

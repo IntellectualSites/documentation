@@ -1,3 +1,7 @@
+---
+description: Settings in the config.yml of FastAsyncVoxelSniper.
+---
+
 # Configuration
 
 *Located in:* `/plugins/FastAsyncVoxelSniper/config.yml`

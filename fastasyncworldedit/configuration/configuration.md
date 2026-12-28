@@ -1,3 +1,7 @@
+---
+description: Tune the settings in the config.yml of FAWE for your server.
+---
+
 # Configuration
 
 ## Introduction

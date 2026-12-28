@@ -1,3 +1,7 @@
+---
+description: Changelogs of older PlotSquared versions.
+---
+
 # Changelog (old)
 
 ## Introduction
@@ -157,10 +161,10 @@ If you have extremely big plots (>200 blocks in width) you should probably disab
 
 *New Features*:
 
-* Added plot backups https://wiki.intellectualsites.com/en/plotsquared/backups
+* Added plot backups
 * Added a `keep-inventory` flag
 * Added a way to disable certain blocks from being used in `/plot set` (in settings.yml) (https://i.imgur.com/pO0grZd.png). By default this includes: https://pastie.io/qhceln.txt
-* Added a new wiki page for `/plot set`: https://wiki.intellectualsites.com/en/plotsquared/plot-settings
+* Added a new wiki page for `/plot set`
 * Added command completions for `/plot set`: https://i.imgur.com/kNz3zks.png
 * Added updated French translations
 
@@ -172,7 +176,7 @@ If you have extremely big plots (>200 blocks in width) you should probably disab
 
 ## v5.11.1
 
-This update focuses a lot on the chunk processor and I have therefore updated its wiki page: https://wiki.intellectualsites.com/en/plotsquared/optimization/chunk-processor. This system is quite handy if your server suffers from large tile entity counts, and now it now works properly again.
+This update focuses a lot on the chunk processor and I have therefore updated its wiki page. This system is quite handy if your server suffers from large tile entity counts, and now it now works properly again.
 
 *Additions*:
 
@@ -247,7 +251,7 @@ This also means that you can add people to plots, make them owners etc, even if 
 
 ### Changes
 
-* Switched issue tracker. We now use [YouTrack](https://issues.intellectualsites.com/projects/ps).
+* Switched issue tracker. We now use YouTrack.
 * PlotSquared will now register itself in `bukkit.yml`, which should resolve issue where worlds were not recognized as plot worlds.
 * Make large operations less prone to crash the server.
 * Moved the cuboid operation method, this now means that FAWE can take control of operations like `/plot set`.
@@ -260,10 +264,10 @@ This also means that you can add people to plots, make them owners etc, even if 
 ### Fixes
 
 * Fixed issues with schematic saving ([#2836](https://github.com/IntellectualSites/PlotSquared/commit/d5d18a60fb68e95115a1f8678043e6f01a76d328)).
-* Fixed an issue where plot chat was not send to actor when plot chat spy activated ([#PS-7](https://issues.intellectualsites.com/issue/PS-7)).
+* Fixed an issue where plot chat was not send to actor when plot chat spy activated (#PS-7).
 * As a consequence of the new UUID system, "unknown" should not be an issue anymore.
 * Fixed issues where visit would bring you to the wrong player's plot.
-* Fixed an issue where merging plots would generate the plot blocks on road height instead of plot height ([#PS-46](https://issues.intellectualsites.com/issue/PS-46))
+* Fixed an issue where merging plots would generate the plot blocks on road height instead of plot height (#PS-46)
 * Correct the the keep-commands sent during expiration.
 
 ## v5.12.1
@@ -301,7 +305,7 @@ https://www.spigotmc.org/resources/plotsquared-v5.77506/update?update=346686
 * `/plot visit` and `/plot home` where split up in two different commands. (You can now teleport to your 12384th plot without any issues)
 * `/plot visit` and `/plot home` now have separate permission nodes: `plots.visit` and `plots.home`.
 
-**TIP:** Check the new syntax: [/p home](https://wiki.intellectualsites.com/en/plotsquared/commands-and-permissions#home) and [/p visit](https://wiki.intellectualsites.com/en/plotsquared/commands-and-permissions#visit). The new placeholders are described at [here](https://wiki.intellectualsites.com/en/plotsquared/placeholders).
+**TIP:** Check the new syntax: /p home and /p visit. The new placeholders are described on the wiki.
 
 *Fixes*:
 
@@ -309,9 +313,9 @@ https://www.spigotmc.org/resources/plotsquared-v5.77506/update?update=346686
 * Fixed an issue where numbers were sometimes parsed as usernames when they shouldn't be.
 * Fixed "Not a valid plot ID" being sent twice
 * Fixed "invalid player" message on /plot kick
-* Fixed world border update on Plot#claim [[PS-13](https://issues.intellectualsites.com/issue/PS-13)]
+* Fixed world border update on Plot#claim [PS-13]
 * Fixed an issue with plot backups
-* Fixed incorrect biome data for road intersections [[PS-50](https://issues.intellectualsites.com/issue/PS-50)]
+* Fixed incorrect biome data for road intersections [PS-50]
 * Fixed incorrect /plot alias tab completion
 
 If you are experiencing constant rain on 1.16.1 in your plot worlds, update your SpigotMC build (or derivatives). This refers to an issue on Spigot's end [[SPIGOT-5849](https://hub.spigotmc.org/jira/browse/SPIGOT-5849)] which has been fixed by now.
@@ -348,7 +352,7 @@ If you are experiencing constant rain on 1.16.1 in your plot worlds, update your
 *Fixes*:
 
 * Fixed paste on top of road schematics
-* Fixed `/plot target nearest` [[PS-74](https://issues.intellectualsites.com/issue/PS-74)]
+* Fixed `/plot target nearest` [PS-74]
 
 *Changes*:
 
@@ -369,8 +373,8 @@ The coordinator takes in collection of chunk coordinates, loads them and allows 
 *Fixes*:
 
 * Fixed the redstone flag on roads
-* Fixed `misc_spawn_unowned` in the worlds.yml [[PS-81](https://issues.intellectualsites.com/issue/PS-81)]
-* Fixed `use` flag when applied to the road [[PS-95](https://issues.intellectualsites.com/issue/PS-95)]
+* Fixed `misc_spawn_unowned` in the worlds.yml [PS-81]
+* Fixed `use` flag when applied to the road [PS-95]
 * Fixed dupe on death when using the `keep-inventory` flag.
 * Fixed pve against animals on other plots and roads
 
@@ -394,7 +398,7 @@ The coordinator takes in collection of chunk coordinates, loads them and allows 
 * Fixed an OfflinePlayerUtil breakaged caused by NMS Changes
 * Fixed an issue where visiting merged plots with multiple owners didn't work properly.
 * Fixed `/plot trust` and `/plot add` not displaying a message when trying to add or trust the plot owner.
-* Fixed block ignition not being denied by default [[PS-114](https://issues.intellectualsites.com/issue/PS-114)]
+* Fixed block ignition not being denied by default [PS-114]
 * Fixed signs not being generated by default
 
 *Additions*:
@@ -408,16 +412,16 @@ If you are using FAWE, update your FAWE build from here: https://ci.athion.net/j
 
 *Fixes*:
 
-* Fixed validations of plot aliases with offline players [[PS-126](https://issues.intellectualsites.com/issue/PS-126)]
-* Fixed TileState checks on 1.13.2 [[PS-122](https://issues.intellectualsites.com/issue/PS-122)]
-* Fixed default namespace not being added when wrapping block categories by their ids [[PS-131](https://issues.intellectualsites.com/issue/PS-131)]
+* Fixed validations of plot aliases with offline players [PS-126]
+* Fixed TileState checks on 1.13.2 [PS-122]
+* Fixed default namespace not being added when wrapping block categories by their ids [PS-131]
 
 *Additions*:
 
 * Added an option to opt-out of MvDWPlaceholderAPI to skip the placeholder injection. This setting is enabled by default, however, you can simply disable it if you don't use PlotSquared placeholder with FeatherBoard or don't want to use FeatherBoard's build in placeholders and simply use it with PlaceholderAPI, that works as well.
 * Added a debug (`/plot toggle debug`) onto `onBlockIgnite` event notifying players to set the `block-ignition` flag when using flint and steel before cancelling the event.
 * Added a debug (`/plot toggle debug`) onto `onEntityBlockForm` event notifying players if the `ice-form` flag is not set before cancelling the event.
-* Don't send `notify-enter/leave` messages if vanished players visit a plot. [[PS-103](https://issues.intellectualsites.com/issue/PS-103)]
+* Don't send `notify-enter/leave` messages if vanished players visit a plot. [PS-103]
 
 ## v5.13.4
 
@@ -459,11 +463,11 @@ You can get the latest WorldEdit build here: https://builds.enginehub.org/job/wo
 *Fixes*:
 
 * /plot setowner none now works to remove the plot's owner
-* Boats can no longer be placed on other plots by interacting with interactable blocks, fixes [PS-175](https://issues.intellectualsites.com/issue/PS-175)
+* Boats can no longer be placed on other plots by interacting with interactable blocks, fixes PS-175
 * Fixed single plot worlds
 * Schematics now save uncorrupted tile entities
-* Fixed `/plot deny *` not teleporting everyone from the plot [PS-182](https://issues.intellectualsites.com/issue/PS-182)
-* Fixed `/plot f set disable-physics` true creating floating ghost blocks [PS-159](https://issues.intellectualsites.com/issue/PS-182)
+* Fixed `/plot deny *` not teleporting everyone from the plot (PS-182)
+* Fixed `/plot f set disable-physics` true creating floating ghost blocks (PS-159)
 * Fixed issues with schematic x/z offset being doubled up
 * Fix error when attempting to purge by owner/added
 
@@ -481,7 +485,7 @@ You can get the latest WorldEdit build here: https://builds.enginehub.org/job/wo
 
 *Fixes*:
 
-* Fixed [[PS-188](https://issues.intellectualsites.com/issue/PS-188)]
+* Fixed [PS-188]
 * Fixed `java.lang.NoSuchFieldException: mustSave` on startup when server version >= 1.13.2
 * Fixed `teleport.per-world-visit` from settings.yml
 
@@ -649,7 +653,7 @@ Note: If you didn't use the old PlotMe permissions before, you can ignore the fo
 
 ## Bug fixes (Only listing issues present in previous versions, not something introduced & addressed in v6)
 
-* Fixed issue with plot saving and loading of merged plots [PS-29](https://issues.intellectualsites.com/issue/PS-29), [PS-197](https://issues.intellectualsites.com/issue/PS-197)
+* Fixed issue with plot saving and loading of merged plots (PS-29, PS-197)
 * Fixed an issue with players not being added to the plot but jumping in cauldrons to extinguish themself draining water [3034](https://github.com/IntellectualSites/PlotSquared/issues/3034)
 * Fixed an issue where kicking/denying a player from a plot did not kick them from the server if no spawn location has been set up [3057](https://github.com/IntellectualSites/PlotSquared/issues/3057)
 * Fixed a couple of issues related to the handling of dragon eggs [3074](https://github.com/IntellectualSites/PlotSquared/issues/3074), [3076](https://github.com/IntellectualSites/PlotSquared/issues/3076).
@@ -659,7 +663,7 @@ Note: If you didn't use the old PlotMe permissions before, you can ignore the fo
 
 ## Other changes
 
-* Our [Javadocs](https://ci.athion.net/job/PlotSquared-v6-Javadocs/) are now searchable and link to external resources of our dependencies used.
+* Our Javadocs are now searchable and link to external resources of our dependencies used.
 * Full 1.17 support
 * Requiring Java 16 or higher.
 

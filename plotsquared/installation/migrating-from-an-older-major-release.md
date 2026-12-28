@@ -1,3 +1,7 @@
+---
+description: Upgrade from PlotMe or an older major version of PlotSquared.
+---
+
 # Migrating from an older major release
 
 ## Introduction
