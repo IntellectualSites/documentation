@@ -127,7 +127,7 @@ dependencies {
 
 ### Snapshots
 
-Snapshots are published to the Central Portal. Add its repository and use a snapshot version, such as `7.6.2-SNAPSHOT`:
+Snapshots are published to the Central Portal. Add its repository and use a snapshot version, such as `7.7.1-SNAPSHOT`:
 
 ```kotlin
 repositories {

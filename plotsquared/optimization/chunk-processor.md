@@ -44,15 +44,17 @@ It can then be configured further, changing these values:
 chunk-processor:
   # Auto trim will not save chunks which aren't claimed
   auto-trim: false
-  # Max tile entities per chunk
+  # Max tile entities per chunk. Negative values disable the limit
   max-tiles: 4096
-  # Max entities per chunk
+  # Max entities per chunk. Negative values disable the limit
   max-entities: 512
   # Disable block physics
   disable-physics: false
 ```
 
 If the tile entity / entity limit has been reached, the chunk processor will remove the entities that exceed the limit when the chunk is saved. It will also prevent players that don't have `/plot toggle worldedit` enabled from exceeding the limit using WorldEdit.
+
+Don't use negative values up to version 7.7.0. They delete tile entities and entities there.
 
 When the chunk processor is activated, players will not be able to use tile entities as a part of the plot components when using `/plot set`.
 

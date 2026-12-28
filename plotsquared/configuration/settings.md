@@ -239,9 +239,9 @@ teleport:
 chunk-processor:
   # Auto trim will not save chunks which aren't claimed
   auto-trim: false
-  # Max tile entities per chunk
+  # Max tile entities per chunk. Negative values disable the limit
   max-tiles: 4096
-  # Max entities per chunk
+  # Max entities per chunk. Negative values disable the limit
   max-entities: 512
   # Disable block physics
   disable-physics: false
@@ -729,7 +729,7 @@ All messages can be changed in `/plugins/PlotSquared/lang/messages_en.json`. To 
 2. Set `default-locale` to the language in the file name, for example `de` or `pt-BR`.
 3. Run `/plot reload` or restart the server.
 
-If you enable `per-user-locale`, players see the messages in the language of their Minecraft client if its file is in the `lang` folder, and in the `default-locale` otherwise. Only the language is compared, not the region. Rename files such as `messages_pt-BR.json` to `messages_pt.json` for this.
+If you enable `per-user-locale`, players see the messages in the language of their Minecraft client if its file is in the `lang` folder, and in the `default-locale` otherwise. Up to version 7.7.0, only the language is compared, not the region. Rename files such as `messages_pt-BR.json` to `messages_pt.json` there.
 
 To update a language, replace its file with the latest version. Keep a copy if you customized any messages.
 

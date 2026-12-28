@@ -114,10 +114,10 @@ These events were added in version 7.6.0. `getPlayer()` is the UUID of the affec
 | `PostPlotMergeEvent` | Plots were merged | No |
 | `PlotUnlinkEvent` | A merged plot is about to be split. `getReason()` tells you why. Also called when a plot is cleared or deleted, even if it isn't merged. | Yes, but this doesn't prevent the plot from being cleared or deleted |
 | `PostPlotUnlinkEvent` | A merged plot was split | No |
-| `PlotMoveEvent` | A player uses `/plot move`. You can change the destination. Added after version 7.6.1. | Yes |
-| `PostPlotMoveEvent` | A plot was moved. Added after version 7.6.1. | No |
-| `PlotSwapEvent` | A player uses `/plot swap`. You can change the target. Added after version 7.6.1. | Yes |
-| `PostPlotSwapEvent` | Two plots were swapped. Added after version 7.6.1. | No |
+| `PlotMoveEvent` | A player uses `/plot move`. You can change the destination. Added in version 7.7.0. After version 7.7.0, also called for every plot moved by `/plot condense`, once per merged plot. | Yes. `/plot condense` skips the plot. |
+| `PostPlotMoveEvent` | A plot was moved. Added in version 7.7.0. | No |
+| `PlotSwapEvent` | A player uses `/plot swap`. You can change the target. Added in version 7.7.0. | Yes |
+| `PostPlotSwapEvent` | Two plots were swapped. Added in version 7.7.0. | No |
 | `PlotComponentSetEvent` | A component, such as the wall, is about to be changed. You can change the component and pattern. | No |
 | `PlotFlagAddEvent` | A flag is about to be set | Yes |
 | `PlotFlagRemoveEvent` | A flag is about to be removed | Yes |

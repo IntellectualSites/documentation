@@ -29,7 +29,7 @@ This command requires the permission `voxelsniper.admin`.
 | `default-cylinder-center`        | `0`                                          | The default center for `/vc`.                                                                                                                     |
 
 {% hint style="info" %}
-After version 3.2.5, `litesniper-restricted-materials` also applies to blocks within patterns, such as `50%stone,50%bedrock`. Blocks that are only known when the pattern is applied, such as the contents of a clipboard, are not detected.
+Since version 3.3.0, `litesniper-restricted-materials` also applies to blocks within patterns, such as `50%stone,50%bedrock`. Blocks that are only known when the pattern is applied, such as the contents of a clipboard, are not detected.
 {% endhint %}
 
 ## Brush Properties
