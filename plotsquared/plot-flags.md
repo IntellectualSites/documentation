@@ -204,6 +204,7 @@ Flags such as mob caps, interaction flags, etc, make use of entity categories. P
 | fishing                 | Set to `true` to allow guests to use a fishing rod in the plot.                                                            | False         |
 | fly                     | Set to `true` to enable flight within the plot, `false` to disable it, or `default` to use the default of the game mode.   | Default       |
 | forcefield              | Set to `true` to enable member forcefield in the plot.                                                                     | False         |
+| frogspawn-hatch         | Set to `false` to prevent frogspawn from hatching into tadpoles within the plot.                                           | True          |
 | grass-grow              | Set to `false` to disable grass to grow within the plot.                                                                   | True          |
 | hanging-break           | Set to `true` to allow guests to break hanging objects in the plot. Applies to the following entity categories: hanging. Also applies to cushions (Minecraft 26.3+). | False         |
 | hanging-place           | Set to `true` to allow guests to hang objects in the plot.                                                                 | False         |
@@ -238,6 +239,7 @@ Flags such as mob caps, interaction flags, etc, make use of entity categories. P
 | redstone                | Set to `false` to disable redstone in the plot.                                                                            | True          |
 | sculk-sensor-interact   | Set to `true` to allow guests to interact with sculk sensors.                                                              | False         |
 | server-plot             | Set to `true` to turn the plot into a server plot. This is equivalent to setting the server as the plot owner.             | False         |
+| sniffer-egg-hatch       | Set to `false` to prevent sniffer eggs from hatching within the plot.                                                      | True          |
 | snow-form               | Set to `false` to disallow snow to form within the plot.                                                                   | False         |
 | snow-melt               | Set to `true` to allow snow to melt within the plot.                                                                       | True          |
 | soil-dry                | Set to `true` to allow soil to dry within the plot.                                                                        | False         |
