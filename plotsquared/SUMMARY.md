@@ -25,7 +25,7 @@
 ## Addons
 
 * [HoloPlots](./addons/holoplots.md)
-* [Plot2Dynmap](./addons/plot2dynmap.md)
+* [Plot2Map](./addons/plot2map.md)
 * [PlotHider](./addons/plothider.md)
 
 ## API

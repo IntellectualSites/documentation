@@ -60,7 +60,7 @@ description: An overview of what PlotSquared supports and offers.
 
 ## Official plugins and plugin support
 
-* Plot-Regions on Dynmap with [Plot2Dynmap](addons/plot2dynmap.md)
+* Plot-Regions on Dynmap and squaremap with [Plot2Map](addons/plot2map.md)
 * Plot-Holograms as alternative to the plot-signs with [HoloPlots](addons/holoplots.md)
 * Hide a specific plot with [PlotHider](addons/plothider.md)
 * New Placeholders for [PlaceholderAPI](https://www.spigotmc.org/resources/6245)

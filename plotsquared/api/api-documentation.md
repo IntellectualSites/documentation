@@ -268,7 +268,7 @@ Guice is relocated as well, so `PlotSquared.platform().injector()` isn't usable 
 These addons are maintained by us and show how the API is used in practice:
 
 * [HoloPlots](https://github.com/IntellectualSites/HoloPlots): Listens to events to keep holograms up to date
-* [Plot2Dynmap](https://github.com/IntellectualSites/Plot2Dynmap): Reads plots and their flags
+* [Plot2Map](https://github.com/IntellectualSites/Plot2Map): Reads plots and their flags
 * [PlotHider](https://github.com/IntellectualSites/PlotHider): Adds a custom flag with translatable messages
 
 {% hint style="success" %}

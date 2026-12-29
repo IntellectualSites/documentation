@@ -10,6 +10,9 @@ redirects:
   configuration/storage.yml: configuration/storage.md
   configuration/worlds.yml: configuration/worlds.md
 
+  # Renamed addon
+  addons/plot2dynmap: addons/plot2map.md
+
   # Renamed changelog
   old/spigot-changelog-v4----v5: old/spigot-changelog-v4-and-v5.md
   old-changelogs/spigot-changelog-v4----v5: old/spigot-changelog-v4-and-v5.md
