@@ -39,7 +39,7 @@ repositories {
 dependencies {
     compileOnly("io.papermc.paper:paper-api:1.21.8-R0.1-SNAPSHOT")
     compileOnly("com.sk89q.worldedit:worldedit-bukkit:7.2.20")
-    compileOnly("com.intellectualsites.plotsquared:plotsquared-core:7.6.1")
+    compileOnly("com.intellectualsites.plotsquared:plotsquared-core:7.7.0")
 }
 ```
 
@@ -88,7 +88,7 @@ dependencies {
     <dependency>
         <groupId>com.intellectualsites.plotsquared</groupId>
         <artifactId>plotsquared-core</artifactId>
-        <version>7.6.1</version>
+        <version>7.7.0</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
