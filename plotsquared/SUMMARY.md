@@ -49,6 +49,7 @@
 * [Plot component presets](./customization/plot-component-presets.md)
 * [Plot components](./customization/plot-components.md)
 * [Single plot area](./customization/single-plot-area.md)
+* [Single plot worlds](./customization/single-plot-worlds.md)
 
 ## Optimization
 

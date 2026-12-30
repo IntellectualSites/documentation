@@ -1604,7 +1604,7 @@ _Secondary:_
 
 ### DEBUGIMPORTWORLDS
 
-Import existing world folders as plots. This only works with [single plot areas](customization/single-plot-area.md) and can only be used from the console.
+Import existing world folders as plots. This only works with [single plot worlds](customization/single-plot-worlds.md) and can only be used from the console.
 
 **Usage:**
 `/plot debugimportworlds`
