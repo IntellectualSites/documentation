@@ -4,7 +4,7 @@ set -o errexit
 set -o nounset
 set -o pipefail
 
-TYPOS_VERSION=v1.53.0
+TYPOS_VERSION=v1.54.0
 
 case "$(uname -m)" in
     arm64|aarch64) ARCH=aarch64 ;;
