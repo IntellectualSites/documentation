@@ -1606,6 +1606,10 @@ _Secondary:_
 
 Import existing world folders as plots. This only works with [single plot worlds](customization/single-plot-worlds.md) and can only be used from the console.
 
+{% hint style="warning" %}
+Create a backup before using this command. Folders of worlds that aren't loaded are treated as player names if they have up to 16 characters. An unloaded world named `lobby` would be moved and turned into a plot as well.
+{% endhint %}
+
 **Usage:**
 `/plot debugimportworlds`
 
